@@ -66,7 +66,7 @@ func createOrder(t *testing.T, app *laraveltest.Client, user models.User) models
 func TestWelcomeAndHealth(t *testing.T) {
 	t.Parallel()
 	app := newApp(t)
-	app.Get("/").AssertOK().AssertSee("Brain Go fixture")
+	app.Get("/").AssertOK().AssertSee("Brain fixture")
 	app.Get("/up").AssertOK()
 }
 

@@ -9820,7 +9820,7 @@
       ],
       "status": "not-applicable",
       "evidence": "docs/FRAMEWORK.md",
-      "reason": "This switch controls PHP deferred-provider analysis, a feature absent from the eager Laravel Go package contract. Brain Go separately exposes DisableServiceProviders for its own source annotation."
+      "reason": "This switch controls PHP deferred-provider analysis, a feature absent from the eager Laravel Go package contract. Brain separately exposes DisableServiceProviders for its own source annotation."
     },
     {
       "file": "tests/Unit/ServiceProviderAnalysisToggleTest.php",
@@ -9831,7 +9831,7 @@
       ],
       "status": "not-applicable",
       "evidence": "docs/FRAMEWORK.md",
-      "reason": "This switch controls PHP deferred-provider analysis, a feature absent from the eager Laravel Go package contract. Brain Go separately exposes DisableServiceProviders for its own source annotation."
+      "reason": "This switch controls PHP deferred-provider analysis, a feature absent from the eager Laravel Go package contract. Brain separately exposes DisableServiceProviders for its own source annotation."
     },
     {
       "file": "tests/Unit/ServiceProviderAnalysisToggleTest.php",
@@ -9842,7 +9842,7 @@
       ],
       "status": "not-applicable",
       "evidence": "docs/FRAMEWORK.md",
-      "reason": "This switch controls PHP deferred-provider analysis, a feature absent from the eager Laravel Go package contract. Brain Go separately exposes DisableServiceProviders for its own source annotation."
+      "reason": "This switch controls PHP deferred-provider analysis, a feature absent from the eager Laravel Go package contract. Brain separately exposes DisableServiceProviders for its own source annotation."
     },
     {
       "file": "tests/Unit/ServiceProviderAnalysisToggleTest.php",
@@ -9853,7 +9853,7 @@
       ],
       "status": "not-applicable",
       "evidence": "docs/FRAMEWORK.md",
-      "reason": "This switch controls PHP deferred-provider analysis, a feature absent from the eager Laravel Go package contract. Brain Go separately exposes DisableServiceProviders for its own source annotation."
+      "reason": "This switch controls PHP deferred-provider analysis, a feature absent from the eager Laravel Go package contract. Brain separately exposes DisableServiceProviders for its own source annotation."
     },
     {
       "file": "tests/Unit/ServiceProviderAnalysisToggleTest.php",
@@ -9864,7 +9864,7 @@
       ],
       "status": "not-applicable",
       "evidence": "docs/FRAMEWORK.md",
-      "reason": "This switch controls PHP deferred-provider analysis, a feature absent from the eager Laravel Go package contract. Brain Go separately exposes DisableServiceProviders for its own source annotation."
+      "reason": "This switch controls PHP deferred-provider analysis, a feature absent from the eager Laravel Go package contract. Brain separately exposes DisableServiceProviders for its own source annotation."
     },
     {
       "file": "tests/Unit/ServiceProviderAnalyzerTest.php",

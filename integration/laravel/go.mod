@@ -3,7 +3,7 @@ module github.com/jyoungblood/laravel-brain-go/integration/laravel
 go 1.27.0
 
 require (
-	github.com/jyoungblood/laravel-brain-go v0.0.0
+	github.com/jyoungblood/laravel-brain-go v0.1.0
 	go.laravel.com v0.2.0
 )
 

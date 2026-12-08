@@ -38,7 +38,7 @@ and correct graph rebuilding directly. Performance claims require measured bench
 
 ## Deliberate distribution choices
 
-Like the Rust port, Brain Go stores one atomic local JSON snapshot instead of
+Like the Rust port, the Go version stores one atomic local JSON snapshot instead of
 installing the optional PHP database graph-storage migrations. This keeps the dev tool
 independent of application persistence and avoids shipping application routes by default.
 Live SQLite/MySQL/PostgreSQL schema inspection remains separately supported and tested.

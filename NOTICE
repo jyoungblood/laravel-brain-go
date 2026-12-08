@@ -1,4 +1,4 @@
-Laravel Brain Go includes the React frontend from laramint/laravel-brain:
+The Go version of Laravel Brain includes the React frontend from laramint/laravel-brain:
 https://github.com/laramint/laravel-brain
 Pinned upstream commit: 07df09a40269db5bdac7ec242141bb825eae4e51 (v2.7.1).
 The upstream composer.json declares MIT; its package metadata is preserved in
