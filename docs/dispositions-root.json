@@ -1,0 +1,688 @@
+[
+  {
+    "file": "tests/Unit/GraphProvenanceTest.php",
+    "case": "partitions every node and edge into exactly one owning file (lossless round-trip)",
+    "status": "covered",
+    "test": "brain.TestProvenanceIncludesUnattachedNodesAndCallerFiles",
+    "evidence": "graph_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/GraphProvenanceTest.php",
+    "case": "resolves the elements owned by a specific file",
+    "status": "covered",
+    "test": "brain.TestProvenanceIncludesUnattachedNodesAndCallerFiles",
+    "evidence": "graph_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/GraphReachabilityTest.php",
+    "case": "counts only the nodes no edge touches",
+    "status": "covered",
+    "test": "brain.TestGraphIsolationAndOutsideTabs",
+    "evidence": "reachability_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/GraphReachabilityTest.php",
+    "case": "reports no isolated nodes for a fully wired graph",
+    "status": "covered",
+    "test": "brain.TestGraphIsolationAndOutsideTabs",
+    "evidence": "reachability_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/GraphReachabilityTest.php",
+    "case": "counts wired-but-unreachable nodes as outside the tabs",
+    "status": "covered",
+    "test": "brain.TestGraphIsolationAndOutsideTabs",
+    "evidence": "reachability_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/GraphReachabilityTest.php",
+    "case": "reports nothing outside the tabs when every node is shown",
+    "status": "covered",
+    "test": "brain.TestGraphIsolationAndOutsideTabs",
+    "evidence": "reachability_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/GraphSplitterTest.php",
+    "case": "aggregates n+1, fat method and fat class issues from the lifecycle subgraph",
+    "status": "covered",
+    "test": "brain.TestIssueAggregationAndCleanTabOmission",
+    "evidence": "graph_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/GraphSplitterTest.php",
+    "case": "aggregates route security issues into the manifest entry",
+    "status": "covered",
+    "test": "brain.TestIssueAggregationAndCleanTabOmission",
+    "evidence": "graph_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/GraphSplitterTest.php",
+    "case": "emits issueCount and riskLevel in the manifest JSON only when there are issues",
+    "status": "covered",
+    "test": "brain.TestIssueAggregationAndCleanTabOmission",
+    "evidence": "graph_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/GraphSplitterTest.php",
+    "case": "emits a subgraph in the full graph's node and edge order",
+    "status": "covered",
+    "test": "brain.TestGraphSlicePreservesOrderAndRegionOwnership",
+    "evidence": "graph_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/GraphSplitterTest.php",
+    "case": "lays the ERD out in the order the models are given",
+    "status": "covered",
+    "test": "brain.TestERDOrderAndAliasMetadata",
+    "evidence": "graph_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/GraphSplitterTest.php",
+    "case": "puts the morph alias on the ERD node beside the other model facts",
+    "status": "covered",
+    "test": "brain.TestERDOrderAndAliasMetadata",
+    "evidence": "graph_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/GraphSplitterTest.php",
+    "case": "carries the missing-alias verdict onto the ERD node",
+    "status": "covered",
+    "test": "brain.TestERDOrderAndAliasMetadata",
+    "evidence": "graph_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/GraphBuilderTest.php",
+    "case": "assigns content-addressed edge ids that are stable across rebuilds (graph format v2)",
+    "status": "covered",
+    "test": "scanner.TestScannedEdgeOccurrencesKeepStableContentIdentity",
+    "evidence": "scanner/edge_identity_test.go",
+    "reason": "Independent source scans preserve unique content-addressed edges for repeated physical callsites; adding a third identical call adds exactly one edge without replacing existing IDs. Cached and cold scans agree, while caller usages remain deduplicated."
+  },
+  {
+    "file": "tests/Unit/GraphBuilderTest.php",
+    "case": "keeps every existing edge id when a new edge appears",
+    "status": "covered",
+    "test": "scanner.TestScannedEdgeOccurrencesKeepStableContentIdentity",
+    "evidence": "scanner/edge_identity_test.go",
+    "reason": "Independent source scans preserve unique content-addressed edges for repeated physical callsites; adding a third identical call adds exactly one edge without replacing existing IDs. Cached and cold scans agree, while caller usages remain deduplicated."
+  },
+  {
+    "file": "tests/Unit/MergedGraphTest.php",
+    "case": "merges split graph files, de-duplicating shared nodes and edges",
+    "status": "covered",
+    "test": "brain.TestRound5MergeResolvesEndpointsAcrossFragments",
+    "evidence": "graph_round5_merge_test.go",
+    "reason": "Mirrors the original split fragments, including a repeated edge whose endpoint appears only in another fragment; deduplicates the complete union and rejects endpoints unresolved after merging."
+  },
+  {
+    "file": "tests/Unit/MergedGraphTest.php",
+    "case": "throws when no scan data is present",
+    "status": "covered",
+    "test": "brain.TestMergeGraphsDeduplicatesAndRejectsConflicts",
+    "evidence": "reachability_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ReachabilityAnalyzerTest.php",
+    "case": "reaches what a chain from an entry point arrives at, and nothing else",
+    "status": "covered",
+    "test": "brain.TestReachabilityTraversesCyclesWithoutERDOrSiblingLeaks",
+    "evidence": "graph_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ReachabilityAnalyzerTest.php",
+    "case": "counts an entry point class as reached even when no node carries its name",
+    "status": "covered",
+    "test": "brain.TestReachabilityEntriesWithoutNodeIDsAndNamedTargets",
+    "evidence": "reachability_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ReachabilityAnalyzerTest.php",
+    "case": "starts a walk from an entry point that has no node id, only a class",
+    "status": "covered",
+    "test": "brain.TestReachabilityEntriesWithoutNodeIDsAndNamedTargets",
+    "evidence": "reachability_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ReachabilityAnalyzerTest.php",
+    "case": "names every reference it found and could not follow, so unreached is never read as dead",
+    "status": "covered",
+    "test": "scanner.TestNativeReachabilityDiscoversReferenceCaveats",
+    "evidence": "scanner/reachability_evidence_test.go",
+    "reason": "Source-derived typed service registrations and contracts implemented by reached Go owners carry precise caveats; neutral declarations remain unannotated. PHP facade/class-string/config class loading has no native Go equivalent; native statically resolved references are executable graph edges rather than guessed strings."
+  },
+  {
+    "file": "tests/Unit/ReachabilityAnalyzerTest.php",
+    "case": "files kinds the tracer has no edge for apart from the ones it does",
+    "status": "covered",
+    "test": "brain.TestNativeTracerBlindInventoryKinds",
+    "evidence": "reachability_test.go",
+    "reason": "Actual native inventory classification separates service providers, exceptions and interfaces from ordinary services; reference caveats do not turn traceable kinds into tracer-blind kinds."
+  },
+  {
+    "file": "tests/Unit/ReachabilityAnalyzerTest.php",
+    "case": "groups the unreached largest kind first",
+    "status": "covered",
+    "test": "brain.TestReachabilityGroupsAndSectionOrder",
+    "evidence": "reachability_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ReachabilityTabTest.php",
+    "case": "lays the tab out as entry points, then what nothing reaches, then what it cannot follow",
+    "status": "covered",
+    "test": "brain.TestReachabilityGroupsAndSectionOrder",
+    "evidence": "reachability_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ReachabilityTabTest.php",
+    "case": "carries the caveat onto every unreached node rather than leaving it in a heading",
+    "status": "covered",
+    "test": "brain.TestReachabilityGroupsAndSectionOrder",
+    "evidence": "reachability_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ReachabilityTabTest.php",
+    "case": "omits a section that has nothing in it",
+    "status": "covered",
+    "test": "brain.TestReachabilityGroupsAndSectionOrder",
+    "evidence": "reachability_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ReachabilityTabTest.php",
+    "case": "builds no tab at all for a project with neither entry points nor classes",
+    "status": "covered",
+    "test": "brain.TestReachabilityGroupsAndSectionOrder",
+    "evidence": "reachability_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ReachabilityTabTest.php",
+    "case": "asks the viewer to open the inventory folded to its groups",
+    "status": "covered",
+    "test": "brain.TestReachabilityGroupsAndSectionOrder",
+    "evidence": "reachability_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ReachabilityTabTest.php",
+    "case": "surfaces the tab under its own sidebar category",
+    "status": "covered",
+    "test": "brain.TestBuildScanTabsAndManifest",
+    "evidence": "graph_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ReachabilityTabTest.php",
+    "case": "builds no reachability tab when the feature is switched off",
+    "status": "covered",
+    "test": "brain.TestReachabilityCanBeDisabled",
+    "evidence": "reachability_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/UsageFinderTest.php",
+    "case": "throws when no scan data is present",
+    "status": "covered",
+    "test": "brain.TestIntelligenceMissingScan",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/UsageFinderTest.php",
+    "case": "collapses duplicate edges from the same caller into a single usage",
+    "status": "covered",
+    "test": "brain.TestUsagesDeduplicatesCallersAndGroupsFiles",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/UsageFinderTest.php",
+    "case": "excludes self-loops from the usage count",
+    "status": "covered",
+    "test": "brain.TestUsagesDeduplicatesCallersAndGroupsFiles",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/UsageFinderTest.php",
+    "case": "returns null for an unknown node id",
+    "status": "covered",
+    "test": "brain.TestUsagesDeduplicatesCallersAndGroupsFiles",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/UsageFinderTest.php",
+    "case": "reports zero usages for a node nothing references",
+    "status": "covered",
+    "test": "brain.TestUsagesDeduplicatesCallersAndGroupsFiles",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/UsageFinderTest.php",
+    "case": "groups usages from two different callers by their distinct files",
+    "status": "covered",
+    "test": "brain.TestUsagesDistinctFilesAndFilelessCallers",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/UsageFinderTest.php",
+    "case": "keeps fileless callers in separate groups instead of merging them",
+    "status": "covered",
+    "test": "brain.TestUsagesDistinctFilesAndFilelessCallers",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ContextExporterCacheTest.php",
+    "case": "tells an agent which operation kind a node performs and on which key",
+    "status": "covered",
+    "test": "brain.TestContextCacheOperationsDescribeKnownAndUnknownKeys",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ContextExporterCacheTest.php",
+    "case": "carries the TTL, store and tags into the export",
+    "status": "covered",
+    "test": "brain.TestContextCacheOperationsDescribeKnownAndUnknownKeys",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ContextExporterCacheTest.php",
+    "case": "states a computed key rather than leaving it out",
+    "status": "covered",
+    "test": "brain.TestContextCacheOperationsDescribeKnownAndUnknownKeys",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ContextExporterCacheTest.php",
+    "case": "omits the key for an operation that has none",
+    "status": "covered",
+    "test": "brain.TestContextCacheOperationsDescribeKnownAndUnknownKeys",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ContextExporterCacheTest.php",
+    "case": "leaves the section out entirely when nothing touches the cache",
+    "status": "covered",
+    "test": "brain.TestContextCacheOperationsDescribeKnownAndUnknownKeys",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ContextExporterSourceTest.php",
+    "case": "includes the source of the file a node names",
+    "status": "covered",
+    "test": "brain.TestContextUsesCapturedSourceAndFocalExcerpt",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ContextExporterSourceTest.php",
+    "case": "reads nothing for a node whose file is missing",
+    "status": "covered",
+    "test": "brain.TestContextMissingAndDuplicateFiles",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ContextExporterSourceTest.php",
+    "case": "reads nothing when the node names no file",
+    "status": "covered",
+    "test": "brain.TestContextMissingAndDuplicateFiles",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ContextExporterSourceTest.php",
+    "case": "emits a file once however many nodes name it",
+    "status": "covered",
+    "test": "brain.TestContextMissingAndDuplicateFiles",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ContextExporterSourceTest.php",
+    "case": "refuses a file outside the project being analysed",
+    "status": "covered",
+    "test": "brain.TestContextBudgetUnicodeDependenciesAndUnsafeSources",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ContextExporterSourceTest.php",
+    "case": "keeps the export inside the budget it was given",
+    "status": "covered",
+    "test": "brain.TestContextBudgetUnicodeDependenciesAndUnsafeSources",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ContextExporterSourceTest.php",
+    "case": "does not let the dependency list eat the whole budget",
+    "status": "covered",
+    "test": "brain.TestContextPackagesReserveBothEcosystems",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ContextExporterSourceTest.php",
+    "case": "says how many packages it left out rather than implying the list is whole",
+    "status": "covered",
+    "test": "brain.TestContextPackagesReserveBothEcosystems",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ContextExporterSourceTest.php",
+    "case": "keeps the frontend table from being crowded out by the backend one",
+    "status": "covered",
+    "test": "brain.TestContextPackagesReserveBothEcosystems",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/ContextExporterSourceTest.php",
+    "case": "names a table it could not fit at all rather than omitting it silently",
+    "status": "covered",
+    "test": "brain.TestContextPackagesReserveBothEcosystems",
+    "evidence": "intelligence_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/TableSchemaTest.php",
+    "case": "accepts an index on exactly the key",
+    "status": "covered",
+    "test": "catalogue.TestCoveringIndexRequiresCompleteLeadingColumns",
+    "evidence": "catalogue/catalogue_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/TableSchemaTest.php",
+    "case": "accepts a composite index that leads with the key",
+    "status": "covered",
+    "test": "catalogue.TestCoveringIndexRequiresCompleteLeadingColumns",
+    "evidence": "catalogue/catalogue_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/TableSchemaTest.php",
+    "case": "still flags a composite index that does not lead with the key",
+    "status": "covered",
+    "test": "catalogue.TestCoveringIndexRequiresCompleteLeadingColumns",
+    "evidence": "catalogue/catalogue_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/TableSchemaTest.php",
+    "case": "accepts a leading prefix match for a composite key",
+    "status": "covered",
+    "test": "catalogue.TestCoveringIndexRequiresCompleteLeadingColumns",
+    "evidence": "catalogue/catalogue_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/TableSchemaTest.php",
+    "case": "flags a composite key whose columns appear in the wrong order",
+    "status": "covered",
+    "test": "catalogue.TestCoveringIndexRequiresCompleteLeadingColumns",
+    "evidence": "catalogue/catalogue_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/TableSchemaTest.php",
+    "case": "flags a foreign key with no index at all",
+    "status": "covered",
+    "test": "catalogue.TestCatalogueApplyReplacesOldFindingsAndKeepsSource",
+    "evidence": "catalogue/catalogue_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/TableSchemaTest.php",
+    "case": "raises a finding in the shape the graph already uses for routes",
+    "status": "covered",
+    "test": "catalogue.TestCatalogueApplyReplacesOldFindingsAndKeepsSource",
+    "evidence": "catalogue/catalogue_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/TableSchemaTest.php",
+    "case": "raises nothing at all for a table whose keys are covered",
+    "status": "covered",
+    "test": "catalogue.TestCatalogueApplyReplacesOldFindingsAndKeepsSource",
+    "evidence": "catalogue/catalogue_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/TableStatsCollectorTest.php",
+    "case": "reports a total size for every table the connection holds",
+    "status": "covered",
+    "test": "catalogue.TestSQLiteCatalogueLiveSchemaStatsAndReadOnly",
+    "evidence": "catalogue/catalogue_test.go",
+    "reason": "Native SQLite reads exact rows (rowsEstimated=false); unsupported per-table byte statistics stay null, not a misleading zero. MySQL/PostgreSQL figures additionally checked by scripts/smoke-databases.py."
+  },
+  {
+    "file": "tests/Unit/TableStatsCollectorTest.php",
+    "case": "leaves a figure the driver cannot answer for as null rather than zero",
+    "status": "covered",
+    "test": "catalogue.TestSQLiteCatalogueLiveSchemaStatsAndReadOnly",
+    "evidence": "catalogue/catalogue_test.go",
+    "reason": "Native SQLite reads exact rows (rowsEstimated=false); unsupported per-table byte statistics stay null, not a misleading zero. MySQL/PostgreSQL figures additionally checked by scripts/smoke-databases.py."
+  },
+  {
+    "file": "tests/Unit/TableStatsCollectorTest.php",
+    "case": "carries every measured figure through to the array the graph stores",
+    "status": "covered",
+    "test": "catalogue.TestStatsJSONPreservesMeasuredAndUnavailableFields",
+    "evidence": "catalogue/catalogue_test.go",
+    "reason": "Native graph contract asserted against the referenced Go test; no PHP runtime is needed."
+  },
+  {
+    "file": "tests/Unit/SchemaInspectorConnectionTest.php",
+    "case": "applies the connect timeout to a copy, leaving the real connection alone",
+    "status": "not-applicable",
+    "test": "",
+    "evidence": "catalogue/catalogue.go",
+    "reason": "PHP framework connection-container cloning and automatic connection fallback do not apply: standalone Go never resolves the application database. Explicit catalogue requests use a separate read-only connection and context cancellation, and fail visibly without replacing a good snapshot."
+  },
+  {
+    "file": "tests/Unit/SchemaInspectorConnectionTest.php",
+    "case": "leaves the driver default in place when no timeout is configured",
+    "status": "not-applicable",
+    "test": "",
+    "evidence": "catalogue/catalogue.go",
+    "reason": "PHP framework connection-container cloning and automatic connection fallback do not apply: standalone Go never resolves the application database. Explicit catalogue requests use a separate read-only connection and context cancellation, and fail visibly without replacing a good snapshot."
+  },
+  {
+    "file": "tests/Unit/SchemaInspectorConnectionTest.php",
+    "case": "reads no schema rather than failing when the connection cannot be opened",
+    "status": "not-applicable",
+    "test": "",
+    "evidence": "catalogue/catalogue.go",
+    "reason": "PHP framework connection-container cloning and automatic connection fallback do not apply: standalone Go never resolves the application database. Explicit catalogue requests use a separate read-only connection and context cancellation, and fail visibly without replacing a good snapshot."
+  },
+  {
+    "file": "tests/Unit/TableStatsCollectorTest.php",
+    "case": "hands back no collector at all when the connection cannot be resolved",
+    "status": "not-applicable",
+    "test": "",
+    "evidence": "catalogue/catalogue.go",
+    "reason": "PHP implicit database container resolution has no standalone Go equivalent. Database inspection is disabled unless an explicit driver and connection are supplied; the target application is never booted."
+  },
+  {
+    "file": "tests/Unit/GraphBuilderTest.php",
+    "case": "builds a graph with nodes and edges from fixture project",
+    "status": "covered",
+    "test": "brain.TestRealApplicationGraphContract",
+    "evidence": "parity_integration_test.go",
+    "reason": "Exercises the native source scan or shared graph contract, with explicit assertions for the original observable behavior."
+  },
+  {
+    "file": "tests/Unit/GraphBuilderTest.php",
+    "case": "produces valid JSON output",
+    "status": "covered",
+    "test": "brain.TestRealApplicationGraphContract",
+    "evidence": "parity_integration_test.go",
+    "reason": "Exercises the native source scan or shared graph contract, with explicit assertions for the original observable behavior."
+  },
+  {
+    "file": "tests/Unit/GraphBuilderTest.php",
+    "case": "creates route nodes for each route",
+    "status": "covered",
+    "test": "brain.TestRealApplicationGraphContract",
+    "evidence": "parity_integration_test.go",
+    "reason": "Exercises the native source scan or shared graph contract, with explicit assertions for the original observable behavior."
+  },
+  {
+    "file": "tests/Unit/GraphBuilderTest.php",
+    "case": "hangs a listener off the canonical event node, not a mangled duplicate",
+    "status": "covered",
+    "test": "brain.TestRealApplicationGraphContract",
+    "evidence": "parity_integration_test.go",
+    "reason": "Exercises the native source scan or shared graph contract, with explicit assertions for the original observable behavior."
+  },
+  {
+    "file": "tests/Unit/GraphBuilderTest.php",
+    "case": "creates the listener as a node of its own type",
+    "status": "covered",
+    "test": "brain.TestRealApplicationGraphContract",
+    "evidence": "parity_integration_test.go",
+    "reason": "Exercises the native source scan or shared graph contract, with explicit assertions for the original observable behavior."
+  },
+  {
+    "file": "tests/Unit/ReachabilityTabTest.php",
+    "case": "reports a real project end to end",
+    "status": "covered",
+    "test": "brain.TestRealApplicationGraphContract",
+    "evidence": "parity_integration_test.go",
+    "reason": "Exercises the native source scan or shared graph contract, with explicit assertions for the original observable behavior."
+  },
+  {
+    "file": "tests/Unit/UsageFinderTest.php",
+    "case": "finds usages of a shared node across multiple route subgraphs",
+    "status": "covered",
+    "test": "brain.TestMergedUsagesAcrossRouteSubgraphs",
+    "evidence": "parity_integration_test.go",
+    "reason": "Exercises the native source scan or shared graph contract, with explicit assertions for the original observable behavior."
+  },
+  {
+    "file": "tests/Unit/MergedGraphTest.php",
+    "case": "ignores the manifest and any stale .graph-all.json",
+    "status": "covered",
+    "test": "brain.TestScanIgnoresStaleViewerFiles",
+    "evidence": "parity_integration_test.go",
+    "reason": "Exercises the native source scan or shared graph contract, with explicit assertions for the original observable behavior."
+  },
+  {
+    "file": "tests/Unit/GraphBuilderTest.php",
+    "case": "wires form request validated nodes and exposes validationRules on graph nodes",
+    "status": "covered",
+    "test": "scanner.TestNativeValidationRulesAndRequestLink",
+    "evidence": "scanner/native_metadata_test.go",
+    "reason": "Native graph contract verifies typed provider registration/lookup, validation request links, or model morph aliases preserved in route tabs. Go has a default snake-case morph alias; PHP omitted aliases without a map, so the test asserts the native default as well as a custom alias."
+  },
+  {
+    "file": "tests/Unit/GraphBuilderTest.php",
+    "case": "adds IoC binding edges from service providers to interfaces and implementations",
+    "status": "covered",
+    "test": "scanner.TestNativeGraphProviderEdgesAndRouteMorphMetadata",
+    "evidence": "scanner/graph_contract_parity_test.go",
+    "reason": "Native graph contract verifies typed provider registration/lookup, validation request links, or model morph aliases preserved in route tabs. Go has a default snake-case morph alias; PHP omitted aliases without a map, so the test asserts the native default as well as a custom alias."
+  },
+  {
+    "file": "tests/Unit/GraphBuilderTest.php",
+    "case": "names the morph alias on a model node in a route graph too",
+    "status": "covered",
+    "test": "scanner.TestNativeGraphProviderEdgesAndRouteMorphMetadata",
+    "evidence": "scanner/graph_contract_parity_test.go",
+    "reason": "Native graph contract verifies typed provider registration/lookup, validation request links, or model morph aliases preserved in route tabs. Go has a default snake-case morph alias; PHP omitted aliases without a map, so the test asserts the native default as well as a custom alias."
+  },
+  {
+    "file": "tests/Unit/GraphBuilderTest.php",
+    "case": "exposes parent controller nodes and extends edges for inherited actions",
+    "status": "covered",
+    "test": "scanner.TestEmbeddedSelectorsUseNearestUnambiguousDeclaration",
+    "evidence": "scanner/promotion_test.go",
+    "reason": "Go has composition rather than class inheritance. Native test verifies embeds edges plus promoted method ownership through multiple embedding levels, nearest override and ambiguous diamonds without inventing a parent class."
+  },
+  {
+    "file": "tests/Unit/ClassInventoryTest.php",
+    "case": "knows which kinds the tracer has no edge for",
+    "status": "covered",
+    "reason": "Native inventory explicitly places providers, error implementations and interfaces outside executable tracing, preserving ordinary service classification.",
+    "evidence": "reachability_test.go",
+    "test": "brain.TestNativeTracerBlindInventoryKinds"
+  },
+  {
+    "file": "tests/Unit/DiagnosticStreamTest.php",
+    "case": "sends a diagnostic to stderr when the command has a real console",
+    "status": "covered",
+    "reason": "Scan and argument diagnostics stay on stderr while JSON context stdout remains valid, asserted through the actual command runner.",
+    "evidence": "cmd/laravel-brain/diagnostics_test.go",
+    "test": "laravel-brain.TestCLIDiagnosticsPreserveJSONArtifactStream"
+  },
+  {
+    "file": "tests/Unit/DiagnosticStreamTest.php",
+    "case": "falls back to the given output when there is no separate error stream",
+    "status": "not-applicable",
+    "reason": "Native Go CLI always receives separate typed io.Writer streams, including tests; the PHP Symfony dynamic fallback output API does not exist.",
+    "evidence": "docs/BOUNDARIES.md"
+  },
+  {
+    "file": "tests/Unit/EntryPointInventoryTest.php",
+    "case": "treats a queued listener as a root and a synchronous one as not",
+    "status": "covered",
+    "reason": "Native entry inventory preserves actual graph node IDs, seeds explicitly queued listeners, excludes synchronous-only roots, and gives scheduled jobs their symbol while commands stay their own entry.",
+    "evidence": "reachability_test.go",
+    "test": "brain.TestEntryPointInventoryNativeIDsQueuedListenersAndScheduledJobs"
+  },
+  {
+    "file": "tests/Unit/EntryPointInventoryTest.php",
+    "case": "finds ShouldQueue on a listener that inherits it from a base class",
+    "status": "not-applicable",
+    "reason": "Laravel Go selects queue listeners with explicit ListenQueued registration, not PHP ShouldQueue class inheritance. Native queued and synchronous entry behavior is tested separately.",
+    "evidence": "docs/BOUNDARIES.md"
+  },
+  {
+    "file": "tests/Unit/EntryPointInventoryTest.php",
+    "case": "gives routes, commands, channels and schedule entries the node id the graph built them under",
+    "status": "covered",
+    "reason": "Native entry inventory preserves actual graph node IDs, seeds explicitly queued listeners, excludes synchronous-only roots, and gives scheduled jobs their symbol while commands stay their own entry.",
+    "evidence": "reachability_test.go",
+    "test": "brain.TestEntryPointInventoryNativeIDsQueuedListenersAndScheduledJobs"
+  },
+  {
+    "file": "tests/Unit/EntryPointInventoryTest.php",
+    "case": "takes a scheduled job class as its own root but leaves a scheduled command to its own entry",
+    "status": "covered",
+    "reason": "Native entry inventory preserves actual graph node IDs, seeds explicitly queued listeners, excludes synchronous-only roots, and gives scheduled jobs their symbol while commands stay their own entry.",
+    "evidence": "reachability_test.go",
+    "test": "brain.TestEntryPointInventoryNativeIDsQueuedListenersAndScheduledJobs"
+  }
+]

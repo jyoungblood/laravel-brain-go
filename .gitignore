@@ -1,0 +1,20 @@
+.brain/
+.tools/
+artifacts/
+frontend/node_modules/
+frontend/*.tsbuildinfo
+/laravel-brain
+*.test
+coverage.out
+__pycache__/
+*.pyc
+
+scripts/mcp-client/node_modules/
+
+node_modules/
+
+# Local credentials and operating-system metadata
+.env
+.env.*
+!.env.example
+.DS_Store

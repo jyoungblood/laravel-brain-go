@@ -1,0 +1,116 @@
+[
+  {
+    "method": "GET",
+    "uri": "/admin",
+    "name": "admin.home",
+    "domain": ""
+  },
+  {
+    "method": "GET",
+    "uri": "/blog-posts/{blog_post}",
+    "name": "blog-posts.show",
+    "domain": ""
+  },
+  {
+    "method": "GET",
+    "uri": "/both",
+    "name": "",
+    "domain": ""
+  },
+  {
+    "method": "GET",
+    "uri": "/categories/{category}",
+    "name": "categories.show",
+    "domain": ""
+  },
+  {
+    "method": "GET",
+    "uri": "/declared",
+    "name": "declared",
+    "domain": ""
+  },
+  {
+    "method": "GET",
+    "uri": "/fish/{fish}",
+    "name": "fish.show",
+    "domain": ""
+  },
+  {
+    "method": "GET",
+    "uri": "/fluent",
+    "name": "group.last",
+    "domain": ""
+  },
+  {
+    "method": "GET",
+    "uri": "/host",
+    "name": "",
+    "domain": "one.test"
+  },
+  {
+    "method": "GET",
+    "uri": "/host",
+    "name": "",
+    "domain": "two.test"
+  },
+  {
+    "method": "GET",
+    "uri": "/optional/{page?}",
+    "name": "",
+    "domain": ""
+  },
+  {
+    "method": "GET",
+    "uri": "/people/{person}",
+    "name": "people.show",
+    "domain": ""
+  },
+  {
+    "method": "GET",
+    "uri": "/profile",
+    "name": "profile.show",
+    "domain": ""
+  },
+  {
+    "method": "GET",
+    "uri": "/stored",
+    "name": "group.new",
+    "domain": ""
+  },
+  {
+    "method": "GET",
+    "uri": "/v3/records",
+    "name": "",
+    "domain": ""
+  },
+  {
+    "method": "PATCH",
+    "uri": "/people/{person}",
+    "name": "people.update",
+    "domain": ""
+  },
+  {
+    "method": "PATCH",
+    "uri": "/profile",
+    "name": "profile.update",
+    "domain": ""
+  },
+  {
+    "method": "POST",
+    "uri": "/both",
+    "name": "",
+    "domain": ""
+  },
+  {
+    "method": "PUT",
+    "uri": "/people/{person}",
+    "name": "people.update",
+    "domain": ""
+  },
+  {
+    "method": "PUT",
+    "uri": "/profile",
+    "name": "profile.update",
+    "domain": ""
+  }
+]

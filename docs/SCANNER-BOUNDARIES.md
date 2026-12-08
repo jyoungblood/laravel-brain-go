@@ -1,0 +1,9 @@
+# Source analyzer language boundaries
+
+The scanner analyzes the selected Go source/build-tag universe without starting the application. Go import paths and declared package names replace PSR-4 namespaces; in-root `replace` modules are followed through canonical paths. PHP namespace backslashes, `declare`, anonymous classes with methods, duplicate method declarations, inheritance, and trait syntax have no Go spelling. Go embedding has separate breadth-first selector rules; nearest declarations win and equal-depth ambiguity remains unresolved. Closures have their own graph nodes.
+
+Laravel Go v0.2.0 serializes explicit values through `web.JSON` / `web.Created` and `encoding/json`. Struct tags, pointer/slice values, nested resources and `MarshalJSON` supply response shapes. There is no `JsonResource` superclass, static `make`/`collection`, PHP `self`/`static`, Filament resource hierarchy, or PHP array spread. Mutable maps and opaque custom serializers report unknown payloads. Source-order rows are evidence from possible return branches, not a promise that all rows appear in one runtime response.
+
+`model.MorphName[T]()` returns a `MorphName() string` override or the snake-case Go type name even when the type is unregistered. `Options.Morphs` separately lists concrete models for resolving morph interfaces. There is no PHP global alias map, leading-backslash normalization, first-alias precedence, advisory/enforced switch, or running-container lookup. Computed names are unknown; unregistered interface implementations are diagnosed. Scanning always remains source-only.
+
+Go model relationship fields are already-loaded data, not PHP lazy-loading properties. Explicit database calls inside loops are N+1 candidates; ordinary collaborator calls and field reads are not. A callback containing a single query is not a loop; a loop inside a callback is. Cache detection can be disabled without changing the statement structure.

@@ -1,0 +1,242 @@
+[
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "extracts singleton bindings from fixture AppServiceProvider",
+    "status": "covered",
+    "reason": "Native eager typed package registration has application lifetime; test asserts provider identity, binding concrete type and typed service lookup call. Go has no distinct singleton factory API.",
+    "evidence": "scanner/config_test.go",
+    "test": "scanner.TestTypedPackageServicesResolveWithoutStringBindings"
+  },
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "extracts bindings from a provider that opens with declare(strict_types=1)",
+    "status": "not-applicable",
+    "reason": "Go has compile-time type checking and no PHP declare(strict_types) file prefix; parsing native declarations is covered separately.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "finds nothing in a packaged application while the default app/Providers path is used",
+    "status": "covered",
+    "reason": "Native service registration resolves selected Go package roots at arbitrary depth and records a typed value with its concrete identity and application lifetime. Go source-root selection replaces PHP app/Providers conventions.",
+    "evidence": "scanner/providers_parity_test.go",
+    "test": "scanner.TestNativeProviderDiscoveryRespectsSelectedPackages"
+  },
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "reads bindings from providers that live in packages",
+    "status": "covered",
+    "reason": "Native service registration resolves selected Go package roots at arbitrary depth and records a typed value with its concrete identity and application lifetime. Go source-root selection replaces PHP app/Providers conventions.",
+    "evidence": "scanner/providers_parity_test.go",
+    "test": "scanner.TestNativeProviderDiscoveryRespectsSelectedPackages"
+  },
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "reaches a provider nested more than one directory deep",
+    "status": "covered",
+    "reason": "Native service registration resolves selected Go package roots at arbitrary depth and records a typed value with its concrete identity and application lifetime. Go source-root selection replaces PHP app/Providers conventions.",
+    "evidence": "scanner/providers_parity_test.go",
+    "test": "scanner.TestNativeProviderDiscoveryRespectsSelectedPackages"
+  },
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "still reads app/Providers when it is among the configured paths",
+    "status": "covered",
+    "reason": "Native service registration resolves selected Go package roots at arbitrary depth and records a typed value with its concrete identity and application lifetime. Go source-root selection replaces PHP app/Providers conventions.",
+    "evidence": "scanner/providers_parity_test.go",
+    "test": "scanner.TestNativeProviderDiscoveryRespectsSelectedPackages"
+  },
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "records a single-argument self-binding with the abstract as its own concrete",
+    "status": "covered",
+    "reason": "Native service registration resolves selected Go package roots at arbitrary depth and records a typed value with its concrete identity and application lifetime. Go source-root selection replaces PHP app/Providers conventions.",
+    "evidence": "scanner/providers_parity_test.go",
+    "test": "scanner.TestNativeProviderDiscoveryRespectsSelectedPackages"
+  },
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "records a bare container alias as the abstract",
+    "status": "not-applicable",
+    "reason": "This assertion depends on PHP-specific container alias/bind/scoped/named-argument syntax that the native typed Registrar.Services(value) API does not expose. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "records a dotted container alias, and one bound through a closure parameter",
+    "status": "not-applicable",
+    "reason": "This assertion depends on PHP-specific container alias/bind/scoped/named-argument syntax that the native typed Registrar.Services(value) API does not expose. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "reads a bare alias out of the $bindings array property",
+    "status": "not-applicable",
+    "reason": "This assertion depends on PHP-specific container alias/bind/scoped/named-argument syntax that the native typed Registrar.Services(value) API does not expose. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "binds named arguments by name rather than by position",
+    "status": "not-applicable",
+    "reason": "This assertion depends on PHP-specific container alias/bind/scoped/named-argument syntax that the native typed Registrar.Services(value) API does not expose. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "ignores bind-like calls whose receiver is not the container",
+    "status": "covered",
+    "reason": "Native receiver identity excludes unrelated Services calls; method values do not execute; unknown or non-struct values never invent class bindings and produce diagnostics.",
+    "evidence": "scanner/providers_parity_test.go",
+    "test": "scanner.TestNativeProviderRejectsUnresolvedAndUnrelatedRegistrations"
+  },
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "requires the single-argument form to be class-shaped",
+    "status": "covered",
+    "reason": "Native receiver identity excludes unrelated Services calls; method values do not execute; unknown or non-struct values never invent class bindings and produce diagnostics.",
+    "evidence": "scanner/providers_parity_test.go",
+    "test": "scanner.TestNativeProviderRejectsUnresolvedAndUnrelatedRegistrations"
+  },
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "rejects a string that cannot be a container key",
+    "status": "not-applicable",
+    "reason": "This assertion depends on PHP-specific container alias/bind/scoped/named-argument syntax that the native typed Registrar.Services(value) API does not expose. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "leaves an alias in the concrete position unresolved rather than filing it as a class",
+    "status": "not-applicable",
+    "reason": "This assertion depends on PHP-specific container alias/bind/scoped/named-argument syntax that the native typed Registrar.Services(value) API does not expose. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "gives up on a registration whose arguments are spread",
+    "status": "not-applicable",
+    "reason": "Native Registrar.Services accepts one non-variadic any parameter. The PHP variadic registration shape cannot compile against Laravel Go v0.2.0.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/ContainerBindingAnalyzerTest.php",
+    "case": "survives a first-class callable spelled like a registration",
+    "status": "covered",
+    "reason": "Native receiver identity excludes unrelated Services calls; method values do not execute; unknown or non-struct values never invent class bindings and produce diagnostics.",
+    "evidence": "scanner/providers_parity_test.go",
+    "test": "scanner.TestNativeProviderRejectsUnresolvedAndUnrelatedRegistrations"
+  },
+  {
+    "file": "tests/Unit/FacadeAnalyzerTest.php",
+    "case": "discovers a facade via multi-level inheritance (class \u2192 abstract parent \u2192 Facade)",
+    "status": "not-applicable",
+    "reason": "This assertion concerns PHP Facade subclass/accessor registry behavior. Laravel Go v0.2.0 uses package APIs and typed ServicesOf; it has no Facade base class, accessor or alias registry. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/FacadeAnalyzerTest.php",
+    "case": "does not register abstract intermediate facade classes",
+    "status": "not-applicable",
+    "reason": "This assertion concerns PHP Facade subclass/accessor registry behavior. Laravel Go v0.2.0 uses package APIs and typed ServicesOf; it has no Facade base class, accessor or alias registry. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/FacadeAnalyzerTest.php",
+    "case": "discovers a facade that returns a string key accessor",
+    "status": "not-applicable",
+    "reason": "This assertion concerns PHP Facade subclass/accessor registry behavior. Laravel Go v0.2.0 uses package APIs and typed ServicesOf; it has no Facade base class, accessor or alias registry. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/FacadeAnalyzerTest.php",
+    "case": "resolves string-key accessor via container binding registry",
+    "status": "not-applicable",
+    "reason": "This assertion concerns PHP Facade subclass/accessor registry behavior. Laravel Go v0.2.0 uses package APIs and typed ServicesOf; it has no Facade base class, accessor or alias registry. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/FacadeAnalyzerTest.php",
+    "case": "returns an empty registry for a project without an app/ directory",
+    "status": "not-applicable",
+    "reason": "This assertion concerns PHP Facade subclass/accessor registry behavior. Laravel Go v0.2.0 uses package APIs and typed ServicesOf; it has no Facade base class, accessor or alias registry. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/FacadeAnalyzerTest.php",
+    "case": "does not register non-facade classes",
+    "status": "not-applicable",
+    "reason": "This assertion concerns PHP Facade subclass/accessor registry behavior. Laravel Go v0.2.0 uses package APIs and typed ServicesOf; it has no Facade base class, accessor or alias registry. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/FacadeAnalyzerTest.php",
+    "case": "resolveWith does not overwrite an already-resolved concreteFqcn",
+    "status": "not-applicable",
+    "reason": "This assertion concerns PHP Facade subclass/accessor registry behavior. Laravel Go v0.2.0 uses package APIs and typed ServicesOf; it has no Facade base class, accessor or alias registry. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/FacadeAnalyzerTest.php",
+    "case": "discovers a facade whose files open with declare(strict_types=1)",
+    "status": "not-applicable",
+    "reason": "This assertion concerns PHP Facade subclass/accessor registry behavior. Laravel Go v0.2.0 uses package APIs and typed ServicesOf; it has no Facade base class, accessor or alias registry. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/FacadeAnalyzerTest.php",
+    "case": "still discovers a facade whose source spells the keyword EXTENDS",
+    "status": "not-applicable",
+    "reason": "This assertion concerns PHP Facade subclass/accessor registry behavior. Laravel Go v0.2.0 uses package APIs and typed ServicesOf; it has no Facade base class, accessor or alias registry. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/FacadeAnalyzerTest.php",
+    "case": "discovers a facade whose own file never mentions Facade",
+    "status": "not-applicable",
+    "reason": "This assertion concerns PHP Facade subclass/accessor registry behavior. Laravel Go v0.2.0 uses package APIs and typed ServicesOf; it has no Facade base class, accessor or alias registry. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/FacadeAnalyzerTest.php",
+    "case": "finds nothing in a packaged application while the default app/ path is used",
+    "status": "not-applicable",
+    "reason": "This assertion concerns PHP Facade subclass/accessor registry behavior. Laravel Go v0.2.0 uses package APIs and typed ServicesOf; it has no Facade base class, accessor or alias registry. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/FacadeAnalyzerTest.php",
+    "case": "discovers facades that live in packages",
+    "status": "not-applicable",
+    "reason": "This assertion concerns PHP Facade subclass/accessor registry behavior. Laravel Go v0.2.0 uses package APIs and typed ServicesOf; it has no Facade base class, accessor or alias registry. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/FacadeAnalyzerTest.php",
+    "case": "follows a facade parent chain that crosses package boundaries",
+    "status": "not-applicable",
+    "reason": "This assertion concerns PHP Facade subclass/accessor registry behavior. Laravel Go v0.2.0 uses package APIs and typed ServicesOf; it has no Facade base class, accessor or alias registry. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/FacadeAnalyzerTest.php",
+    "case": "does not register the abstract base facade of a packaged application",
+    "status": "not-applicable",
+    "reason": "This assertion concerns PHP Facade subclass/accessor registry behavior. Laravel Go v0.2.0 uses package APIs and typed ServicesOf; it has no Facade base class, accessor or alias registry. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/FacadeAnalyzerTest.php",
+    "case": "still discovers app/ facades when app is among the configured paths",
+    "status": "not-applicable",
+    "reason": "This assertion concerns PHP Facade subclass/accessor registry behavior. Laravel Go v0.2.0 uses package APIs and typed ServicesOf; it has no Facade base class, accessor or alias registry. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  },
+  {
+    "file": "tests/Unit/FacadeAnalyzerTest.php",
+    "case": "resolves a string-key accessor against bindings the analyzer actually produced",
+    "status": "not-applicable",
+    "reason": "This assertion concerns PHP Facade subclass/accessor registry behavior. Laravel Go v0.2.0 uses package APIs and typed ServicesOf; it has no Facade base class, accessor or alias registry. See docs/SERVICES.md.",
+    "evidence": "docs/SERVICES.md"
+  }
+]

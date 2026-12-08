@@ -1,0 +1,17 @@
+Laravel Brain Go includes the React frontend from laramint/laravel-brain:
+https://github.com/laramint/laravel-brain
+Pinned upstream commit: 07df09a40269db5bdac7ec242141bb825eae4e51 (v2.7.1).
+The upstream composer.json declares MIT; its package metadata is preserved in
+docs/upstream-composer.json. Original artwork and viewer code retain their attribution.
+
+The Go port was informed by the local Laravel Brain Rust port. Its adapted viewer,
+shared JSON contracts, fixtures and verification patterns were reused. The backend
+is implemented in Go using native syntax trees and the standard library, with
+explicit database drivers for optional catalogue inspection.
+
+Frontend source is retained in frontend/, with Go-specific syntax highlighting,
+source-analysis wording and documented inherited viewer fixes. The original file
+hashes are in docs/upstream-frontend.json. Bundled production dependency notices
+are in docs/THIRD-PARTY-LICENSES.txt. Dependency versions are locked in go.sum
+and frontend/package-lock.json. Linked Go module license texts are preserved in
+docs/THIRD-PARTY-GO.txt.

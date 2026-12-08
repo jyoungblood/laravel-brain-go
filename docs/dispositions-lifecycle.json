@@ -1,0 +1,1172 @@
+[
+  {
+    "file": "tests/Unit/BroadcastAnalyzerTest.php",
+    "case": "reads only the events that advertise themselves as broadcasting",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventDiscoveryDoesNotInventEventsOrListeners",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/BroadcastAnalyzerTest.php",
+    "case": "renders a channel built from a property with the property in its place",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeBroadcastPropertyPatternsResolveDeclaredChannels",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/BroadcastAnalyzerTest.php",
+    "case": "renders an interpolated channel the same as a concatenated one",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeBroadcastPropertyPatternsResolveDeclaredChannels",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/BroadcastAnalyzerTest.php",
+    "case": "reports a channel it cannot read as computed instead of guessing one",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeComputedBroadcastIsExplicitlyUnknown",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/BroadcastAnalyzerTest.php",
+    "case": "tells a queued broadcast from one sent there and then",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeBroadcastMetadataMatchesViewer",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/BroadcastAnalyzerTest.php",
+    "case": "reads the name subscribers actually listen for",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeBroadcastMetadataMatchesViewer",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/BroadcastAnalyzerTest.php",
+    "case": "reports the promises an event makes about its payload and its queue",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeBroadcastMetadataMatchesViewer",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/BroadcastEdgesTest.php",
+    "case": "joins an event to the channel route that authorises it, across two spellings",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeBroadcastPropertyPatternsResolveDeclaredChannels",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/BroadcastEdgesTest.php",
+    "case": "joins a presence channel and a plain one the same way",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativePresenceAndPublicBroadcastPatterns",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/BroadcastEdgesTest.php",
+    "case": "draws no edge for a channel whose name is only known at runtime",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeComputedBroadcastIsExplicitlyUnknown",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/BroadcastEdgesTest.php",
+    "case": "does not let a placeholder match a literal segment",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeBroadcastNeverMatchesPlaceholdersToLiterals",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/BroadcastEdgesTest.php",
+    "case": "does not let a placeholder on the event side swallow a declared literal",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeBroadcastNeverMatchesPlaceholdersToLiterals",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/BroadcastEdgesTest.php",
+    "case": "refuses a computed name even when its shape would fit a declared channel",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeBroadcastNeverMatchesPlaceholdersToLiterals",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/BroadcastEdgesTest.php",
+    "case": "carries what the event promises onto the node",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeBroadcastMetadataMatchesViewer",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/BroadcastChannelTabTest.php",
+    "case": "shows the events that broadcast onto a channel in that channel\u2019s tab",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventsAndChannelTabsRespectLifecycleBoundaries",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/BroadcastChannelTabTest.php",
+    "case": "does not drag the broadcasting event\u2019s own subtree into the channel tab",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventsAndChannelTabsRespectLifecycleBoundaries",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventAnalyzerTest.php",
+    "case": "finds every event class in the configured directories",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventCascadeAndListenerOnlyEvents",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventAnalyzerTest.php",
+    "case": "finds the events a listener dispatches, continuing the chain",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventCascadeAndListenerOnlyEvents",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventAnalyzerTest.php",
+    "case": "names events that only a listener edge knows about",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventCascadeAndListenerOnlyEvents",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventAnalyzerTest.php",
+    "case": "skips an abstract base event, which is never dispatched",
+    "status": "not-applicable",
+    "reason": "Go has no abstract classes. Interface event constraints are checked by native method signatures; abstract PHP class exclusion has no Go declaration to inspect.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/EventAnalyzerTest.php",
+    "case": "reads promoted constructor properties as payload",
+    "status": "covered",
+    "reason": "Go event payloads are exported struct fields; no promoted constructor properties exist. The native test asserts exported ID inclusion and private secret exclusion.",
+    "test": "scanner.TestNativeBroadcastMetadataMatchesViewer",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventAnalyzerTest.php",
+    "case": "leaves out non-public properties, which a consumer cannot read",
+    "status": "covered",
+    "reason": "Go event payloads are exported struct fields; no promoted constructor properties exist. The native test asserts exported ID inclusion and private secret exclusion.",
+    "test": "scanner.TestNativeBroadcastMetadataMatchesViewer",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventAnalyzerTest.php",
+    "case": "ignores a constructed class that is not a known event",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventDiscoveryDoesNotInventEventsOrListeners",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventFactsTest.php",
+    "case": "stamps an event node on a graph that is not the events tab",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventsAndChannelTabsRespectLifecycleBoundaries",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventFactsTest.php",
+    "case": "keeps the data the graph builder already put on the node",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventDiscoveryDoesNotInventEventsOrListeners",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventFactsTest.php",
+    "case": "counts a listener once when several edges name it",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventDiscoveryDoesNotInventEventsOrListeners",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventFactsTest.php",
+    "case": "leaves nodes of every other type alone",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventFactsDoNotMutateOtherKinds",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventFactsTest.php",
+    "case": "treats an event it has never heard of as an orphan rather than failing",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventCascadeAndListenerOnlyEvents",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventsTabTest.php",
+    "case": "builds no tab when the application has no events",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventDiscoveryDoesNotInventEventsOrListeners",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventsTabTest.php",
+    "case": "does not invent a second hop to an event it does not know",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventDiscoveryDoesNotInventEventsOrListeners",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventsTabTest.php",
+    "case": "marks an event nothing listens to",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventCascadeAndListenerOnlyEvents",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventsTabTest.php",
+    "case": "counts the listeners attached to an event",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventCascadeAndListenerOnlyEvents",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventsTabTest.php",
+    "case": "links a listener back to the event it fires, so a chain is visible",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventCascadeAndListenerOnlyEvents",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/EventsTabTest.php",
+    "case": "keeps an event named only by a listener edge",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventCascadeAndListenerOnlyEvents",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/GraphBuilderRegionsTest.php",
+    "case": "numbers the members of a chain by the order they run in",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/GraphBuilderRegionsTest.php",
+    "case": "gives both members of a chain the same region id",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/GraphBuilderRegionsTest.php",
+    "case": "leaves the members of a batch unnumbered, because a batch states no order",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/GraphBuilderRegionsTest.php",
+    "case": "keeps a job in the transaction it was batched inside as well as in the batch",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/GraphBuilderRegionsTest.php",
+    "case": "keeps every region a job was reached through, not just the first",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/GraphBuilderRegionsTest.php",
+    "case": "counts the place of a chain member the graph does not hold, so the rest keep their order",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/GraphBuilderRegionsTest.php",
+    "case": "counts the place of a chain entry it could not name, end to end",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/GraphBuilderRegionsTest.php",
+    "case": "does not stamp a region twice when the same group is stamped again",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/GraphBuilderRegionsTest.php",
+    "case": "draws the batch when detection is left on, on the same method",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/GraphBuilderRegionsTest.php",
+    "case": "draws the transaction when chain and batch detection is switched off",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupsCanBeDisabledWithoutHidingUnknownDispatch",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/GraphBuilderRegionsTest.php",
+    "case": "draws the compensation path as a region of its own kind",
+    "status": "covered",
+    "reason": "Native behavior is asserted using context-bound Go transactions, native scheduled job values, or explicit computed-rule uncertainty as appropriate; PHP syntax is translated to the pinned framework contract.",
+    "evidence": "scanner/native_transactions_test.go",
+    "test": "scanner.TestNativeManualTransactionsAndCompensationAreContextBound"
+  },
+  {
+    "file": "tests/Unit/GraphBuilderRegionsTest.php",
+    "case": "calls a span a rollback once anything in it ran after the rollback",
+    "status": "covered",
+    "reason": "Native behavior is asserted using context-bound Go transactions, native scheduled job values, or explicit computed-rule uncertainty as appropriate; PHP syntax is translated to the pinned framework contract.",
+    "evidence": "scanner/native_transactions_test.go",
+    "test": "scanner.TestNativeRollbackWinsOnlyWithinItsOwnSpan"
+  },
+  {
+    "file": "tests/Unit/JobAnalyzerTest.php",
+    "case": "reads the retry envelope a job declares as properties",
+    "status": "covered",
+    "reason": "Native JobOptions() queue.Options is the authoritative typed retry envelope; literal options, durations and boolean promises are asserted.",
+    "test": "scanner.TestNativeJobOptionsReturnLiteral",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/JobAnalyzerTest.php",
+    "case": "reads a typed property, not only an untyped one",
+    "status": "covered",
+    "reason": "Native JobOptions() queue.Options is the authoritative typed retry envelope; literal options, durations and boolean promises are asserted.",
+    "test": "scanner.TestNativeJobOptionsReturnLiteral",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/JobAnalyzerTest.php",
+    "case": "treats a true property as the flag it is",
+    "status": "covered",
+    "reason": "Native JobOptions() queue.Options is the authoritative typed retry envelope; literal options, durations and boolean promises are asserted.",
+    "test": "scanner.TestNativeJobOptionsReturnLiteral",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/JobAnalyzerTest.php",
+    "case": "takes the value from a method whose body is just a return",
+    "status": "covered",
+    "reason": "Native JobOptions() queue.Options is the authoritative typed retry envelope; literal options, durations and boolean promises are asserted.",
+    "test": "scanner.TestNativeJobOptionsReturnLiteral",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/JobAnalyzerTest.php",
+    "case": "reports a fact the class computes rather than inventing a number for it",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeComputedJobOptionsStayUnknown",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/JobAnalyzerTest.php",
+    "case": "names the middleware class, not the chained configuration around it",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobMiddlewareNamesAndPlainJob",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/JobAnalyzerTest.php",
+    "case": "reads middleware declared as a class name without constructing it",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobMiddlewareNamesAndPlainJob",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/JobAnalyzerTest.php",
+    "case": "says nothing at all about a job that declares nothing",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobMiddlewareNamesAndPlainJob",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/JobGroupsTest.php",
+    "case": "reads a chain dispatched through the Bus facade, in order",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/JobGroupsTest.php",
+    "case": "reads a batch, and the entries written as ::class",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/JobGroupsTest.php",
+    "case": "reports a chain holding an entry it cannot name, and keeps the ones it can",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/JobGroupsTest.php",
+    "case": "leaves a domain method named chain alone",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/JobGroupsTest.php",
+    "case": "reports a group whose argument is not an array literal at all",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEmptyAndComputedJobGroups",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/JobGroupsTest.php",
+    "case": "is not a dispatch site when nothing was passed",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEmptyAndComputedJobGroups",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/JobGroupsTest.php",
+    "case": "puts the job withChain was called on at the head of the sequence",
+    "status": "not-applicable",
+    "reason": "Laravel Go v0.2.0 has NewChain(allJobs...).Dispatch(ctx). It has no pending dispatch object, withChain, static job dispatch, or chain appended to a dispatched head. Native complete ordered chains are tested separately.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/JobGroupsTest.php",
+    "case": "puts the dispatched job at the head of a chain appended to it",
+    "status": "not-applicable",
+    "reason": "Laravel Go v0.2.0 has NewChain(allJobs...).Dispatch(ctx). It has no pending dispatch object, withChain, static job dispatch, or chain appended to a dispatched head. Native complete ordered chains are tested separately.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/JobGroupsTest.php",
+    "case": "reads the head through the static dispatch verb",
+    "status": "not-applicable",
+    "reason": "Laravel Go v0.2.0 has NewChain(allJobs...).Dispatch(ctx). It has no pending dispatch object, withChain, static job dispatch, or chain appended to a dispatched head. Native complete ordered chains are tested separately.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/JobGroupsTest.php",
+    "case": "takes the head of a facade dispatch from its argument, not from the facade",
+    "status": "not-applicable",
+    "reason": "Laravel Go v0.2.0 has NewChain(allJobs...).Dispatch(ctx). It has no pending dispatch object, withChain, static job dispatch, or chain appended to a dispatched head. Native complete ordered chains are tested separately.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ListenerAnalyzerTest.php",
+    "case": "discovers an event \u2192 listener edge by convention",
+    "status": "not-applicable",
+    "reason": "Laravel Go does not discover listener classes by convention, invokable objects, PHP attributes, subscriber maps, string class@method names, or class/method tuples. Explicit laravel.Listen/ListenAtDispatch functions and ListenQueued factories are the only native registration contracts and are tested separately.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ListenerAnalyzerTest.php",
+    "case": "discovers an invokable listener",
+    "status": "not-applicable",
+    "reason": "Laravel Go does not discover listener classes by convention, invokable objects, PHP attributes, subscriber maps, string class@method names, or class/method tuples. Explicit laravel.Listen/ListenAtDispatch functions and ListenQueued factories are the only native registration contracts and are tested separately.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ListenerAnalyzerTest.php",
+    "case": "discovers subscriber handlers from listen() calls and the returned map",
+    "status": "not-applicable",
+    "reason": "Laravel Go does not discover listener classes by convention, invokable objects, PHP attributes, subscriber maps, string class@method names, or class/method tuples. Explicit laravel.Listen/ListenAtDispatch functions and ListenQueued factories are the only native registration contracts and are tested separately.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ListenerAnalyzerTest.php",
+    "case": "discovers a listener registered via the #[AsEventListener] attribute",
+    "status": "not-applicable",
+    "reason": "Laravel Go does not discover listener classes by convention, invokable objects, PHP attributes, subscriber maps, string class@method names, or class/method tuples. Explicit laravel.Listen/ListenAtDispatch functions and ListenQueued factories are the only native registration contracts and are tested separately.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ListenerAnalyzerTest.php",
+    "case": "discovers a listener registered via a class-level #[AsEventListener] attribute",
+    "status": "not-applicable",
+    "reason": "Laravel Go does not discover listener classes by convention, invokable objects, PHP attributes, subscriber maps, string class@method names, or class/method tuples. Explicit laravel.Listen/ListenAtDispatch functions and ListenQueued factories are the only native registration contracts and are tested separately.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ListenerAnalyzerTest.php",
+    "case": "resolves the Class@method and string-FQCN-key forms in $listen",
+    "status": "not-applicable",
+    "reason": "Laravel Go does not discover listener classes by convention, invokable objects, PHP attributes, subscriber maps, string class@method names, or class/method tuples. Explicit laravel.Listen/ListenAtDispatch functions and ListenQueued factories are the only native registration contracts and are tested separately.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ListenerAnalyzerTest.php",
+    "case": "resolves an aliased event import and the [Class, method] tuple form",
+    "status": "not-applicable",
+    "reason": "Laravel Go does not discover listener classes by convention, invokable objects, PHP attributes, subscriber maps, string class@method names, or class/method tuples. Explicit laravel.Listen/ListenAtDispatch functions and ListenQueued factories are the only native registration contracts and are tested separately.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ListenerAnalyzerTest.php",
+    "case": "resolves a single (non-array) listener value in $listen",
+    "status": "not-applicable",
+    "reason": "Laravel Go does not discover listener classes by convention, invokable objects, PHP attributes, subscriber maps, string class@method names, or class/method tuples. Explicit laravel.Listen/ListenAtDispatch functions and ListenQueued factories are the only native registration contracts and are tested separately.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ListenerAnalyzerTest.php",
+    "case": "reads the positional method argument of #[AsEventListener]",
+    "status": "not-applicable",
+    "reason": "Laravel Go does not discover listener classes by convention, invokable objects, PHP attributes, subscriber maps, string class@method names, or class/method tuples. Explicit laravel.Listen/ListenAtDispatch functions and ListenQueued factories are the only native registration contracts and are tested separately.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ListenerAnalyzerTest.php",
+    "case": "discovers a listener registered via the $listen array",
+    "status": "covered",
+    "reason": "Explicit laravel.Listen entries replace the PHP $listen registration array; aliases, duplicate registrations and absent registration are asserted.",
+    "test": "scanner.TestNativeEventDiscoveryDoesNotInventEventsOrListeners",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/ListenerAnalyzerTest.php",
+    "case": "does not duplicate a listener registered by both convention and $listen",
+    "status": "covered",
+    "reason": "Explicit laravel.Listen entries replace the PHP $listen registration array; aliases, duplicate registrations and absent registration are asserted.",
+    "test": "scanner.TestNativeEventDiscoveryDoesNotInventEventsOrListeners",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/ListenerAnalyzerTest.php",
+    "case": "does not emit an edge for a listener registered nowhere",
+    "status": "covered",
+    "reason": "Explicit laravel.Listen entries replace the PHP $listen registration array; aliases, duplicate registrations and absent registration are asserted.",
+    "test": "scanner.TestNativeEventDiscoveryDoesNotInventEventsOrListeners",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/ListenerAnalyzerTest.php",
+    "case": "connects a dispatched event to its listener in the graph",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventsAndChannelTabsRespectLifecycleBoundaries",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/ListenerReachesTheRouteTabTest.php",
+    "case": "puts the dispatched event on one node, not two",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventsAndChannelTabsRespectLifecycleBoundaries",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/ListenerReachesTheRouteTabTest.php",
+    "case": "keeps the listener reachable from the tab of the route that dispatches it",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeEventsAndChannelTabsRespectLifecycleBoundaries",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/MethodTracerJobGroupsTest.php",
+    "case": "records a Bus chain as one region, in dispatch order",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/MethodTracerJobGroupsTest.php",
+    "case": "numbers two chains in one method apart",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/MethodTracerJobGroupsTest.php",
+    "case": "records a batch, and the transaction it was dispatched inside, as separate regions",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/MethodTracerJobGroupsTest.php",
+    "case": "keeps the readable jobs of a chain and flags the method as dispatching an unknown one",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/MethodTracerJobGroupsTest.php",
+    "case": "records nothing for a domain method that happens to be called chain",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/MethodTracerJobGroupsTest.php",
+    "case": "still reads the chain and batch forms of the older Bus fixture",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/MethodTracerJobGroupsTest.php",
+    "case": "names the head of a pending dispatch without dispatching it twice",
+    "status": "not-applicable",
+    "reason": "Laravel Go v0.2.0 has no pending-head dispatch or withChain API. NewChain receives the entire sequence as values, and disabled grouping preserves ordinary dispatch facts.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/MethodTracerJobGroupsTest.php",
+    "case": "records the head of withChain, which no dispatch verb would report",
+    "status": "not-applicable",
+    "reason": "Laravel Go v0.2.0 has no pending-head dispatch or withChain API. NewChain receives the entire sequence as values, and disabled grouping preserves ordinary dispatch facts.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/MethodTracerJobGroupsTest.php",
+    "case": "leaves withChain unread when the feature is off, as it was before the feature",
+    "status": "not-applicable",
+    "reason": "Laravel Go v0.2.0 has no pending-head dispatch or withChain API. NewChain receives the entire sequence as values, and disabled grouping preserves ordinary dispatch facts.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/MethodTracerJobGroupsTest.php",
+    "case": "reads no chain at all when the feature is switched off",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupsCanBeDisabledWithoutHidingUnknownDispatch",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/MethodTracerJobGroupsTest.php",
+    "case": "reads no batch either, and still says when an entry could not be read",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupsCanBeDisabledWithoutHidingUnknownDispatch",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/ObserverAnalyzerTest.php",
+    "case": "discovers an observer registered via a single #[ObservedBy] attribute",
+    "status": "not-applicable",
+    "reason": "Laravel Go has no ObservedBy attributes, Model.observe registration, static/self model methods, or string observer class references. Native model hooks and explicitly registered model.Created/Updated/Deleted[T] listeners are tested in TestNativeModelObserversAndHooks.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ObserverAnalyzerTest.php",
+    "case": "discovers every observer in an #[ObservedBy([...])] array attribute",
+    "status": "not-applicable",
+    "reason": "Laravel Go has no ObservedBy attributes, Model.observe registration, static/self model methods, or string observer class references. Native model hooks and explicitly registered model.Created/Updated/Deleted[T] listeners are tested in TestNativeModelObserversAndHooks.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ObserverAnalyzerTest.php",
+    "case": "discovers an observer registered via Model::observe() in a provider",
+    "status": "not-applicable",
+    "reason": "Laravel Go has no ObservedBy attributes, Model.observe registration, static/self model methods, or string observer class references. Native model hooks and explicitly registered model.Created/Updated/Deleted[T] listeners are tested in TestNativeModelObserversAndHooks.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ObserverAnalyzerTest.php",
+    "case": "discovers an observer from the array form of Model::observe()",
+    "status": "not-applicable",
+    "reason": "Laravel Go has no ObservedBy attributes, Model.observe registration, static/self model methods, or string observer class references. Native model hooks and explicitly registered model.Created/Updated/Deleted[T] listeners are tested in TestNativeModelObserversAndHooks.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ObserverAnalyzerTest.php",
+    "case": "discovers a self/static::observe() call inside the model itself",
+    "status": "not-applicable",
+    "reason": "Laravel Go has no ObservedBy attributes, Model.observe registration, static/self model methods, or string observer class references. Native model hooks and explicitly registered model.Created/Updated/Deleted[T] listeners are tested in TestNativeModelObserversAndHooks.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ObserverAnalyzerTest.php",
+    "case": "resolves an aliased #[ObservedBy] import to the real observer FQCN",
+    "status": "not-applicable",
+    "reason": "Laravel Go has no ObservedBy attributes, Model.observe registration, static/self model methods, or string observer class references. Native model hooks and explicitly registered model.Created/Updated/Deleted[T] listeners are tested in TestNativeModelObserversAndHooks.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ObserverAnalyzerTest.php",
+    "case": "resolves a string-literal observer reference in observe()",
+    "status": "not-applicable",
+    "reason": "Laravel Go has no ObservedBy attributes, Model.observe registration, static/self model methods, or string observer class references. Native model hooks and explicitly registered model.Created/Updated/Deleted[T] listeners are tested in TestNativeModelObserversAndHooks.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ObserverAnalyzerTest.php",
+    "case": "de-duplicates an observer registered by both #[ObservedBy] and observe()",
+    "status": "covered",
+    "reason": "Native model hooks and typed lifecycle events preserve model identity, registration deduplication, alias resolution, and absence of unregistered observer links. The native graph uses model \u2192 typed event \u2192 listener rather than PHP observer classes.",
+    "test": "scanner.TestNativeModelObserversAndHooks",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/ObserverAnalyzerTest.php",
+    "case": "does not invent observers for a model that registers none",
+    "status": "covered",
+    "reason": "Native model hooks and typed lifecycle events preserve model identity, registration deduplication, alias resolution, and absence of unregistered observer links. The native graph uses model \u2192 typed event \u2192 listener rather than PHP observer classes.",
+    "test": "scanner.TestNativeModelObserversAndHooks",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/ObserverAnalyzerTest.php",
+    "case": "wires a model \u2192 observer edge into the graph",
+    "status": "covered",
+    "reason": "Native model hooks and typed lifecycle events preserve model identity, registration deduplication, alias resolution, and absence of unregistered observer links. The native graph uses model \u2192 typed event \u2192 listener rather than PHP observer classes.",
+    "test": "scanner.TestNativeModelObserversAndHooks",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/ObserverAnalyzerTest.php",
+    "case": "hangs the observer edge off the same model node as the fired-event edge",
+    "status": "covered",
+    "reason": "Native model hooks and typed lifecycle events preserve model identity, registration deduplication, alias resolution, and absence of unregistered observer links. The native graph uses model \u2192 typed event \u2192 listener rather than PHP observer classes.",
+    "test": "scanner.TestNativeModelObserversAndHooks",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/ProjectAnalyzerJobGroupsConfigTest.php",
+    "case": "switches the tracer off when the config says so",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupsCanBeDisabledWithoutHidingUnknownDispatch",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/ProjectAnalyzerJobGroupsConfigTest.php",
+    "case": "switches the tracer on when the config says so",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/ProjectAnalyzerJobGroupsConfigTest.php",
+    "case": "reads chains and batches when nothing was configured at all",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/ScheduleCommandLinkTest.php",
+    "case": "links a schedule to a command whose signature declares options",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeScheduleCommandsResolveOptionsAndUnknowns",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/ScheduleCommandLinkTest.php",
+    "case": "draws no edge to a command the application does not define",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeScheduleCommandsResolveOptionsAndUnknowns",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/ScheduleCommandLinkTest.php",
+    "case": "links a schedule that names its command by class",
+    "status": "not-applicable",
+    "reason": "Native Schedule.Command accepts a command-line string, not a command class. Command structs register their explicit Name(); string command linking is tested separately.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ScheduleExtractionTest.php",
+    "case": "reads the cadence off a legacy Kernel::schedule() chain",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeScheduleFrequencyComposition",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/ScheduleExtractionTest.php",
+    "case": "keeps the cron expression, not the word cron",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeScheduleFrequencyComposition",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/ScheduleExtractionTest.php",
+    "case": "records the guards that decide whether a due task actually runs",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeScheduleGuardsAndComputedCadence",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/ScheduleExtractionTest.php",
+    "case": "finds a scheduling closure passed to withSchedule() in bootstrap/app.php",
+    "status": "not-applicable",
+    "reason": "Native schedules are explicit Options.Schedule callbacks. Laravel Go v0.2.0 has no bootstrap withSchedule PHP closure or Schedule facade console registration syntax; native scheduler callbacks are exercised by the real fixture and scanner tests.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ScheduleExtractionTest.php",
+    "case": "reads the Schedule facade form out of routes/console.php",
+    "status": "not-applicable",
+    "reason": "Native schedules are explicit Options.Schedule callbacks. Laravel Go v0.2.0 has no bootstrap withSchedule PHP closure or Schedule facade console registration syntax; native scheduler callbacks are exercised by the real fixture and scanner tests.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ScheduleExtractionTest.php",
+    "case": "resolves a job scheduled by class name and keeps its timezone out of the cadence",
+    "status": "covered",
+    "reason": "Native behavior is asserted using context-bound Go transactions, native scheduled job values, or explicit computed-rule uncertainty as appropriate; PHP syntax is translated to the pinned framework contract.",
+    "evidence": "scanner/native_schedule_test.go",
+    "test": "scanner.TestNativeScheduledJobCarriesUTCSeparateFromCadence"
+  },
+  {
+    "file": "tests/Unit/ScheduleExtractionTest.php",
+    "case": "ignores a ->call() made on something that is not the scheduler",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeSchedulesKeepDistinctRunsAndClosureCalls",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/ScheduleExtractionTest.php",
+    "case": "separates two runs of one command by their cadence arguments",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeSchedulesKeepDistinctRunsAndClosureCalls",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/ScheduleExtractionTest.php",
+    "case": "reads the body of a scheduled closure, which has no class to read instead",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeSchedulesKeepDistinctRunsAndClosureCalls",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/ScheduleExtractionTest.php",
+    "case": "carries the closure so the tracer can descend from it",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeSchedulesKeepDistinctRunsAndClosureCalls",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/ScheduleExtractionTest.php",
+    "case": "leaves a command task without a closure body rather than inventing one",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeScheduleCommandsResolveOptionsAndUnknowns",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/ScheduleExtractionTest.php",
+    "case": "leaves a command task carrying no closure to descend into",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeScheduleCommandsResolveOptionsAndUnknowns",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/ScheduleSidebarTabsTest.php",
+    "case": "gives every scheduled task its own sidebar row",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "brain.TestScheduleRowsRetainMetadataOnlyForSchedules",
+    "evidence": "reachability_test.go"
+  },
+  {
+    "file": "tests/Unit/ScheduleSidebarTabsTest.php",
+    "case": "carries when and how a task runs on the row itself",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "brain.TestScheduleRowsRetainMetadataOnlyForSchedules",
+    "evidence": "reachability_test.go"
+  },
+  {
+    "file": "tests/Unit/ScheduleSidebarTabsTest.php",
+    "case": "emits the schedule payload in the manifest JSON, and only on schedule tabs",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "brain.TestScheduleRowsRetainMetadataOnlyForSchedules",
+    "evidence": "reachability_test.go"
+  },
+  {
+    "file": "tests/Unit/ScheduleSidebarTabsTest.php",
+    "case": "seeds each tab from its own schedule node",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "brain.TestScheduleRowsRetainMetadataOnlyForSchedules",
+    "evidence": "reachability_test.go"
+  },
+  {
+    "file": "tests/Unit/ScheduleSidebarTabsTest.php",
+    "case": "does not repeat a task that was analysed twice",
+    "status": "covered",
+    "reason": "Repeated source analysis produces one canonical schedule task and sidebar row.",
+    "evidence": "scanner/refresh_parity_test.go",
+    "test": "scanner.TestNativeRepeatedScheduleAnalysisDeduplicates"
+  },
+  {
+    "file": "tests/Unit/TransactionScopeStampingTest.php",
+    "case": "marks a node with the span it was reached from",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeTransactionRegionsDoNotLeakIntoOtherRouteTabs",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/TransactionScopeStampingTest.php",
+    "case": "does not dress a node in a rollback flag belonging to another span",
+    "status": "covered",
+    "reason": "Native behavior is asserted using context-bound Go transactions, native scheduled job values, or explicit computed-rule uncertainty as appropriate; PHP syntax is translated to the pinned framework contract.",
+    "evidence": "scanner/native_transactions_test.go",
+    "test": "scanner.TestNativeRollbackWinsOnlyWithinItsOwnSpan"
+  },
+  {
+    "file": "tests/Unit/TransactionScopeStampingTest.php",
+    "case": "reads the same whichever span reached the node first",
+    "status": "covered",
+    "reason": "Native behavior is asserted using context-bound Go transactions, native scheduled job values, or explicit computed-rule uncertainty as appropriate; PHP syntax is translated to the pinned framework contract.",
+    "evidence": "scanner/native_transactions_test.go",
+    "test": "scanner.TestNativeTransactionRegionOrderingAndMultipleKinds"
+  },
+  {
+    "file": "tests/Unit/TransactionScopesTest.php",
+    "case": "puts the body of a closure transaction inside the span",
+    "status": "covered",
+    "reason": "Native callbacks are func(context.Context) error closures; both short and block PHP function forms map to the same Go block closure and ownership boundary.",
+    "test": "scanner.TestTransactionsDoNotLeakToOtherClosures",
+    "evidence": "scanner/scanner_test.go"
+  },
+  {
+    "file": "tests/Unit/TransactionScopesTest.php",
+    "case": "reads an arrow function the same way",
+    "status": "covered",
+    "reason": "Native callbacks are func(context.Context) error closures; both short and block PHP function forms map to the same Go block closure and ownership boundary.",
+    "test": "scanner.TestTransactionsDoNotLeakToOtherClosures",
+    "evidence": "scanner/scanner_test.go"
+  },
+  {
+    "file": "tests/Unit/TransactionScopesTest.php",
+    "case": "follows a transaction opened on a named connection",
+    "status": "covered",
+    "reason": "Native behavior is asserted using context-bound Go transactions, native scheduled job values, or explicit computed-rule uncertainty as appropriate; PHP syntax is translated to the pinned framework contract.",
+    "evidence": "scanner/native_transactions_test.go",
+    "test": "scanner.TestNativeNamedConnectionsAndDomainTransactions"
+  },
+  {
+    "file": "tests/Unit/TransactionScopesTest.php",
+    "case": "takes the statements between beginTransaction and commit",
+    "status": "covered",
+    "reason": "Native behavior is asserted using context-bound Go transactions, native scheduled job values, or explicit computed-rule uncertainty as appropriate; PHP syntax is translated to the pinned framework contract.",
+    "evidence": "scanner/native_transactions_test.go",
+    "test": "scanner.TestNativeManualTransactionsAndCompensationAreContextBound"
+  },
+  {
+    "file": "tests/Unit/TransactionScopesTest.php",
+    "case": "closes the span at a rollback as well as at a commit",
+    "status": "covered",
+    "reason": "Native behavior is asserted using context-bound Go transactions, native scheduled job values, or explicit computed-rule uncertainty as appropriate; PHP syntax is translated to the pinned framework contract.",
+    "evidence": "scanner/native_transactions_test.go",
+    "test": "scanner.TestNativeManualTransactionsAndCompensationAreContextBound"
+  },
+  {
+    "file": "tests/Unit/TransactionScopesTest.php",
+    "case": "marks a catch block that rolls back as the compensation path",
+    "status": "covered",
+    "reason": "Native behavior is asserted using context-bound Go transactions, native scheduled job values, or explicit computed-rule uncertainty as appropriate; PHP syntax is translated to the pinned framework contract.",
+    "evidence": "scanner/native_transactions_test.go",
+    "test": "scanner.TestNativeManualTransactionsAndCompensationAreContextBound"
+  },
+  {
+    "file": "tests/Unit/TransactionScopesTest.php",
+    "case": "does not treat some other object's transaction() as a database one",
+    "status": "covered",
+    "reason": "Native behavior is asserted using context-bound Go transactions, native scheduled job values, or explicit computed-rule uncertainty as appropriate; PHP syntax is translated to the pinned framework contract.",
+    "evidence": "scanner/native_transactions_test.go",
+    "test": "scanner.TestNativeNamedConnectionsAndDomainTransactions"
+  },
+  {
+    "file": "tests/Unit/TransactionScopesTest.php",
+    "case": "leaves a method with no transaction entirely unmarked",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeTransactionRegionsDoNotLeakIntoOtherRouteTabs",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/TransactionScopesTest.php",
+    "case": "does not run a span past the end of the block that opened it",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeTransactionRegionsDoNotLeakIntoOtherRouteTabs",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/TransactionSpanReachesTheNodeTest.php",
+    "case": "carries the span identity from a controller hop onto its edge",
+    "status": "covered",
+    "reason": "Native invocation identity is preserved as an owner-bound region on nodes reached from the transaction callback. Slicing an outside route removes regions whose invoking owner is absent; no global flag leaks from a shared definition.",
+    "test": "scanner.TestNativeTransactionRegionsDoNotLeakIntoOtherRouteTabs",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/TransactionSpanReachesTheNodeTest.php",
+    "case": "leaves a hop outside the transaction with neither the flag nor an id",
+    "status": "covered",
+    "reason": "Native invocation identity is preserved as an owner-bound region on nodes reached from the transaction callback. Slicing an outside route removes regions whose invoking owner is absent; no global flag leaks from a shared definition.",
+    "test": "scanner.TestNativeTransactionRegionsDoNotLeakIntoOtherRouteTabs",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/TransactionSpanReachesTheNodeTest.php",
+    "case": "stamps that identity onto the node the builder makes",
+    "status": "covered",
+    "reason": "Native invocation identity is preserved as an owner-bound region on nodes reached from the transaction callback. Slicing an outside route removes regions whose invoking owner is absent; no global flag leaks from a shared definition.",
+    "test": "scanner.TestNativeTransactionRegionsDoNotLeakIntoOtherRouteTabs",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/TransactionSpanReachesTheNodeTest.php",
+    "case": "reads no spans at all when the detector is switched off",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeTransactionDetectionCanBeDisabled",
+    "evidence": "scanner/native_schedule_test.go"
+  },
+  {
+    "file": "tests/Unit/ValidationRulesExtractorTest.php",
+    "case": "detects a concrete rules() method",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeValidationRulesAndRequestLink",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/ValidationRulesExtractorTest.php",
+    "case": "extracts validation rows from rules() return arrays",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeValidationRulesAndRequestLink",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/ValidationRulesExtractorTest.php",
+    "case": "answers again once the file has changed",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeValidationRefreshDoesNotCacheIncompleteSource",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/ValidationRulesExtractorTest.php",
+    "case": "does not remember a file that is still being written",
+    "status": "covered",
+    "reason": "The native Go test asserts this behavioral contract using Laravel Go v0.2.0 declarations and the emitted graph.",
+    "test": "scanner.TestNativeValidationRefreshDoesNotCacheIncompleteSource",
+    "evidence": "scanner/native_metadata_test.go"
+  },
+  {
+    "file": "tests/Unit/ValidationRulesExtractorTest.php",
+    "case": "remembers that a file has no rules(), not just that it has one",
+    "status": "covered",
+    "reason": "Go deliberately strengthens the source contract: byte changes invalidate negative Rules discovery even with unchanged mtime/size; invalid Go returns an explicit error and preserves the previous scan instead of silently claiming no rules.",
+    "evidence": "scanner/refresh_parity_test.go",
+    "test": "scanner.TestNativeAbsentRulesCacheRefreshAndParseFailure"
+  },
+  {
+    "file": "tests/Unit/ValidationRulesExtractorTest.php",
+    "case": "answers identically for source handed over and for the file it came from",
+    "status": "not-applicable",
+    "reason": "The public Go scanner accepts a confined project root and reads source files; it has no separate arbitrary-source validation extractor API. Source parsing is tested through disposable file fixtures.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ValidationRulesExtractorTest.php",
+    "case": "reads source that never was a file",
+    "status": "not-applicable",
+    "reason": "The public Go scanner accepts a confined project root and reads source files; it has no separate arbitrary-source validation extractor API. Source parsing is tested through disposable file fixtures.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ValidationRulesExtractorTest.php",
+    "case": "says no rather than throwing when the source does not parse",
+    "status": "covered",
+    "reason": "Go deliberately strengthens the source contract: byte changes invalidate negative Rules discovery even with unchanged mtime/size; invalid Go returns an explicit error and preserves the previous scan instead of silently claiming no rules.",
+    "evidence": "scanner/refresh_parity_test.go",
+    "test": "scanner.TestNativeAbsentRulesCacheRefreshAndParseFailure"
+  },
+  {
+    "file": "tests/Unit/ValidationRulesExtractorTest.php",
+    "case": "does not mistake an abstract rules() for one it can read",
+    "status": "not-applicable",
+    "reason": "Go has no abstract rules methods. Interface signatures are not concrete model declarations; PHP abstract method AST distinction has no corresponding Go construct.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/ValidationRulesExtractorTest.php",
+    "case": "separates a rules() it cannot read from no rules() at all",
+    "status": "covered",
+    "reason": "Native behavior is asserted using context-bound Go transactions, native scheduled job values, or explicit computed-rule uncertainty as appropriate; PHP syntax is translated to the pinned framework contract.",
+    "evidence": "scanner/native_metadata_test.go",
+    "test": "scanner.TestNativeComputedValidationRulesDifferFromAbsentRules"
+  }
+]

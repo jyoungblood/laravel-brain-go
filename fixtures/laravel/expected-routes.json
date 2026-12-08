@@ -1,0 +1,9 @@
+[
+  {"method":"GET","uri":"/","name":"welcome","handler":"app/routes.welcome"},
+  {"method":"GET","uri":"/orders","name":"orders.index","handler":"app/handlers/orders.Index"},
+  {"method":"GET","uri":"/orders/count","name":"orders.count","handler":"app/handlers/orders.Count"},
+  {"method":"GET","uri":"/orders/page","name":"orders.page","handler":"app/handlers/orders.Page"},
+  {"method":"GET","uri":"/orders/{order}","name":"orders.show","handler":"app/handlers/orders.Show"},
+  {"method":"POST","uri":"/api/orders","name":"api.orders.store","handler":"app/handlers/orders.Store"},
+  {"method":"PUT","uri":"/orders/{order}","name":"orders.update","handler":"app/handlers/orders.Update"}
+]

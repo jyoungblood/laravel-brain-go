@@ -1,0 +1,11 @@
+# Native services and PHP facades
+
+Pinned Laravel Go v0.2.0 provides eager, typed application services through `Options.Services`, `BuildServices`, `Registrar.Services(value)` and `ServicesOf[T](ctx)`. `Registrar.Services` takes one `any` value, not a variadic argument list. The registered object's lifetime is the application lifetime. `ServicesOf` tests assignability to the requested type; it does not look up a string alias. See the pinned framework's `package.go` and `laravel.go`.
+
+Brain records source-resolvable package service registrations as provider-to-concrete edges and typed binding metadata. Typed lookup follows the native selected type; interfaces can have multiple candidates and are not proof of runtime registration. Ordinary package functions and imported selectors use Go symbol resolution. Configured source roots constrain providers just as they constrain other Go source; nested packages are supported. Unknown service values are diagnosed without inventing a concrete class. Calling an unrelated method named `Services` does not register a service.
+
+PHP's singleton/bind/scoped construction modes, `$bindings` arrays, string/dotted aliases, resolver closures, reordered named arguments and abstract/concrete string pairs have no corresponding native registration APIs. `declare(strict_types=1)`, abstract classes, `extends`, and case-insensitive PHP keywords are not Go syntax. Go's non-variadic `Registrar.Services` cannot accept a spread argument. Such original syntax tests are exclusions, not implementations of PHP's container inside Go.
+
+All original `FacadeAnalyzerTest` cases inspect subclasses of `Illuminate.Support.Facades.Facade`, static proxy accessors, or their string-key binding registries. Laravel Go has none of that facade inheritance/accessor registry. Go package APIs and typed services are tested independently; they must not be relabeled as PHP facade subclasses. Even the suite's empty/default directory cases are about that absent registry, not general source-discovery exclusions.
+
+Native validation: `scanner/config_test.go`, `scanner/providers_parity_test.go`, `scanner/graph_contract_parity_test.go`; actual framework behavior is exercised by the compiled fixture.

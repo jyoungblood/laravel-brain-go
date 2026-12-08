@@ -1,0 +1,1922 @@
+{
+  "baseline": "07df09a40269db5bdac7ec242141bb825eae4e51",
+  "framework": "go.laravel.com v0.2.0",
+  "regressions": [
+    {
+      "id": "refresh-inputs",
+      "behavior": "Every supported source and dependency input invalidates refreshed snapshots",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestRealScannerFingerprintCoversPackageTemplatesAndMetadata",
+          "source": "transport/surface_contract_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestEmbeddedViewInputsRefreshAfterAddEditDeleteAndConfiguration",
+          "source": "transport/view_input_contract_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestRealScannerWatchRetainsSnapshotAndRecoversAfterInvalidEdit",
+          "source": "transport/surface_contract_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestRefreshRejectsInvalidTabBeforePublishing",
+          "source": "transport/surface_contract_test.go"
+        }
+      ],
+      "review": "Surface implementation cross-reviewed by coverage reviewer; actual scanner-to-engine tests cover dependency/configuration/template additions, edits, deletion, parse failure and recovery."
+    },
+    {
+      "id": "source-contract",
+      "behavior": "Scanned custom/package templates open through source/history APIs",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestRealScannerCustomTemplateSourceAndRefresh",
+          "source": "transport/surface_contract_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestRealScannerTextTemplateSourceDoesNotExposePrivateText",
+          "source": "transport/surface_contract_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestRealScannerSourceUsesSnapshotUntilSuccessfulRefresh",
+          "source": "transport/surface_contract_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestRealScannerSourceNeverReadsConcurrentUnselectedSymlinkTarget",
+          "source": "transport/surface_contract_test.go"
+        }
+      ],
+      "review": "Coverage reviewer reproduced custom/hidden template boundaries. Orchestrator reviewed immutable snapshot reads; concurrent symlink regression confirms unselected source is never returned."
+    },
+    {
+      "id": "member-flow",
+      "behavior": "Real scanned service owners and promoted methods resolve Sidebar flow requests",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestRealScannerMethodFlowUsesInspectorOwnerAndPromotion",
+          "source": "transport/surface_contract_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestMethodFlowPreservesPrivatePackageAndAliasIdentity",
+          "source": "transport/view_input_contract_test.go"
+        }
+      ],
+      "review": "Coverage reviewer tested private-package identity and promoted aliases against real scans and surface owner/method selection."
+    },
+    {
+      "id": "namespace-filesystems",
+      "behavior": "Cross-file and imported embedded filesystem declarations resolve correctly",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNamespaceViewsResolveGoFilesystemDeclarations",
+          "source": "scanner/view_filesystems_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestApplicationViewsFollowExplicitEmbeddedFilesystem",
+          "source": "scanner/view_filesystems_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestEmbeddedViewsRecognizeExactTypeAliases",
+          "source": "scanner/view_filesystems_test.go"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "name": "TestNativeCrossFileEmbeddedNamespaceAndHiddenTemplate",
+          "source": "fixtures/laravel/tests/feature/view_contracts_test.go"
+        }
+      ],
+      "review": "Scanner reviewer cross-checked namespace and embed behavior against pinned native source; actual framework independently renders cross-file embedded templates."
+    },
+    {
+      "id": "resource-inflection",
+      "behavior": "Resource paths and model names match native framework inflection",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeAdapterResourceInflectionAndAPIConfiguration",
+          "source": "scanner/native_adapter_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeAdapterCompiledSourceContract",
+          "source": "scanner/native_adapter_test.go"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "name": "TestScannerNativeRouteCatalogue",
+          "source": "fixtures/laravel/tests/feature/scanner_contracts_test.go"
+        }
+      ],
+      "review": "Orchestrator checked shared compiled source and native route catalogue; scanner values compared with 19 actual framework registrations."
+    },
+    {
+      "id": "api-prefix",
+      "behavior": "Static API prefix declarations resolve without silently defaulting computed values",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeAdapterDynamicRouteConfigurationIsExplicit",
+          "source": "scanner/native_adapter_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeAdapterResourceInflectionAndAPIConfiguration",
+          "source": "scanner/native_adapter_test.go"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "name": "TestScannerNativeAPIPrefixDefaults",
+          "source": "fixtures/laravel/tests/feature/scanner_contracts_test.go"
+        }
+      ],
+      "review": "Orchestrator reviewed default/empty/static/dynamic distinction; pinned runtime oracle exercises actual API prefix defaults."
+    },
+    {
+      "id": "database-execution",
+      "behavior": "Native database execution and lazy consumption have correct effects and N+1 facts",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeDatabaseAPIInventory",
+          "source": "scanner/native_database_inventory_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeAdapterDatabaseExecutionsAndBuilders",
+          "source": "scanner/native_adapter_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeAdapterTypedDatabaseAliases",
+          "source": "scanner/native_adapter_test.go"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "name": "TestScannerNativeDatabaseExecutionBoundaries",
+          "source": "fixtures/laravel/tests/feature/scanner_contracts_test.go"
+        }
+      ],
+      "review": "Orchestrator reviewed positive executions and negative builders; independent inventory classifies 478 native public APIs, including 16 lazy iterators. Representative SQLite execution verified separately."
+    },
+    {
+      "id": "authorization",
+      "behavior": "All native direct/factory/alias and explicit-user ability forms remain connected",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeAdapterAuthorizationForms",
+          "source": "scanner/native_adapter_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeAdapterCompiledSourceContract",
+          "source": "scanner/native_adapter_test.go"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "name": "TestScannerNativeDatabaseExecutionBoundaries",
+          "source": "fixtures/laravel/tests/feature/scanner_contracts_test.go"
+        }
+      ],
+      "review": "Surface reviewer independently checked callable ability/factory/user signatures against pinned framework; compiled tests execute allow and deny paths."
+    },
+    {
+      "id": "delivery",
+      "behavior": "Mail and notification send/queue/bulk/typed forms resolve message rather than recipient",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeDeliveryUsesMessageArgumentAndAllSendForms",
+          "source": "scanner/delivery_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeDeliveryRealCompiledFixtureGraph",
+          "source": "scanner/delivery_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeMailTemplatesKeepHTMLAndTextRegistriesSeparate",
+          "source": "scanner/mail_views_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeMailTextTemplatesRespectEmbedAndNamespaceBoundaries",
+          "source": "scanner/mail_views_test.go"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "name": "TestNativeDeliveryAPIContracts",
+          "source": "fixtures/laravel/tests/feature/delivery_contracts_test.go"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "name": "TestNativeMailHTMLAndTextTemplateContracts",
+          "source": "fixtures/laravel/tests/feature/delivery_contracts_test.go"
+        }
+      ],
+      "review": "Surface reviewer independently checked native mail/notification message argument positions and all delivery forms; coverage reviewer checked separate HTML/text template registries."
+    },
+    {
+      "id": "assertion-parity",
+      "behavior": "Provenance partitions and dependency-budget boundaries retain original assertions",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "name": "TestProvenanceIncludesUnattachedNodesAndCallerFiles",
+          "source": "graph_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "name": "TestContextPackagesReserveBothEcosystems",
+          "source": "intelligence_test.go"
+        }
+      ],
+      "review": "Orchestrator reviewed exact provenance partition and backend/frontend dependency rows/omissions against original assertions; no injected smoke-only substitute."
+    },
+    {
+      "id": "transaction-membership",
+      "behavior": "Only executed queries using a transaction-bound context receive transaction membership",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeTransactionsIncludeExecutedFluentAndInferredModels",
+          "source": "scanner/native_transactions_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeTransactionExplicitIteratorAndCapturedYield",
+          "source": "scanner/native_transactions_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeTransactionContextDerivationsRetainValues",
+          "source": "scanner/native_transactions_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeTransactionIteratorCapturesConstructionContextAndMapsSynchronously",
+          "source": "scanner/native_transactions_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeTransactionIteratorContextsOnCompiledSource",
+          "source": "scanner/native_transactions_test.go"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "name": "TestScannerNativeTransactionIteratorContexts",
+          "source": "fixtures/laravel/tests/feature/scanner_contracts_test.go"
+        }
+      ],
+      "review": "Surface reviewer independently reproduced and re-ran explicit-iterator and derived-context failures. Orchestrator reviewed construction-context capture and synchronous callback boundaries. Native oracle asserts every actual query has an active transaction."
+    },
+    {
+      "id": "reachability-evidence",
+      "behavior": "Reached methods reach their owner; unfollowable references are discovered from actual graph evidence",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestNativeReachabilityDiscoversReferenceCaveats",
+          "source": "scanner/reachability_evidence_test.go"
+        }
+      ],
+      "review": "Orchestrator reviewed reached-owner propagation and reference discovery from actual provider/implements/embedding edges; source-level regression distinguishes ordinary unused declarations from tracer-blind interfaces."
+    },
+    {
+      "id": "json-resource-fields",
+      "behavior": "Native JSON field dominance, conflicts, and custom serialization uncertainty remain truthful",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestJSONFieldSelectionMatchesCompiledNativeFixture",
+          "source": "scanner/resources_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestCustomJSONSerializationPreservesUnknownBranches",
+          "source": "scanner/resources_test.go"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "name": "TestNativeJSONFieldSelection",
+          "source": "fixtures/laravel/tests/feature/serialization_contracts_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestJSONPointerEmbeddingAndReceiverDependentSerialization",
+          "source": "scanner/resources_test.go"
+        }
+      ],
+      "review": "Scanner reviewer independently extended orchestrator fix with nil-pointer embedding, exact JSON/Text marshaler signatures and receiver-dependent shared-type uncertainty. Coverage reviewer cross-checked dominance/order and actual compiled JSON outputs; all focused regressions passed."
+    },
+    {
+      "id": "context-precedence",
+      "behavior": "Valid explicit node selection takes precedence over route across library, HTTP, MCP and CLI",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "name": "TestContextNodeSelectionTakesPrecedenceOverRoute",
+          "source": "intelligence_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestRealScannerContextNodePrecedenceAcrossHTTPAndMCP",
+          "source": "transport/contract_audit_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/cmd/laravel-brain",
+          "name": "TestCLIContextNodeTakesPrecedenceOverRoute",
+          "source": "cmd/laravel-brain/main_test.go"
+        }
+      ],
+      "review": "Surface reviewer reproduced original node-precedence behavior and independently tested real scanner results through HTTP, MCP and saved-snapshot CLI. Orchestrator verified the pinned exporter and library regression."
+    },
+    {
+      "id": "surface-selection-errors",
+      "behavior": "Missing selections and unknown nodes preserve original HTTP status contracts",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestRealScannerHTTPMissingSelectionsMatchAPIContract",
+          "source": "transport/contract_audit_test.go"
+        }
+      ],
+      "review": "Orchestrator cross-checked the original API contract and surface reviewer regressions using actual scanner graphs; missing selections and unknown nodes are tested separately."
+    },
+    {
+      "id": "edge-multiplicity",
+      "behavior": "Distinct executable callsites preserve repeated graph edges with stable identity; synthetic relations remain deduplicated",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestScannedEdgeOccurrencesKeepStableContentIdentity",
+          "source": "scanner/edge_identity_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestDistinctFrameworkCallsitesRetainRepeatedEdges",
+          "source": "scanner/edge_identity_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestRepeatedRouteGroupRegistrationsKeepCallsiteIdentity",
+          "source": "scanner/edge_identity_test.go"
+        }
+      ],
+      "review": "Orchestrator reviewed semantic hash plus physical-callsite occurrence assignment and restoration across nested runner calls; tests require exact edge-count delta, all prior IDs, cold/cache equality and deduplicated usage callers. Scanner peer review found the route fast path initially bypassed callsite tracking; orchestrator reproduced and fixed it, with a repeated-group versus shared-helper regression."
+    },
+    {
+      "id": "history-node-resolution",
+      "behavior": "Real scanned nodes resolve their own Git history through both HTTP and MCP",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestRealScannerHistoryResolvesNodeAcrossHTTPAndMCP",
+          "source": "transport/contract_audit_test.go"
+        }
+      ],
+      "review": "Surface reviewer replaced a synthetic smoke assertion with multi-file Git commits, actual scan, HTTP and MCP assertions for hashes, author, subject and before/after source."
+    },
+    {
+      "id": "schema-warning-contract",
+      "behavior": "Missing foreign-key indexes report risk, columns and target table; fresh clean schema removes stale findings",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "name": "TestCatalogueApplyReplacesOldFindingsAndKeepsSource",
+          "source": "catalogue/catalogue_test.go"
+        }
+      ],
+      "review": "Coverage reviewer compared original table-schema assertions; orchestrator reviewed missing-index formatting and clean-state replacement regression."
+    },
+    {
+      "id": "round2-graph-ownership",
+      "behavior": "Derived snapshots and graph slices do not mutate or alias caller-owned metadata",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "name": "TestBuildScanOwnsInputsWithoutChangingCallerGraph",
+          "source": "graph_adversarial_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "name": "TestGraphCopiesTypedMetadataWithoutAliasing",
+          "source": "graph_adversarial_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "name": "TestGraphCopiesPreserveNestedNullMetadata",
+          "source": "graph_adversarial_test.go"
+        }
+      ],
+      "review": "Scanner reviewer independently reproduced nested null-container corruption in the initial fix. Orchestrator corrected it, then reviewer reran snapshot ownership, typed metadata isolation and full null-preservation regressions."
+    },
+    {
+      "id": "round2-sqlite-metadata",
+      "behavior": "SQLite nullable primary keys, legal user tables and implicit FK targets; PostgreSQL unknown estimates; removed schema metadata remain accurate",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "name": "TestSQLiteCatalogueMatchesActualPrimaryKeyNullability",
+          "source": "catalogue/adversarial_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "name": "TestSQLiteCatalogueKeepsLegalNamesAndResolvesImplicitForeignKeys",
+          "source": "catalogue/adversarial_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "name": "TestCatalogueRemovalClearsAllLiveSchemaEvidence",
+          "source": "catalogue/adversarial_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "name": "TestRowEstimatesDistinguishUnavailableFromEmpty",
+          "source": "catalogue/adversarial_test.go"
+        }
+      ],
+      "review": "Scanner reviewer checked SQLite PK/nullability and implicit-key resolution against actual insert/constraint oracles. PostgreSQL pre-ANALYZE -1 and post-ANALYZE numeric estimates were verified on a disposable real server; MySQL checks also passed."
+    },
+    {
+      "id": "round2-security-refresh",
+      "behavior": "Rebuilt route security removes propagated findings after dependency or finding removal",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "name": "TestRebuiltRouteSecurityDropsDisconnectedFindings",
+          "source": "graph_adversarial_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "name": "TestSecurityReportReplacementRetainsOtherReportsAndRemovesStaleNodes",
+          "source": "security_refresh_test.go"
+        }
+      ],
+      "review": "Scanner reviewer checked propagated-versus-direct finding provenance, disconnected dependencies and report-label replacement. Root regressions preserve other reports and remove obsolete report nodes without dangling edges."
+    },
+    {
+      "id": "round2-go-bindings",
+      "behavior": "Assignments and scoped transaction/string/function bindings follow actual Go evaluation semantics",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestTransactionContextAssignmentsRespectGoBindingSemantics",
+          "source": "scanner/transaction_bindings_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestAssignmentsCaptureParallelFunctionsAndStringValues",
+          "source": "scanner/transaction_bindings_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestCompoundStringAssignmentRetainsPrefix",
+          "source": "scanner/transaction_bindings_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestTransactionBindingsMatchCompiledNativeSource",
+          "source": "scanner/transaction_bindings_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestTransactionsFollowSelectAndTypeSwitchBindings",
+          "source": "scanner/transaction_bindings_test.go"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "name": "TestNativeTransactionBindingSemantics",
+          "source": "fixtures/laravel/tests/feature/transaction_bindings_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestTransactionsFollowInvokedClosuresButNotStoredBodies",
+          "source": "scanner/transaction_bindings_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestStoredClosureAliasKeepsFunctionValue",
+          "source": "scanner/transaction_bindings_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestTransactionExpressionsAndClosureExitStates",
+          "source": "scanner/transaction_bindings_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestClosureDeferredCleanupEndsAtInvocationExit",
+          "source": "scanner/transaction_bindings_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestIteratorCallbackWritesMakeLaterContextUncertain",
+          "source": "scanner/transaction_bindings_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestHTTPConstructorsCaptureArgumentValues",
+          "source": "scanner/value_capture_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "name": "TestHTTPFieldConstructorsCaptureArgumentValues",
+          "source": "scanner/value_capture_test.go"
+        }
+      ],
+      "review": "Surface reviewer independently reproduced parenthesized operands, closure return-path mutation and deferred rollback; fixes passed independent probes and focused race checks. Scanner reviewer found and fixed field-client argument capture; coverage reviewer checked conditional/request mutation negatives. Shared native source executes both branch outcomes and validates real query lifetime after closure cleanup. Final surface peer review verified iterator callback exit-state joins against the untouched zero-row path and both empty/nonempty runtime outcomes."
+    },
+    {
+      "id": "round2-transport-boundaries",
+      "behavior": "Concurrent scans, cancelled waiters and Git path identities preserve request boundaries",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestRefreshCancellationDoesNotWaitForAnotherScanner",
+          "source": "transport/adversarial_contract_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestMethodFlowUsesTheEngineScannerSerialization",
+          "source": "transport/adversarial_contract_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestFileHistoryTreatsScannedPathsAsLiteral",
+          "source": "transport/adversarial_contract_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestSnapshotSourceSurvivesDeletionUntilRefreshSucceeds",
+          "source": "transport/adversarial_contract_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestRulesPreflightRejectsDirectoryBeforeWritingAnyTarget",
+          "source": "transport/adversarial_contract_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestFileHistoryIgnoresInheritedGitRepositorySelection",
+          "source": "transport/adversarial_contract_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestMethodFlowRejectsNilScannerResult",
+          "source": "transport/adversarial_contract_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "name": "TestFileHistoryIgnoresInheritedPathspecModes",
+          "source": "transport/adversarial_contract_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/cmd/laravel-brain",
+          "name": "TestCLIVersionReportsOutputFailure",
+          "source": "cmd/laravel-brain/adversarial_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/cmd/laravel-brain",
+          "name": "TestCLIMCPFailedRescanPreservesSavedSnapshotAndServesGraph",
+          "source": "cmd/laravel-brain/adversarial_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/cmd/laravel-brain",
+          "name": "TestCLIRulesPreflightDoesNotPartiallyWrite",
+          "source": "cmd/laravel-brain/adversarial_test.go"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/cmd/laravel-brain",
+          "name": "TestCLIServeReportsStartupOutputFailure",
+          "source": "cmd/laravel-brain/adversarial_test.go"
+        }
+      ],
+      "review": "Surface reviewer checked cancellable scan serialization and captured-source boundaries; independent pathspec-mode probe caught inherited Git literal-mode interference and was fixed. Orchestrator reviewed real Git, directory preflight and CLI writer-error regressions."
+    },
+    {
+      "id": "round2-ui-request-order",
+      "behavior": "Superseded or deselected inspector requests cannot overwrite current node state",
+      "status": "resolved",
+      "tests": [
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/inspector_requests.test.tsx",
+          "name": "source ignores stale failures while the current request is pending"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/inspector_requests.test.tsx",
+          "name": "source keeps the latest selection when responses arrive backwards"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/inspector_requests.test.tsx",
+          "name": "source discards requests after deselection"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/inspector_requests.test.tsx",
+          "name": "history ignores stale failures while the current request is pending"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/inspector_requests.test.tsx",
+          "name": "history keeps the latest selection when responses arrive backwards"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/inspector_requests.test.tsx",
+          "name": "history discards requests after deselection"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/inspector_requests.test.tsx",
+          "name": "usages ignores stale failures while the current request is pending"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/inspector_requests.test.tsx",
+          "name": "usages keeps the latest selection when responses arrive backwards"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/inspector_requests.test.tsx",
+          "name": "usages discards requests after deselection"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/inspector_requests.test.tsx",
+          "name": "method flow ignores stale failures while the current request is pending"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/inspector_requests.test.tsx",
+          "name": "method flow keeps the latest selection when responses arrive backwards"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/inspector_requests.test.tsx",
+          "name": "method flow discards requests after deselection"
+        }
+      ],
+      "review": "Orchestrator reviewed AbortController plus active-request guards in all four inspector hooks. Deferred promises test reverse completion, deselection and stale failures; exact Vitest source/name evidence is required by the gate."
+    },
+    {
+      "id": "round2-tagged-integration",
+      "behavior": "Development integration scans its active build tags and retains configuration through rescan",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "integration",
+          "package": "github.com/jyoungblood/laravel-brain-go/integration/laravel",
+          "name": "TestIntegrationUsesDevelopmentBuildTagsAcrossRescans",
+          "source": "integration/laravel/enabled_test.go"
+        },
+        {
+          "stage": "integration-disabled",
+          "package": "github.com/jyoungblood/laravel-brain-go/integration/laravel",
+          "name": "TestOrdinaryBuildCannotRegisterBrain",
+          "source": "integration/laravel/disabled_test.go"
+        }
+      ],
+      "review": "Orchestrator reviewed shared build-tag options for scan and fingerprint. Native runtime tests exercise braindev/additional tags with excluded invalid ordinary source and HTTP/MCP rescans; normal builds still omit Brain."
+    },
+    {
+      "id": "round3-graph-context",
+      "behavior": "Rebuilt graph tabs omit stale reachability and context exports own all mutable containers.",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "graph_round3_test.go",
+          "name": "TestGraphMetadataRoundTripPreservesNativeJSONValues"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "graph_round3_test.go",
+          "name": "TestBuildScanRepeatedlyPreservesDerivedEvidence"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "graph_round3_test.go",
+          "name": "TestMergeGraphsOwnsAllInputMetadata"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "intelligence_round3_test.go",
+          "name": "TestContextExportCannotMutatePublishedSnapshot"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "security_round3_test.go",
+          "name": "TestReportReplacementMovesFindingBetweenSourceAndReportNode"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "source": "catalogue/round3_transitions_test.go",
+          "name": "TestCatalogueRefreshKeepsExternalFindingsAcrossSchemaTransitions"
+        }
+      ],
+      "review": "Root reviewed derived reachability removal before tab construction and ownership of all context result containers, then independently reran focused graph/catalogue race regressions including native JSON metadata and report/schema transitions."
+    },
+    {
+      "id": "round3-generics",
+      "behavior": "Concrete generic and defined/alias selector paths resolve actual Go fields and methods without inventing ambiguous targets.",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/generic_selectors_test.go",
+          "name": "TestGenericSelectorsMatchCompiledGoSource"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/generic_selectors_test.go",
+          "name": "TestGenericAliasChangesRecomputeCachedSelectorTargets"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "source": "fixtures/laravel/tests/feature/generic_selectors_test.go",
+          "name": "TestNativeGenericSelectorContracts"
+        }
+      ],
+      "review": "Coverage reviewer independently reproduced lexical type-parameter shadowing, slice-wrapper fallback and defined-type promoted inspector targets, then verified fixes with external source probes and real compiled Go. Shared fixture checks19 native cases, positive targets and eight unresolved generic bodies; cold/cache alias edits agree. Full scanner race and native fixture tests pass."
+    },
+    {
+      "id": "round3-transport",
+      "behavior": "Saved snapshot comparisons and MCP numeric/request ID contracts preserve externally visible behavior.",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round3_contract_test.go",
+          "name": "TestRound3MCPIntegerClassifierMatchesExactDecimalOracle"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round3_contract_test.go",
+          "name": "TestRound3ReloadedSnapshotUnchangedTabs"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round3_contract_test.go",
+          "name": "TestRound3MCPIntegralJSONArguments"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round3_contract_test.go",
+          "name": "TestRound3MCPRejectsInvalidRequestIDsWithoutRescanning"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/cmd/laravel-brain",
+          "source": "cmd/laravel-brain/round3_snapshot_test.go",
+          "name": "TestRound3CLIExistingSnapshotTracksContentAndConfiguration"
+        }
+      ],
+      "review": "Root reviewed serialized content comparisons and exact decimal integrality against advertised bounded schemas. Tests reject fractional/null IDs before scanner calls or snapshot writes, retain ID spelling, and distinguish genuine content/config changes through the CLI. An independent exact math/big.Rat oracle agrees across23,600 generated signed decimal/exponent spellings."
+    },
+    {
+      "id": "round3-background",
+      "behavior": "Development integration tracks stress work through native application background lifecycle.",
+      "status": "resolved",
+      "tests": [
+        {
+          "stage": "integration",
+          "package": "github.com/jyoungblood/laravel-brain-go/integration/laravel",
+          "source": "integration/laravel/round3_lifecycle_test.go",
+          "name": "TestRound3StressWorkParticipatesInApplicationShutdown"
+        }
+      ],
+      "review": "Root checked the native background implementation and required an actual app oracle: originating request cancellation does not end work, WaitBackground waits while the target is blocked, then returns after release with one successful request."
+    },
+    {
+      "id": "round3-viewer",
+      "behavior": "Tab request identity survives A-to-B-to-A selection and retries; Mermaid exports retain nested work and encode text safely.",
+      "status": "resolved",
+      "tests": [
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round3_contracts.test.tsx",
+          "name": "returning to a pending tab cannot apply its earlier request"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round3_contracts.test.tsx",
+          "name": "a failed tab can be retried without selecting a different tab"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round3_contracts.test.tsx",
+          "name": "method export preserves nested branch and loop descendants"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round3_contracts.test.tsx",
+          "name": "graph export parses node end and title Group"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round3_contracts.test.tsx",
+          "name": "graph export parses node ordinary and title Group\nwith newline"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round3_contracts.test.tsx",
+          "name": "method export joins branch exits and stops return paths"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round3_contracts.test.tsx",
+          "name": "sequence export treats labels as text for title GET /path"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round3_contracts.test.tsx",
+          "name": "sequence export treats labels as text for title GET /path\nlabel"
+        }
+      ],
+      "review": "Surface reviewer independently checked request-version and cache guards, retry reset and cleanup, nested branch/terminal export edges and separator-safe sequence labels. All eight new tests and the full32-test jsdom suite passed; actual Mermaid parsers validate exported syntax. Loop/callback containers retain conservative source-format semantics. Removed a copied Rust-only geometry command/config with no test files and its stale README instructions; all actual viewer tests remain."
+    },
+    {
+      "id": "round4-scanner-bindings",
+      "behavior": "Native tuple, type-switch and container bindings resolve correct call targets without inventing key/value targets.",
+      "status": "resolved",
+      "review": "Coverage reviewer independently reproduced parenthesized tuple assignments, iter.Seq/Seq2 aliases and named callable conversions, then reran original probes and shared compiling Go/native HTTP oracles after fixes. Reviewed conversion-before-invocation order, lexical shadowing, bounded recursion, key/value/yield distinctions and unresolved generic parameters. Full scanner race, compiled native contracts and fixture vet pass; source frozen.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/round4_bindings_test.go",
+          "name": "TestRound4CachedControlBindingsFollowBuildSelection"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/round4_bindings_test.go",
+          "name": "TestRound4ControlFlowPreservesReceiverTypes"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/round4_bindings_test.go",
+          "name": "TestRound4TupleBindingsUseDeclaredFunctionSignatures"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/round4_bindings_test.go",
+          "name": "TestRound4ScannerMatchesCompiledControlFlow"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "source": "fixtures/laravel/tests/feature/controlflow_contracts_test.go",
+          "name": "TestRound4CompiledControlFlowContracts"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "source": "fixtures/laravel/tests/feature/controlflow_contracts_test.go",
+          "name": "TestRound4NativeHTTPThroughControlFlow"
+        }
+      ]
+    },
+    {
+      "id": "round4-publication-shutdown",
+      "behavior": "Scanner result ownership preserves publication atomicity and CLI shutdown drains active requests.",
+      "status": "resolved",
+      "review": "Root independently reviewed ownership before enrichment/publication and shutdown completion signaling, then race-ran all new transport/CLI regressions: active requests drain, the grace deadline closes leftovers, rejected/oversized requests have no effects, and failed or canceled publication retains the prior snapshot.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round4_publication_test.go",
+          "name": "TestRound4CancellationDuringScanRetainsPublishedSnapshot"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round4_publication_test.go",
+          "name": "TestRound4ReusedScannerSnapshotCannotMutateFailedPublication"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round4_request_limits_test.go",
+          "name": "TestRound4HTTPBodyLimitsRejectBeforeRescan"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round4_request_limits_test.go",
+          "name": "TestRound4RejectedMethodsDoNotExecuteMutation"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/cmd/laravel-brain",
+          "source": "cmd/laravel-brain/round4_shutdown_test.go",
+          "name": "TestRound4ServeWaitsForActiveRequestDuringShutdown"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/cmd/laravel-brain",
+          "source": "cmd/laravel-brain/round4_shutdown_test.go",
+          "name": "TestRound4ServeClosesRequestsAfterShutdownDeadline"
+        }
+      ]
+    },
+    {
+      "id": "round4-catalogue-context",
+      "behavior": "SQLite identifiers and composite FK coverage match real database semantics; context budgets and fences preserve honest output.",
+      "status": "resolved",
+      "review": "Root checked exact-budget overflow reporting and delimiter sizing against valid Go source containing Markdown. Independently race-ran actual SQLite FK deletion query plans for reordered, interleaved, partial and expression indexes, plus SQL-valid mixed-case names; ASCII-only folding preserves distinct Unicode names.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "source": "catalogue/round4_indexes_test.go",
+          "name": "TestCompositeForeignKeyCoverageMatchesSQLiteLookup"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "source": "catalogue/round4_indexes_test.go",
+          "name": "TestSQLiteForeignKeyIdentifiersFollowActualColumnNames"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "source": "catalogue/round4_indexes_test.go",
+          "name": "TestSQLiteTableMatchingPreservesDistinctUnicodeNames"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "intelligence_round4_test.go",
+          "name": "TestContextReportsMandatoryMetadataBudgetOverflow"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "intelligence_round4_test.go",
+          "name": "TestContextKeepsMarkdownFencesInsideGoSource"
+        }
+      ]
+    },
+    {
+      "id": "round4-viewer-orchestration",
+      "behavior": "App navigation, native HTTP verb filters and stress job lifecycle match their underlying hook and API contracts.",
+      "status": "resolved",
+      "review": "Surface reviewer found and independently reproduced the cached-A/pending-B/cached-A inspector gap, then verified the completed-selection fix. Initial eight new App/hook, method-filter and stress-lifecycle regressions pass; no browser inspection. Final42-test viewer suite and TypeScript build pass. Surface reviewer also checked native multi-method selection, explicit literal-pipe tokens and per-verb cache/poll isolation. Added an actual Sidebar test for native method-array forwarding; all new tests are required by the full gate.",
+      "tests": [
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/navigation_contracts.test.tsx",
+          "name": "a failed selected tab retries through the actual application"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/navigation_contracts.test.tsx",
+          "name": "browser history returning to no tab clears the graph and inspector"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round4_peer_navigation.test.tsx",
+          "name": "returning to a cached tab while another loads restores its route inspector"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/stress_lifecycle.test.tsx",
+          "name": "a missing stress job stops polling and clears its saved job ID"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/stress_lifecycle.test.tsx",
+          "name": "an unmounted stress poll cannot clear a newer route animation"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/stress_lifecycle.test.tsx",
+          "name": "non-JSON HTTP errors stop stress polling"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/stress_lifecycle.test.tsx",
+          "name": "user content type overrides form defaults case-insensitively"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/stress_lifecycle.test.tsx",
+          "name": "multi-method routes send one selected HTTP verb"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/stress_lifecycle.test.tsx",
+          "name": "the route inspector preserves a literal pipe in an explicit HTTP method"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/route_methods.test.tsx",
+          "name": "HEAD and extension methods are filterable route verbs"
+        }
+      ]
+    },
+    {
+      "id": "round5-transport",
+      "behavior": "Method-flow scan ownership, pre-scan viewer recovery, canonical loopback authorities and lossless bounded Git churn.",
+      "status": "resolved",
+      "review": "Scanner reviewer independently reviewed canonical host/default-port matching with forbidden authority syntax, pre-scan static asset separation, method-flow cloning inside the scan gate and NUL-framed bounded Git churn. Focused race tests and native integration authority tests passed; original failure logs retained.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round5_contract_test.go",
+          "name": "TestMethodFlowScanOwnsReusableScannerResult"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round5_contract_test.go",
+          "name": "TestViewerAssetsRemainAvailableBeforeInitialScan"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round5_contract_test.go",
+          "name": "TestViewerAuthorityUsesCanonicalHostAndDefaultPort"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/churn_paths_test.go",
+          "name": "TestGitChurnPreservesUnusualSourcePaths"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/churn_paths_test.go",
+          "name": "TestGitChurnTruncationNeverInventsPaths"
+        },
+        {
+          "stage": "integration",
+          "package": "github.com/jyoungblood/laravel-brain-go/integration/laravel",
+          "source": "integration/laravel/round5_contracts_test.go",
+          "name": "TestRound5CanonicalLoopbackAuthorities"
+        }
+      ]
+    },
+    {
+      "id": "round5-graph",
+      "behavior": "Security findings survive cyclic propagation and split graph fragments resolve endpoints after merging.",
+      "status": "resolved",
+      "review": "Surface reviewer independently exercised split endpoint resolution and rejected duplicate IDs, conflicting nodes/edges and unresolved final endpoints. Cyclic security rebuilds and existing merge/security tests passed with race detection; root also reviewed the direct-evidence snapshot and deferred final validation.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "graph_round5_test.go",
+          "name": "TestRound5SecurityCyclesRetainDirectFindingsAcrossRebuilds"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "graph_round5_merge_test.go",
+          "name": "TestRound5MergeResolvesEndpointsAcrossFragments"
+        }
+      ]
+    },
+    {
+      "id": "round5-captures",
+      "behavior": "Mutable Go closure captures retain possible invocation targets instead of freezing declaration-time values.",
+      "status": "resolved",
+      "review": "Scanner reviewer independently reproduced parenthesized address/assignment gaps in the initial fix; surface normalized declaration identities and added the exact compiled/scanner regressions. Independent nil/shadow controls, scanner race and native runtime race pass. Root reviewed immutable AST indexing and conservative candidate propagation.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/closure_capture_test.go",
+          "name": "TestClosuresDoNotFreezeMutableFunctionCaptures"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "source": "fixtures/laravel/tests/feature/closure_capture_test.go",
+          "name": "TestNativeClosuresReadCapturedVariablesAtInvocation"
+        }
+      ]
+    },
+    {
+      "id": "round5-stress-state",
+      "behavior": "Stress forms isolate route identity, preserve configuration/result age, validate persisted results and support native wildcard names.",
+      "status": "resolved",
+      "review": "Root independently reviewed persisted cache shape validation, route/mount isolation, result timestamps and safe own-property wildcard lookup; native framework verifies accepted wildcard names and rejects an empty catch-all. Full52-test UI suite, TypeScript build and lint passed. Source frozen before full acceptance.",
+      "tests": [
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round5_stress_contracts.test.tsx",
+          "name": "malformed saved stress data cannot crash the inspector"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round5_stress_contracts.test.tsx",
+          "name": "distinct routes sharing method and URI do not share stress configuration"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round5_stress_contracts.test.tsx",
+          "name": "returning to a stress form preserves its selected application URL"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round5_stress_contracts.test.tsx",
+          "name": "reopening results does not reset the last run timestamp"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round5_stress_contracts.test.tsx",
+          "name": "native wildcard name /round5/{constructor} renders without inherited object properties"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round5_stress_contracts.test.tsx",
+          "name": "native wildcard name /round5/{toString} renders without inherited object properties"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round5_stress_contracts.test.tsx",
+          "name": "native wildcard name /round5/{__proto__} renders without inherited object properties"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round5_stress_contracts.test.tsx",
+          "name": "native catch-all parameters stay required and preserve path segments"
+        },
+        {
+          "stage": "integration",
+          "package": "github.com/jyoungblood/laravel-brain-go/integration/laravel",
+          "source": "integration/laravel/round5_contracts_test.go",
+          "name": "TestRound5NativeWildcardRuntimeContract"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round5_stress_contracts.test.tsx",
+          "name": "distinct viewer mounts do not share stress configuration"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round5_stress_contracts.test.tsx",
+          "name": "a pending job resumes only for its own route and preserves its target URL"
+        }
+      ]
+    },
+    {
+      "id": "round5-sqlite-comparisons",
+      "behavior": "SQLite foreign-key index coverage respects collation, affinity, rowid and STRICT ANY rules; ambiguous metadata is reported as unknown.",
+      "status": "resolved",
+      "review": "Surface reviewer independently reproduced the numeric-parent/text-child false coverage, then verified the fixed native DELETE plan and finding. Reviewed persisted collation/STRICT metadata, compound permutations, rowid exception and truthful unknown classification. Eleven collation cases,25 affinity cases,two STRICT ANY cases and prior SQL boundary regressions passed race checks; source frozen before final acceptance.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "source": "catalogue/round5_collation_test.go",
+          "name": "TestRound5ForeignKeyCoverageRespectsSQLiteComparisonCollation"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "source": "catalogue/round5_affinity_test.go",
+          "name": "TestRound5ForeignKeyCoverageMatchesSQLiteAffinity"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "source": "catalogue/round5_affinity_test.go",
+          "name": "TestRound5SQLiteAnyAffinityRespectsStrictTables"
+        }
+      ]
+    },
+    {
+      "id": "round6-lexical-types",
+      "behavior": "Local Go type identities, readable labels and parenthesized assignments preserve native lexical semantics.",
+      "status": "resolved",
+      "review": "Root independently reviewed declaration-aware inventory and lexical bindings, verified nested block restoration, and reproduced a local-type label regression in the first fix. Declaration labels were corrected; independent scanner race tests passed. Shared compiled native fixtures cover method results and actual HTTP request URLs; cached OS-specific builds match cold scans.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/local_types_test.go",
+          "name": "TestLocalTypesRespectLexicalDeclarations"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/local_types_test.go",
+          "name": "TestLocalTypeAliasShadowsImportedPackage"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/local_types_test.go",
+          "name": "TestLocalTypeDeclarationsRemainDistinctAcrossCachedBuilds"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/assignment_values_test.go",
+          "name": "TestParenthesizedAssignmentsPreserveBindingIdentity"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/round6_peer_test.go",
+          "name": "TestLocalTypeNodesKeepReadableDeclarationLabels"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/round6_peer_test.go",
+          "name": "TestLocalTypeScopesRestoreOuterDeclaration"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "source": "fixtures/laravel/tests/feature/local_types_test.go",
+          "name": "TestNativeLocalTypeResolution"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "source": "fixtures/laravel/tests/feature/assignment_values_test.go",
+          "name": "TestNativeParenthesizedAssignments"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "source": "fixtures/laravel/tests/feature/assignment_values_test.go",
+          "name": "TestNativeParenthesizedRequestURL"
+        }
+      ]
+    },
+    {
+      "id": "round6-reachability-ownership",
+      "behavior": "Reachability analysis, groups and tabs own nested evidence containers.",
+      "status": "resolved",
+      "review": "Surface reviewer independently checked cloned entry IDs and unfollowable-reference evidence for analysis, groups and tabs; mutation regressions and root/catalogue race tests passed.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "reachability_round6_test.go",
+          "name": "TestRound6ReachabilityReportsOwnNestedContainers"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "reachability_round6_test.go",
+          "name": "TestRound6ReachabilityTabOwnsNestedEvidence"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "reachability_round6_test.go",
+          "name": "TestRound6ReachabilityGroupsOwnNestedEvidence"
+        }
+      ]
+    },
+    {
+      "id": "round6-report-paths",
+      "behavior": "Security report paths respect producer-specific URI versus literal filename encoding.",
+      "status": "resolved",
+      "review": "Surface reviewer checked producer-specific decoding against literal percent-named files and SARIF URI paths; exact attribution and prior report refresh tests pass.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "security_round6_test.go",
+          "name": "TestRound6ReportPathsRespectProducerEncoding"
+        }
+      ]
+    },
+    {
+      "id": "round6-graph-projections",
+      "behavior": "Actual generated graph fragments merge compatible region and ERD edge projections while rejecting genuine conflicts.",
+      "status": "resolved",
+      "review": "Surface reviewer reproduced a second failure using the actual native fixture: ERD relationship edge types conflicted with lifecycle projections. Compatible aliases now merge in both orders; real conflicts still fail. Root also identified explicit-null region conversion and verified its regression fix. Original external15-tab scanner merge and persisted JSON merge pass; final root/catalogue race and peer review complete.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "graph_round6_merge_test.go",
+          "name": "TestRound6MergeReconstructsRegionsFromActualSplitTabs"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "graph_round6_merge_test.go",
+          "name": "TestRound6MergeProjectedRegionsRetainsConflictAndOwnershipChecks"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "graph_round6_merge_test.go",
+          "name": "TestRound6MergeERDEdgeProjectionKeepsRealConflictsRejected"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "graph_round6_merge_test.go",
+          "name": "TestRound6MergePreservesExplicitNullRegions"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "graph_round6_integration_test.go",
+          "name": "TestRound6MergeActualNativeApplicationTabs"
+        }
+      ]
+    },
+    {
+      "id": "round6-sqlite-namespaces",
+      "behavior": "SQLite metadata stays in the selected main schema despite temporary shadows or pragma-named application tables.",
+      "status": "resolved",
+      "review": "Surface reviewer independently exercised quoted identifiers, main/TEMP collisions and attached schemas after direct main-qualified PRAGMA changes. All introspection-name collision regressions and root/catalogue race tests pass.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "source": "catalogue/round6_namespaces_test.go",
+          "name": "TestRound6SQLiteInspectionKeepsMainSchemaWithTemporaryShadows"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "source": "catalogue/round6_namespaces_test.go",
+          "name": "TestRound6SQLiteInspectionAllowsPragmaNamedApplicationTables"
+        }
+      ]
+    },
+    {
+      "id": "round6-transport",
+      "behavior": "Stress jobs use every approved local address without DNS rebinding; history preserves path whitespace and refreshed churn drops expired annotations.",
+      "status": "resolved",
+      "review": "Coverage reviewer independently checked one-time DNS approval, pinned-address immutability, cancellation of active bodies and queued jobs, ignored arbitrary dial hostnames, shared connection deadline, exact Git-prefix whitespace and expired churn replacement. All owner regressions and independent overlay probes pass under race detection.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round6_stress_test.go",
+          "name": "TestStressTriesEveryApprovedLoopbackAddress"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round6_stress_test.go",
+          "name": "TestStressNormalizesLocalDNSNamesBeforeApproval"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round6_stress_test.go",
+          "name": "TestStressRejectsMixedPublicAndLoopbackResolution"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round6_history_test.go",
+          "name": "TestFileHistoryPreservesWhitespaceInProjectPrefix"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round6_churn_test.go",
+          "name": "TestRankRiskRemovesExpiredChurnAnnotations"
+        }
+      ]
+    },
+    {
+      "id": "round6-viewer-actions",
+      "behavior": "Source selection scrolls within the same file; overwrite confirmation follows selected targets; clipboard failures remain truthful.",
+      "status": "resolved",
+      "review": "Core reviewer independently reviewed same-file scroll dependencies, target-bound overwrite confirmation, frozen selection during writes and truthful clipboard fallback. Eight focused regressions, all60 frontend tests, lint, TypeScript/build and native integration race tests pass. Native routing disproved lowercase HTTP-method support and the contract now records uppercase normalization.",
+      "tests": [
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round6_source_selection.test.tsx",
+          "name": "selecting another method in the same file scrolls to its source line"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round6_rules_confirmation.test.tsx",
+          "name": "changing rules targets with checkbox invalidates the previous overwrite confirmation"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round6_rules_confirmation.test.tsx",
+          "name": "changing rules targets with all invalidates the previous overwrite confirmation"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round6_rules_confirmation.test.tsx",
+          "name": "changing rules targets with none invalidates the previous overwrite confirmation"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round6_rules_confirmation.test.tsx",
+          "name": "rules selection controls remain frozen while generating the selected targets"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round6_export_copy.test.tsx",
+          "name": "export reports clipboard success only when copying succeeds (fallback false)"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round6_export_copy.test.tsx",
+          "name": "export reports clipboard success only when copying succeeds (fallback true)"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round6_export_copy.test.tsx",
+          "name": "export reports clipboard success only when copying succeeds (fallback undefined)"
+        },
+        {
+          "stage": "integration",
+          "package": "github.com/jyoungblood/laravel-brain-go/integration/laravel",
+          "source": "integration/laravel/round6_native_test.go",
+          "name": "TestNativeHandleNormalizesRegisteredMethodTokens"
+        }
+      ]
+    },
+    {
+      "id": "round7-callable-values",
+      "behavior": "Function literals retain executable invocation links; address-taken callable values remain explicitly uncertain while earlier copies stay independent.",
+      "status": "resolved",
+      "review": "Scanner implementation independently reviewed by root; compiled native fixtures and additional future-assignment/cross-file/copy negative probes verified.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/round7_callables_test.go",
+          "name": "TestRound7CallableValuesPreserveGoInvocationSemantics"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/round7_callables_test.go",
+          "name": "TestRound7CrossFileGlobalCallablePointersRemainUncertain"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "source": "fixtures/laravel/tests/feature/round7_callables_test.go",
+          "name": "TestRound7NativeCallableValueSemantics"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/round7_callables_test.go",
+          "name": "TestRound7AddressedConcreteReceiverKeepsItsStaticType"
+        }
+      ]
+    },
+    {
+      "id": "round7-interface-methods",
+      "behavior": "Interface aliases, embeddings and native type aliases preserve valid implementation candidates and reject signature/selector mismatches.",
+      "status": "resolved",
+      "review": "Scanner implementation independently reviewed by root; native dispatch and go/types alias identity oracles, defined-type and hidden/ambiguous member negatives verified.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/round7_interfaces_test.go",
+          "name": "TestRound7InterfaceAliasesEmbeddedMethodsAndNamedValues"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/round7_interfaces_test.go",
+          "name": "TestRound7InterfaceCandidatesRejectHiddenAndAmbiguousMethods"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/round7_peer_test.go",
+          "name": "TestRound7InterfaceSignaturesRespectGoTypeAliases"
+        },
+        {
+          "stage": "framework",
+          "package": "app/tests/feature",
+          "source": "fixtures/laravel/tests/feature/round7_interfaces_test.go",
+          "name": "TestRound7NativeInterfaceListenersAndCalls"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/round7_peer_test.go",
+          "name": "TestRound7InterfaceSignatureAliasesDoNotFlattenDefinedTypes"
+        }
+      ]
+    },
+    {
+      "id": "round7-route-selection",
+      "behavior": "Exact native route identity takes precedence over case-folded convenience; ambiguous matches fail explicitly.",
+      "status": "resolved",
+      "review": "Core implementation independently reviewed by coverage reviewer; actual framework route case behavior and exact/ambiguous context selection verified.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go",
+          "source": "intelligence_round7_test.go",
+          "name": "TestRound7ContextResolvesExactNativeRouteBeforeCaseFoldedMatch"
+        },
+        {
+          "stage": "integration",
+          "package": "github.com/jyoungblood/laravel-brain-go/integration/laravel",
+          "source": "integration/laravel/round7_route_case_test.go",
+          "name": "TestNativeRoutesPreservePathCase"
+        }
+      ]
+    },
+    {
+      "id": "round7-sqlite-constraints",
+      "behavior": "SQLite coverage handles repeated equality/index slots and compatible comparison choices; partial-index predicate uncertainty stays explicit.",
+      "status": "resolved",
+      "review": "Core implementation independently reviewed by root and coverage reviewer; live SQLite planner and enforcement probes verify repeated slots, comparison choices and explicit partial-index uncertainty.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "source": "catalogue/round7_lookup_test.go",
+          "name": "TestRound7RepeatedForeignKeyColumnsUseActualSQLiteIndex"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "source": "catalogue/round7_partial_test.go",
+          "name": "TestRound7PartialForeignKeyIndexCoverageRemainsExplicitlyUnknown"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "source": "catalogue/round7_partial_test.go",
+          "name": "TestRound7RepeatedIndexColumnCollationsMustAllSupportLookup"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/catalogue",
+          "source": "catalogue/round7_peer_test.go",
+          "name": "TestRound7RepeatedForeignKeyUsesCompatibleComparison"
+        }
+      ]
+    },
+    {
+      "id": "round7-graph-identity",
+      "behavior": "Canvas metadata cannot overwrite canonical graph identity, including real native schedule nodes.",
+      "status": "resolved",
+      "review": "UI implementation independently reviewed by scanner reviewer; actual native schedule graph and shared hook conversion verified.",
+      "tests": [
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round7_graph_identity.test.tsx",
+          "name": "native schedule metadata cannot overwrite the tab graph node kind"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round7_graph_identity.test.tsx",
+          "name": "full graph and tab graph retain the same canonical schedule kind"
+        }
+      ]
+    },
+    {
+      "id": "round7-viewer-selection",
+      "behavior": "Canvas selection and inspector share state; navigation clears search/debounces and advertised source-file search works.",
+      "status": "resolved",
+      "review": "UI implementation independently reviewed by scanner reviewer; actual SVG, controlled Toolbar and composed App selection/history/debounce/file-search tests verified.",
+      "tests": [
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round7_selection_state.test.tsx",
+          "name": "inspector selection and SVG selection stay in sync for external selection and close"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round7_selection_state.test.tsx",
+          "name": "tab navigation clears both the search input and applied graph query"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round7_selection_state.test.tsx",
+          "name": "a pending search debounce cannot reappear after navigating or returning through history"
+        },
+        {
+          "runner": "vitest",
+          "stage": "frontend",
+          "source": "frontend/tests/round7_selection_state.test.tsx",
+          "name": "the advertised file search matches source paths and trims pasted whitespace"
+        }
+      ]
+    },
+    {
+      "id": "round7-snapshot-history",
+      "behavior": "Git history remains available for deleted snapshot-authorized source while rejecting unselected paths and replacement symlinks.",
+      "status": "resolved",
+      "review": "Root implementation independently reviewed by surface reviewer; real Git deletion history, snapshot membership and replacement-symlink negative tests verified.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round7_history_test.go",
+          "name": "TestHistoryRemainsAvailableForDeletedSnapshotSource"
+        }
+      ]
+    },
+    {
+      "id": "round7-native-tool-filters",
+      "behavior": "Direct Go graph-tool calls accept native string slices and reject invalid filter containers instead of silently returning all nodes.",
+      "status": "resolved",
+      "review": "Root implementation independently reviewed by surface reviewer; native string slices and malformed-container negatives verified alongside transport tests.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round7_tools_test.go",
+          "name": "TestToolGraphFilterAcceptsNativeStringSlices"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/transport",
+          "source": "transport/round7_tools_test.go",
+          "name": "TestToolGraphFilterRejectsInvalidContainers"
+        }
+      ]
+    },
+    {
+      "id": "release-captured-model",
+      "behavior": "Fresh CLI scaffold executes the same supported workflow that Brain reports; captured model mutation retains static model identity without restoring callable certainty.",
+      "status": "resolved",
+      "review": "Root fix independently reviewed by surface reviewer; focused race tests plus native ticket execution and separate mutable function/named-function/interface negative probes passed. Runtime route/schedule comparison and packaged fresh-app HTTP checks are mandatory in verify.sh.",
+      "tests": [
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/release_validation_test.go",
+          "name": "TestReleaseTransactionRetainsCapturedModelIdentity"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/release_validation_test.go",
+          "name": "TestReleaseCapturedModelPointerKeepsStaticType"
+        },
+        {
+          "stage": "go",
+          "package": "github.com/jyoungblood/laravel-brain-go/scanner",
+          "source": "scanner/release_validation_test.go",
+          "name": "TestReleaseWorkflowGraphMatchesNativeBehavior"
+        },
+        {
+          "stage": "release",
+          "package": "app/tests/feature",
+          "source": "fixtures/release-app/tests/feature/tickets_test.go",
+          "name": "TestOpeningTicketRunsRegisteredListenerAndJob"
+        },
+        {
+          "stage": "release",
+          "package": "app/tests/feature",
+          "source": "fixtures/release-app/tests/feature/tickets_test.go",
+          "name": "TestTicketValidationAndMissingRecord"
+        },
+        {
+          "stage": "release",
+          "package": "app/tests/feature",
+          "source": "fixtures/release-app/tests/feature/tickets_test.go",
+          "name": "TestTicketPolicyAllowsOnlyTheOwner"
+        },
+        {
+          "stage": "release",
+          "package": "app/tests/feature",
+          "source": "fixtures/release-app/tests/feature/tickets_test.go",
+          "name": "TestRegisteredListenerQueuesTheRightTicket"
+        },
+        {
+          "stage": "release",
+          "package": "app/tests/feature",
+          "source": "fixtures/release-app/tests/feature/tickets_test.go",
+          "name": "TestRecordTicketJobWritesTheAudit"
+        },
+        {
+          "stage": "release",
+          "package": "app/tests/feature",
+          "source": "fixtures/release-app/tests/feature/inventory_test.go",
+          "name": "TestReleaseRuntimeInventory"
+        },
+        {
+          "stage": "release",
+          "package": "app/tests/feature",
+          "source": "fixtures/release-app/tests/feature/welcome_test.go",
+          "name": "TestTheWelcomePageRenders"
+        },
+        {
+          "stage": "release",
+          "package": "app/tests/feature",
+          "source": "fixtures/release-app/tests/feature/api_test.go",
+          "name": "TestTheAPIReportsLaravelsVersion"
+        }
+      ]
+    }
+  ]
+}

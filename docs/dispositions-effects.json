@@ -1,0 +1,1058 @@
+[
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "classifies each cache method by what it does to cache state",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheAllNativeStateMethods",
+    "reason": "All 13 upstream state-category variants use native counterparts, including Has, zero-duration permanent Put/Remember, and negative Increment for decrement.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "reads a literal key",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheKindsKeysTTLAndStores",
+    "reason": "Native cache package and aliased import classify operations, static/constructed/computed keys, contextual TTL positions and Use store chains; PHP helper calls translate to package calls.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "renders a concatenated key with its variable parts in braces",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheKindsKeysTTLAndStores",
+    "reason": "Native cache package and aliased import classify operations, static/constructed/computed keys, contextual TTL positions and Use store chains; PHP helper calls translate to package calls.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "renders an interpolated key the same way as a concatenated one",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheFormattedKeyEquivalent",
+    "reason": "Native fmt.Sprintf and concatenation produce the same named key placeholders and deduplicate.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "names a key held in a class constant rather than guessing its value",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "Go constants are compile-time values, not PHP class-constant symbolic strings. Native constant resolution is tested in CacheBulkAndRemainingMethods.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "says the key is computed instead of printing the variable holding it",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheKindsKeysTTLAndStores",
+    "reason": "Native cache package and aliased import classify operations, static/constructed/computed keys, contextual TTL positions and Use store chains; PHP helper calls translate to package calls.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "reports no key at all for a call that clears the whole store",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheKindsKeysTTLAndStores",
+    "reason": "Native cache package and aliased import classify operations, static/constructed/computed keys, contextual TTL positions and Use store chains; PHP helper calls translate to package calls.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "records a literal TTL against the argument each method puts it in",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheKindsKeysTTLAndStores",
+    "reason": "Native cache package and aliased import classify operations, static/constructed/computed keys, contextual TTL positions and Use store chains; PHP helper calls translate to package calls.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "records the store a chain names",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheKindsKeysTTLAndStores",
+    "reason": "Native cache package and aliased import classify operations, static/constructed/computed keys, contextual TTL positions and Use store chains; PHP helper calls translate to package calls.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "records a store named through driver() too",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "Laravel Go v0.2.0 selects stores using cache.Use; it has no driver method. Native store selection is covered independently.",
+    "evidence": "docs/EFFECTS.md"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "leaves the store empty when it is not a literal",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheKindsKeysTTLAndStores",
+    "reason": "Native cache package and aliased import classify operations, static/constructed/computed keys, contextual TTL positions and Use store chains; PHP helper calls translate to package calls.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "records declared tags",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "Laravel Go v0.2.0 cache has no tagged-cache API; PHP Cache::tags has no native equivalent.",
+    "evidence": "docs/EFFECTS.md"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "records a store and tags from the same chain",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "Laravel Go v0.2.0 cache has no tagged-cache API; PHP Cache::tags has no native equivalent.",
+    "evidence": "docs/EFFECTS.md"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "shows a non-literal tag as the expression it is",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "Laravel Go v0.2.0 cache has no tagged-cache API; PHP Cache::tags has no native equivalent.",
+    "evidence": "docs/EFFECTS.md"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "reads the cache() helper given one key",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheKindsKeysTTLAndStores",
+    "reason": "Native cache package and aliased import classify operations, static/constructed/computed keys, contextual TTL positions and Use store chains; PHP helper calls translate to package calls.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "treats the cache() helper given an array as a write, keyed by the array keys",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheBulkAndRemainingMethods",
+    "reason": "Native PutMany map literal records supplied keys and write TTL.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "follows an operation called on the bare cache() repository",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheKindsKeysTTLAndStores",
+    "reason": "Native cache package and aliased import classify operations, static/constructed/computed keys, contextual TTL positions and Use store chains; PHP helper calls translate to package calls.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "follows a chain built on the bare cache() repository",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires cache()->tags(...)->forget tags metadata. Laravel Go has no cache helper or tags API; native Use chains are independently covered.",
+    "evidence": "docs/EFFECTS.md"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "resolves the facade through an import alias",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheKindsKeysTTLAndStores",
+    "reason": "Native cache package and aliased import classify operations, static/constructed/computed keys, contextual TTL positions and Use store chains; PHP helper calls translate to package calls.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "ignores a get() on something that is not the cache",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheUnrelatedShapesStayAbsent",
+    "reason": "Unrelated typed collaborator get/forget/tags chains and helper, unexecuted generic function value and native repository builders emit no cache operation.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "does not choke on a first-class callable",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheNegativeUnknownTTLAndCallable",
+    "reason": "Unrelated Get and a generic function value emit no cache operation; unknown duration remains null.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationDetectorTest.php",
+    "case": "gives two calls that say the same thing the same signature",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheOwnershipDeduplicationRoundTrip",
+    "reason": "Identical Forget operations at distinct source spans collapse to one signature and survive JSON.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationGraphTest.php",
+    "case": "attaches every cache operation an action performs to its node",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheKindsKeysTTLAndStores",
+    "reason": "Multiple native cache operations retain distinct state categories on their owning function by default.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationGraphTest.php",
+    "case": "reaches a cache call nested inside a branch",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheOwnershipDeduplicationRoundTrip",
+    "reason": "Branch operations belong to service rather than caller; duplicate signatures collapse; graph JSON retains metadata.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationGraphTest.php",
+    "case": "separates reads, writes, invalidations and locks on one action",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheKindsKeysTTLAndStores",
+    "reason": "Multiple native cache operations retain distinct state categories on their owning function by default.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationGraphTest.php",
+    "case": "reports one row for a key the same method forgets twice",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheOwnershipDeduplicationRoundTrip",
+    "reason": "Branch operations belong to service rather than caller; duplicate signatures collapse; graph JSON retains metadata.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationGraphTest.php",
+    "case": "leaves a node that touches no cache without the key entirely",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheNegativeUnknownTTLAndCallable",
+    "reason": "No-cache function omits cacheOps entirely.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationGraphTest.php",
+    "case": "attributes a service cache call to the service, not to the action above it",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheOwnershipDeduplicationRoundTrip",
+    "reason": "Branch operations belong to service rather than caller; duplicate signatures collapse; graph JSON retains metadata.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationGraphTest.php",
+    "case": "survives the round trip through the graph JSON",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheOwnershipDeduplicationRoundTrip",
+    "reason": "Branch operations belong to service rather than caller; duplicate signatures collapse; graph JSON retains metadata.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationGraphTest.php",
+    "case": "detects cache operations by default, with nobody asking for them",
+    "status": "covered",
+    "test": "scanner.TestConformanceCacheKindsKeysTTLAndStores",
+    "reason": "Multiple native cache operations retain distinct state categories on their owning function by default.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationGraphTest.php",
+    "case": "attaches nothing anywhere once the feature is switched off",
+    "status": "covered",
+    "test": "scanner.TestConformanceEffectsDisableBeforeDetectionPreservesFlow",
+    "reason": "Feature-off bypasses detector branch and removes typed flow effects while ordinary calls still appear; no metadata key survives.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationGraphTest.php",
+    "case": "switched off means the detection never ran, not that its answers were dropped",
+    "status": "covered",
+    "test": "scanner.TestConformanceEffectsDisableBeforeDetectionPreservesFlow",
+    "reason": "Feature-off bypasses detector branch and removes typed flow effects while ordinary calls still appear; no metadata key survives.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationGraphTest.php",
+    "case": "charts the same flow either way, minus the cache typing",
+    "status": "covered",
+    "test": "scanner.TestConformanceEffectsDisableBeforeDetectionPreservesFlow",
+    "reason": "Feature-off bypasses detector branch and removes typed flow effects while ordinary calls still appear; no metadata key survives.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationsConfigTest.php",
+    "case": "detects cache operations when the config says nothing at all",
+    "status": "covered",
+    "test": "scanner.TestConformanceEffectsDisableBeforeDetectionPreservesFlow",
+    "reason": "Go bool DisableCacheOperations replaces PHP truthiness configuration; default enabled and explicit disabled paths are exercised.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationsConfigTest.php",
+    "case": "detects cache operations when the config turns them on",
+    "status": "covered",
+    "test": "scanner.TestConformanceEffectsDisableBeforeDetectionPreservesFlow",
+    "reason": "Go bool DisableCacheOperations replaces PHP truthiness configuration; default enabled and explicit disabled paths are exercised.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationsConfigTest.php",
+    "case": "detects none when the config turns them off",
+    "status": "covered",
+    "test": "scanner.TestConformanceEffectsDisableBeforeDetectionPreservesFlow",
+    "reason": "Go bool DisableCacheOperations replaces PHP truthiness configuration; default enabled and explicit disabled paths are exercised.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/CacheOperationsConfigTest.php",
+    "case": "treats a falsy config value as off",
+    "status": "covered",
+    "test": "scanner.TestConformanceEffectsDisableBeforeDetectionPreservesFlow",
+    "reason": "Go bool DisableCacheOperations replaces PHP truthiness configuration; default enabled and explicit disabled paths are exercised.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "reports the verb and the literal URL of a facade call",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPVerbsLiteralSendAndDefaults",
+    "reason": "Native package request verbs, Send method argument, literal host and null undeclared settings are asserted with default options.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "sees through the builder to the verb, and keeps what the builder declared",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPBuilderPrecedenceAndBaseURL",
+    "reason": "Immutable builder variable retains timeout/retry and native base URL path joining; call-site timeout overrides builder.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "leaves retry and timeout null when the code declares neither",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPVerbsLiteralSendAndDefaults",
+    "reason": "Native package request verbs, Send method argument, literal host and null undeclared settings are asserted with default options.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "folds a literal base URL into the path the verb was given",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPBuilderPrecedenceAndBaseURL",
+    "reason": "Immutable builder variable retains timeout/retry and native base URL path joining; call-site timeout overrides builder.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "names the config key when that is where the address comes from",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPConstructedConfigAndDynamic",
+    "reason": "Config keys are reported without reading environment; concatenation/Sprintf preserve static prefix; unknown parameter URL remains dynamic.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "keeps the readable prefix of a constructed URL and marks it as partly computed",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPConstructedConfigAndDynamic",
+    "reason": "Config keys are reported without reading environment; concatenation/Sprintf preserve static prefix; unknown parameter URL remains dynamic.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "reads an interpolated URL the same way as a concatenated one",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPConstructedConfigAndDynamic",
+    "reason": "Config keys are reported without reading environment; concatenation/Sprintf preserve static prefix; unknown parameter URL remains dynamic.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "claims nothing about a URL held in a variable",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPConstructedConfigAndDynamic",
+    "reason": "Config keys are reported without reading environment; concatenation/Sprintf preserve static prefix; unknown parameter URL remains dynamic.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "takes the verb out of send()",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPVerbsLiteralSendAndDefaults",
+    "reason": "Native package request verbs, Send method argument, literal host and null undeclared settings are asserted with default options.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "follows a pending request parked in a variable",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPBuilderPrecedenceAndBaseURL",
+    "reason": "Immutable builder variable retains timeout/retry and native base URL path joining; call-site timeout overrides builder.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "reports a pool as the one concurrent call it is",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "Laravel Go v0.2.0 httpclient has no Pool API or pooled request aggregate. Native goroutine calls are individually represented and tested.",
+    "evidence": "docs/EFFECTS.md"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "ignores facade calls that are not requests",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPSourceOnlyNegativeAndFlowLocations",
+    "reason": "Nonrequests/unrelated methods ignored; loop, closure, conditional, defer and return requests each attributed once; no-call node omits key.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "does not mistake an ordinary get() for a request",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPSourceOnlyNegativeAndFlowLocations",
+    "reason": "Nonrequests/unrelated methods ignored; loop, closure, conditional, defer and return requests each attributed once; no-call node omits key.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "reports a call on a client constructed in the same method",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPNetClientAndRequests",
+    "reason": "Native net/http.Client timeout and NewRequest/WithContext method/URL are recovered.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "reports an inline client and marks the async verbs async",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPAsyncPropertiesAndMethodBoundaries",
+    "reason": "Native goroutines report async requests; property initialization is confined to current method; settings never leak into another method.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "prefers a per-request timeout over the client default",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPBuilderPrecedenceAndBaseURL",
+    "reason": "Immutable builder variable retains timeout/retry and native base URL path joining; call-site timeout overrides builder.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "follows a client assigned to a property of this class",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPAsyncPropertiesAndMethodBoundaries",
+    "reason": "Native goroutines report async requests; property initialization is confined to current method; settings never leak into another method.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "says nothing about a client it never saw constructed",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "Native declared *http.Client type identifies HTTP semantics without observing construction; retaining a typed call with unknown settings intentionally improves over PHP untyped-client omission.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "reports curl_exec with what the handle was told",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "PHP curl handles/options do not exist in Go or Laravel Go. Native net/http request/client source paths have separate tests.",
+    "evidence": "docs/EFFECTS.md"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "takes the URL from a later curl_setopt as readily as from curl_init",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "PHP curl handles/options do not exist in Go or Laravel Go. Native net/http request/client source paths have separate tests.",
+    "evidence": "docs/EFFECTS.md"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "reports file_get_contents on a visible http URL",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "PHP file_get_contents can fetch URLs; Go os.ReadFile is strictly local and has no URL-fetch semantics. Native outbound calls use net/http.",
+    "evidence": "docs/EFFECTS.md"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "leaves file_get_contents alone when nothing proves it is a URL",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "PHP file_get_contents can fetch URLs; Go os.ReadFile is strictly local and has no URL-fetch semantics. Native outbound calls use net/http.",
+    "evidence": "docs/EFFECTS.md"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "finds a call inside a loop",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPSourceOnlyNegativeAndFlowLocations",
+    "reason": "Nonrequests/unrelated methods ignored; loop, closure, conditional, defer and return requests each attributed once; no-call node omits key.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "finds a call inside a closure passed to another call",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPSourceOnlyNegativeAndFlowLocations",
+    "reason": "Nonrequests/unrelated methods ignored; loop, closure, conditional, defer and return requests each attributed once; no-call node omits key.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "counts a call in a closure once, not once per enclosing step",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPSourceOnlyNegativeAndFlowLocations",
+    "reason": "Nonrequests/unrelated methods ignored; loop, closure, conditional, defer and return requests each attributed once; no-call node omits key.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "finds a call used as a condition",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPSourceOnlyNegativeAndFlowLocations",
+    "reason": "Nonrequests/unrelated methods ignored; loop, closure, conditional, defer and return requests each attributed once; no-call node omits key.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "finds a call in a return statement",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPSourceOnlyNegativeAndFlowLocations",
+    "reason": "Nonrequests/unrelated methods ignored; loop, closure, conditional, defer and return requests each attributed once; no-call node omits key.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "does not carry a client from one method into the next",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPAsyncPropertiesAndMethodBoundaries",
+    "reason": "Native goroutines report async requests; property initialization is confined to current method; settings never leak into another method.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "detects outgoing calls by default",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPVerbsLiteralSendAndDefaults",
+    "reason": "Native package request verbs, Send method argument, literal host and null undeclared settings are asserted with default options.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "reports nothing when detection is switched off",
+    "status": "covered",
+    "test": "scanner.TestConformanceEffectsDisableBeforeDetectionPreservesFlow",
+    "reason": "Default enable and explicit DisableHTTPCalls bypass builder/detector; metadata keys absent with generic source flow retained.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "does not scan at all when detection is switched off",
+    "status": "covered",
+    "test": "scanner.TestConformanceEffectsDisableBeforeDetectionPreservesFlow",
+    "reason": "Default enable and explicit DisableHTTPCalls bypass builder/detector; metadata keys absent with generic source flow retained.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "still charts the flow when detection is switched off",
+    "status": "covered",
+    "test": "scanner.TestConformanceEffectsDisableBeforeDetectionPreservesFlow",
+    "reason": "Default enable and explicit DisableHTTPCalls bypass builder/detector; metadata keys absent with generic source flow retained.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "leaves the key off every node when the graph builder is told to skip detection",
+    "status": "covered",
+    "test": "scanner.TestConformanceEffectsDisableBeforeDetectionPreservesFlow",
+    "reason": "Default enable and explicit DisableHTTPCalls bypass builder/detector; metadata keys absent with generic source flow retained.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "does not recognise a call through a client method on its own",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPQualifiedNegativeAndEmptyProject",
+    "reason": "Own Client.API and wrapper returning own Client never become outbound requests, despite same method names.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "recognises the call once the project declares api(): PendingRequest",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPQualifiedInstanceFactoryAndRouteReachability",
+    "reason": "Native typed instance client factory resolves settings; route reaches request-owning action and duplicate calls yield one metadata row.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "carries the builder settings to the call site",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPTypedFactoriesCrossPackageAndOverrides",
+    "reason": "Qualified typed package factory/instance builder across source packages supplies settings and call-site overrides.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "lets the call site override what the builder declared",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPTypedFactoriesCrossPackageAndOverrides",
+    "reason": "Qualified typed package factory/instance builder across source packages supplies settings and call-site overrides.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "recognises a static factory declared the same way",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPTypedFactoriesCrossPackageAndOverrides",
+    "reason": "Qualified typed package factory/instance builder across source packages supplies settings and call-site overrides.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "still prefers a chain it can see over what a builder name promises",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPWrapperParameter",
+    "reason": "Native typed wrapper preserves actual caller-provided client base URL; Go does not introduce name-only settings that conflict with qualified declarations.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "prefers the visible chain for an instance wrapper as well as a static one",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPWrapperVariableAndInstance",
+    "reason": "Visible builder variable passed to typed instance wrapper preserves base URL and wrapper timeout.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "reports a same-named method on an unrelated class too \u2014 the cost of matching by name",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "Upstream case expects a known PHP name-only false positive. Go resolves import-qualified symbols and deliberately does not reproduce incorrect unrelated-class attribution.",
+    "evidence": "scanner/http_builders.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "finds the call a client class builds and a service sends, end to end",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPTypedFactoriesCrossPackageAndOverrides",
+    "reason": "Qualified typed package factory/instance builder across source packages supplies settings and call-site overrides.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "detects outgoing calls when the entry is absent",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPVerbsLiteralSendAndDefaults",
+    "reason": "Native package request verbs, Send method argument, literal host and null undeclared settings are asserted with default options.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "detects outgoing calls when the entry is true",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPVerbsLiteralSendAndDefaults",
+    "reason": "Native package request verbs, Send method argument, literal host and null undeclared settings are asserted with default options.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "reports none when the entry is false",
+    "status": "covered",
+    "test": "scanner.TestConformanceEffectsDisableBeforeDetectionPreservesFlow",
+    "reason": "Default enable and explicit DisableHTTPCalls bypass builder/detector; metadata keys absent with generic source flow retained.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "scans for request builders as part of a build, and not when detection is off",
+    "status": "covered",
+    "test": "scanner.TestConformanceEffectsDisableBeforeDetectionPreservesFlow",
+    "reason": "Default enable and explicit DisableHTTPCalls bypass builder/detector; metadata keys absent with generic source flow retained.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "ships the key the analyzer reads, defaulting to on",
+    "status": "covered",
+    "test": "scanner.TestConformanceEffectsDisableBeforeDetectionPreservesFlow",
+    "reason": "Default enable and explicit DisableHTTPCalls bypass builder/detector; metadata keys absent with generic source flow retained.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "puts the calls a route reaches on its nodes, deduplicated",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPQualifiedInstanceFactoryAndRouteReachability",
+    "reason": "Native typed instance client factory resolves settings; route reaches request-owning action and duplicate calls yield one metadata row.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "leaves the key off nodes that call nobody",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPSourceOnlyNegativeAndFlowLocations",
+    "reason": "Nonrequests/unrelated methods ignored; loop, closure, conditional, defer and return requests each attributed once; no-call node omits key.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "follows a pending request handed through a wrapper",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPWrapperParameter",
+    "reason": "Typed wrapper parameter carries visible client configuration into request.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "keeps the base url the wrapped request was built with",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPWrapperVariableAndInstance",
+    "reason": "Visible builder variable passed to typed instance wrapper preserves base URL and wrapper timeout.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/HttpCallExtractorTest.php",
+    "case": "does not call a wrapper that never held a request an outgoing call",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPQualifiedNegativeAndEmptyProject",
+    "reason": "Own Client.API and wrapper returning own Client never become outbound requests, despite same method names.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/PendingRequestAnalyzerTest.php",
+    "case": "finds a method that declares it returns a pending request",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPTypedFactoriesCrossPackageAndOverrides",
+    "reason": "Native *httpclient.Client result type, local alias before return, nested factory and package-qualified method retain source-proven policies.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/PendingRequestAnalyzerTest.php",
+    "case": "ignores a method with the same name that returns something else",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPQualifiedNegativeAndEmptyProject",
+    "reason": "Own same-named Client result type remains unrelated; empty module with absent source directories reports no HTTP calls.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/PendingRequestAnalyzerTest.php",
+    "case": "ignores a method with no return type at all",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "Go functions cannot return values without a declared result type; PHP omitted-return-type syntax has no valid native source equivalent.",
+    "evidence": "docs/EFFECTS.md"
+  },
+  {
+    "file": "tests/Unit/PendingRequestAnalyzerTest.php",
+    "case": "reads through a nullable return type",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPTypedFactoriesCrossPackageAndOverrides",
+    "reason": "Native *httpclient.Client result type, local alias before return, nested factory and package-qualified method retain source-proven policies.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/PendingRequestAnalyzerTest.php",
+    "case": "reads through a union return type",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "Go value return types do not admit PHP-style nullable union declarations; pointer results cover native nullable clients.",
+    "evidence": "docs/EFFECTS.md"
+  },
+  {
+    "file": "tests/Unit/PendingRequestAnalyzerTest.php",
+    "case": "accepts a declaration on an interface",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPFactoryUnknownAmbiguousAndInterfaces",
+    "reason": "Typed interface return identifies client; unreadable or branch-ambiguous return configuration stays unknown.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/PendingRequestAnalyzerTest.php",
+    "case": "does not accept a class of the project's own that happens to be called PendingRequest",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPQualifiedNegativeAndEmptyProject",
+    "reason": "Own same-named Client result type remains unrelated; empty module with absent source directories reports no HTTP calls.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/PendingRequestAnalyzerTest.php",
+    "case": "keeps the base URL, timeout and retry the builder declares",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPTypedFactoriesCrossPackageAndOverrides",
+    "reason": "Native *httpclient.Client result type, local alias before return, nested factory and package-qualified method retain source-proven policies.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/PendingRequestAnalyzerTest.php",
+    "case": "reads a request parked in a variable before it is returned",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPTypedFactoriesCrossPackageAndOverrides",
+    "reason": "Native *httpclient.Client result type, local alias before return, nested factory and package-qualified method retain source-proven policies.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/PendingRequestAnalyzerTest.php",
+    "case": "reads the policy a wrapper applies to a request handed to it",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPWrapperParameter",
+    "reason": "Typed wrapper parameter traces caller configuration and wrapper policy.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/PendingRequestAnalyzerTest.php",
+    "case": "carries the settings of a builder that leans on another builder",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPTypedFactoriesCrossPackageAndOverrides",
+    "reason": "Native *httpclient.Client result type, local alias before return, nested factory and package-qualified method retain source-proven policies.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/PendingRequestAnalyzerTest.php",
+    "case": "reports a builder it cannot read with no settings rather than guessed ones",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPFactoryUnknownAmbiguousAndInterfaces",
+    "reason": "Typed interface return identifies client; unreadable or branch-ambiguous return configuration stays unknown.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/PendingRequestAnalyzerTest.php",
+    "case": "drops the settings two same-named declarations disagree about",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "Go factory identity is package/type qualified; settings of distinct same-named declarations are never merged by method name. Native control-flow ambiguity is tested separately.",
+    "evidence": "scanner/http_builders.go"
+  },
+  {
+    "file": "tests/Unit/PendingRequestAnalyzerTest.php",
+    "case": "finds nothing in a project whose source directories do not exist",
+    "status": "covered",
+    "test": "scanner.TestConformanceHTTPQualifiedNegativeAndEmptyProject",
+    "reason": "Own same-named Client result type remains unrelated; empty module with absent source directories reports no HTTP calls.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "classifies a route with no auth middleware as public",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteExposureAndInheritance",
+    "reason": "Native Authenticate/RequireVerifiedEmail/ValidateSignature, promoted embedded middleware, aliases, guest middleware, overrides, cyclic embeddings and unrelated lookalikes receive exact exposure; protected writes do not raise PUBLIC_WRITE.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "classifies a route with auth:sanctum as authed",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteExposureAndInheritance",
+    "reason": "Native Authenticate/RequireVerifiedEmail/ValidateSignature, promoted embedded middleware, aliases, guest middleware, overrides, cyclic embeddings and unrelated lookalikes receive exact exposure; protected writes do not raise PUBLIC_WRITE.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "classifies a route with the Illuminate Authenticate FQCN as authed",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteExposureAndInheritance",
+    "reason": "Native Authenticate/RequireVerifiedEmail/ValidateSignature, promoted embedded middleware, aliases, guest middleware, overrides, cyclic embeddings and unrelated lookalikes receive exact exposure; protected writes do not raise PUBLIC_WRITE.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "classifies a custom auth alias as public when no extra patterns are configured",
+    "status": "covered",
+    "test": "scanner.TestConformanceTrustedRoutesAndCustomMiddlewarePatterns",
+    "reason": "Qualified middleware pattern changes unknown guard from public to authed; separate trusted name/URI globs suppress only matching public writes.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "classifies a custom auth alias as authed when the alias is in extra patterns",
+    "status": "covered",
+    "test": "scanner.TestConformanceTrustedRoutesAndCustomMiddlewarePatterns",
+    "reason": "Qualified middleware pattern changes unknown guard from public to authed; separate trusted name/URI globs suppress only matching public writes.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "classifies a custom auth alias as authed when its resolved FQCN is in extra patterns",
+    "status": "covered",
+    "test": "scanner.TestConformanceTrustedRoutesAndCustomMiddlewarePatterns",
+    "reason": "Qualified middleware pattern changes unknown guard from public to authed; separate trusted name/URI globs suppress only matching public writes.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "classifies the app Authenticate subclass as authed (nested-group false positive)",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteExposureAndInheritance",
+    "reason": "Native Authenticate/RequireVerifiedEmail/ValidateSignature, promoted embedded middleware, aliases, guest middleware, overrides, cyclic embeddings and unrelated lookalikes receive exact exposure; protected writes do not raise PUBLIC_WRITE.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "classifies a route guarded by an inherited group auth stack as admin, not public",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "PHP string aliases auth/admin/role middleware stack has no native built-in admin role middleware in Laravel Go v0.2.0; native inherited auth groups are asserted as authed.",
+    "evidence": "docs/EFFECTS.md"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "does not raise PUBLIC_WRITE on a mutating route behind the app auth stack",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteExposureAndInheritance",
+    "reason": "Native Authenticate/RequireVerifiedEmail/ValidateSignature, promoted embedded middleware, aliases, guest middleware, overrides, cyclic embeddings and unrelated lookalikes receive exact exposure; protected writes do not raise PUBLIC_WRITE.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "treats an app RedirectIfAuthenticated subclass as guest",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteExposureAndInheritance",
+    "reason": "Native Authenticate/RequireVerifiedEmail/ValidateSignature, promoted embedded middleware, aliases, guest middleware, overrides, cyclic embeddings and unrelated lookalikes receive exact exposure; protected writes do not raise PUBLIC_WRITE.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "does not treat a same-prefixed non-auth middleware as authentication",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteExposureAndInheritance",
+    "reason": "Native Authenticate/RequireVerifiedEmail/ValidateSignature, promoted embedded middleware, aliases, guest middleware, overrides, cyclic embeddings and unrelated lookalikes receive exact exposure; protected writes do not raise PUBLIC_WRITE.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "does not flag Collection->values()->all() as UNVALIDATED_INPUT",
+    "status": "covered",
+    "test": "scanner.TestConformanceUnvalidatedInputTypeDiscrimination",
+    "reason": "Native unvalidated Request.Bind raises finding; Validate, unrelated Collection.All and model query Get are not unvalidated request input.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "does not flag Eloquent Collection ->all() as UNVALIDATED_INPUT",
+    "status": "covered",
+    "test": "scanner.TestConformanceUnvalidatedInputTypeDiscrimination",
+    "reason": "Native unvalidated Request.Bind raises finding; Validate, unrelated Collection.All and model query Get are not unvalidated request input.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "still flags request()->all() (helper) as UNVALIDATED_INPUT",
+    "status": "covered",
+    "test": "scanner.TestConformanceUnvalidatedInputTypeDiscrimination",
+    "reason": "Native unvalidated Request.Bind raises finding; Validate, unrelated Collection.All and model query Get are not unvalidated request input.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "treats `signed` middleware as authentication, not public",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteExposureAndInheritance",
+    "reason": "Native Authenticate/RequireVerifiedEmail/ValidateSignature, promoted embedded middleware, aliases, guest middleware, overrides, cyclic embeddings and unrelated lookalikes receive exact exposure; protected writes do not raise PUBLIC_WRITE.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "treats `ValidateSignature` FQCN middleware as authentication",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteExposureAndInheritance",
+    "reason": "Native Authenticate/RequireVerifiedEmail/ValidateSignature, promoted embedded middleware, aliases, guest middleware, overrides, cyclic embeddings and unrelated lookalikes receive exact exposure; protected writes do not raise PUBLIC_WRITE.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "suppresses PUBLIC_WRITE on routes matching trusted_route_names glob",
+    "status": "covered",
+    "test": "scanner.TestConformanceTrustedRoutesAndCustomMiddlewarePatterns",
+    "reason": "Qualified middleware pattern changes unknown guard from public to authed; separate trusted name/URI globs suppress only matching public writes.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "suppresses PUBLIC_WRITE on routes matching trusted_route_uris glob",
+    "status": "covered",
+    "test": "scanner.TestConformanceTrustedRoutesAndCustomMiddlewarePatterns",
+    "reason": "Qualified middleware pattern changes unknown guard from public to authed; separate trusted name/URI globs suppress only matching public writes.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "still flags public mutating routes that are NOT trusted",
+    "status": "covered",
+    "test": "scanner.TestConformanceTrustedRoutesAndCustomMiddlewarePatterns",
+    "reason": "Qualified middleware pattern changes unknown guard from public to authed; separate trusted name/URI globs suppress only matching public writes.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "does not flag MISSING_THROTTLE when controller uses RateLimiter::tooManyAttempts",
+    "status": "covered",
+    "test": "scanner.TestConformanceThrottleMiddlewareHandlerAndValidation",
+    "reason": "Native rate.Attempt in handler or reachable form Authorize and native throttle middleware suppress warning; unthrottled sensitive route retains warning.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "does not flag MISSING_THROTTLE when the action FormRequest throttles",
+    "status": "covered",
+    "test": "scanner.TestConformanceThrottleMiddlewareHandlerAndValidation",
+    "reason": "Native rate.Attempt in handler or reachable form Authorize and native throttle middleware suppress warning; unthrottled sensitive route retains warning.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "still flags MISSING_THROTTLE on sensitive routes with no rate-limiting",
+    "status": "covered",
+    "test": "scanner.TestConformanceThrottleMiddlewareHandlerAndValidation",
+    "reason": "Native rate.Attempt in handler or reachable form Authorize and native throttle middleware suppress warning; unthrottled sensitive route retains warning.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "classifies a differently-named Authenticate subclass (resolved via alias) as authed",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteExposureAndInheritance",
+    "reason": "Native Authenticate/RequireVerifiedEmail/ValidateSignature, promoted embedded middleware, aliases, guest middleware, overrides, cyclic embeddings and unrelated lookalikes receive exact exposure; protected writes do not raise PUBLIC_WRITE.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "classifies a differently-named Authenticate subclass given by bare FQCN as authed",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteExposureAndInheritance",
+    "reason": "Native Authenticate/RequireVerifiedEmail/ValidateSignature, promoted embedded middleware, aliases, guest middleware, overrides, cyclic embeddings and unrelated lookalikes receive exact exposure; protected writes do not raise PUBLIC_WRITE.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "terminates on a cyclic middleware extends chain instead of exhausting memory",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteExposureAndInheritance",
+    "reason": "Native Authenticate/RequireVerifiedEmail/ValidateSignature, promoted embedded middleware, aliases, guest middleware, overrides, cyclic embeddings and unrelated lookalikes receive exact exposure; protected writes do not raise PUBLIC_WRITE.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "classifies a descendant of any framework auth middleware as authed",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteExposureAndInheritance",
+    "reason": "Native Authenticate/RequireVerifiedEmail/ValidateSignature, promoted embedded middleware, aliases, guest middleware, overrides, cyclic embeddings and unrelated lookalikes receive exact exposure; protected writes do not raise PUBLIC_WRITE.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "classifies the framework auth middlewares themselves as authed by class name",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteExposureAndInheritance",
+    "reason": "Native Authenticate/RequireVerifiedEmail/ValidateSignature, promoted embedded middleware, aliases, guest middleware, overrides, cyclic embeddings and unrelated lookalikes receive exact exposure; protected writes do not raise PUBLIC_WRITE.",
+    "evidence": "scanner/conformance_effects_test.go"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "classifies the auth.basic alias as authed",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "PHP auth.basic string middleware alias has no Laravel Go v0.2.0 equivalent; native auth.Via supports explicit guards and typed middleware.",
+    "evidence": "docs/EFFECTS.md"
+  },
+  {
+    "file": "tests/Unit/SecurityAnalyzerTest.php",
+    "case": "still classifies a middleware that authenticates nothing as public",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteExposureAndInheritance",
+    "reason": "Native Authenticate/RequireVerifiedEmail/ValidateSignature, promoted embedded middleware, aliases, guest middleware, overrides, cyclic embeddings and unrelated lookalikes receive exact exposure; protected writes do not raise PUBLIC_WRITE.",
+    "evidence": "scanner/conformance_effects_test.go"
+  }
+]

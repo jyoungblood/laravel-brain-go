@@ -1,0 +1,253 @@
+[
+  {
+    "file": "tests/Unit/ChannelAnalyzerTest.php",
+    "case": "finds channels registered through the Broadcast facade",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeConfiguredChannelRegistrarsPreserveBuiltins"
+  },
+  {
+    "file": "tests/Unit/ChannelAnalyzerTest.php",
+    "case": "ignores a wrapper class that was not configured as a registrar",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeConfiguredChannelRegistrarsPreserveBuiltins"
+  },
+  {
+    "file": "tests/Unit/ChannelAnalyzerTest.php",
+    "case": "finds channels registered through a configured registrar",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeConfiguredChannelRegistrarsPreserveBuiltins"
+  },
+  {
+    "file": "tests/Unit/ChannelAnalyzerTest.php",
+    "case": "accepts a registrar written as a fully qualified class name",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeConfiguredChannelRegistrarsPreserveBuiltins"
+  },
+  {
+    "file": "tests/Unit/ChannelAnalyzerTest.php",
+    "case": "keeps recognising the Broadcast facade when registrars are configured",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeConfiguredChannelRegistrarsPreserveBuiltins"
+  },
+  {
+    "file": "tests/Unit/ConsoleAnalyzerTest.php",
+    "case": "extracts a command declared with the Signature and Description attributes",
+    "status": "covered",
+    "reason": "Native Name/Description/Run methods and Options.Commands replace PHP command declaration forms. The test asserts qualified registration outside command folders, metadata, execution link, schedule command/job targets, cadence, and guard.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeCommandDeclarationsUseNameDescriptionAndRun"
+  },
+  {
+    "file": "tests/Unit/ConsoleAnalyzerTest.php",
+    "case": "extracts a command declared with the AsCommand attribute",
+    "status": "covered",
+    "reason": "Native Name/Description/Run methods and Options.Commands replace PHP command declaration forms. The test asserts qualified registration outside command folders, metadata, execution link, schedule command/job targets, cadence, and guard.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeCommandDeclarationsUseNameDescriptionAndRun"
+  },
+  {
+    "file": "tests/Unit/ConsoleAnalyzerTest.php",
+    "case": "extracts a command that names itself through the legacy $name property",
+    "status": "covered",
+    "reason": "Native Name/Description/Run methods and Options.Commands replace PHP command declaration forms. The test asserts qualified registration outside command folders, metadata, execution link, schedule command/job targets, cadence, and guard.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeCommandDeclarationsUseNameDescriptionAndRun"
+  },
+  {
+    "file": "tests/Unit/ConsoleAnalyzerTest.php",
+    "case": "reads schedule entries out of routes/schedule.php",
+    "status": "covered",
+    "reason": "Native Name/Description/Run methods and Options.Commands replace PHP command declaration forms. The test asserts qualified registration outside command folders, metadata, execution link, schedule command/job targets, cadence, and guard.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeCommandDeclarationsUseNameDescriptionAndRun"
+  },
+  {
+    "file": "tests/Unit/ConsoleAnalyzerTest.php",
+    "case": "reads the cadence off the scheduling chain",
+    "status": "covered",
+    "reason": "Native Name/Description/Run methods and Options.Commands replace PHP command declaration forms. The test asserts qualified registration outside command folders, metadata, execution link, schedule command/job targets, cadence, and guard.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeCommandDeclarationsUseNameDescriptionAndRun"
+  },
+  {
+    "file": "tests/Unit/ConsoleAnalyzerTest.php",
+    "case": "reads the time a cadence was given, and the guard wrapped around it",
+    "status": "covered",
+    "reason": "Native Name/Description/Run methods and Options.Commands replace PHP command declaration forms. The test asserts qualified registration outside command folders, metadata, execution link, schedule command/job targets, cadence, and guard.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeCommandDeclarationsUseNameDescriptionAndRun"
+  },
+  {
+    "file": "tests/Unit/ConsoleAnalyzerTest.php",
+    "case": "lets a $signature property win over a Signature attribute",
+    "status": "not-applicable",
+    "reason": "Go has no Signature attribute or PHP signature property, so precedence between those two absent declarations has no native conflict. Name() is the framework contract and the native test rejects a lookalike Signature field.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/QueueDeferralTest.php",
+    "case": "reports not observable when nothing listens, because nobody can act early",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeQueueDeferralAndEventTiming"
+  },
+  {
+    "file": "tests/Unit/QueueDeferralTest.php",
+    "case": "reports not observable when every listener is queued and the queue waits for the commit",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeQueueDeferralAndEventTiming"
+  },
+  {
+    "file": "tests/Unit/QueueDeferralTest.php",
+    "case": "reports observable when a listener runs synchronously, however the queue is configured",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeQueueDeferralAndEventTiming"
+  },
+  {
+    "file": "tests/Unit/QueueDeferralTest.php",
+    "case": "reports observable when one listener of several is synchronous",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeQueueDeferralAndEventTiming"
+  },
+  {
+    "file": "tests/Unit/QueueDeferralTest.php",
+    "case": "reports not observable when the event defers itself, whatever listens to it",
+    "status": "not-applicable",
+    "reason": "Laravel Go has no event-level forced-after-commit contract that overrides ListenAtDispatch; default event deferral still permits explicitly immediate listeners. The inverse AtDispatch override and native timing rules are tested.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/QueueDeferralTest.php",
+    "case": "reports observable when a listener is queued but the queue does not wait",
+    "status": "not-applicable",
+    "reason": "Pinned Laravel Go queue dispatch always waits for the outer transaction to commit; there is no after_commit=false queue configuration. Immediate execution is an explicit DispatchSync API and is tested separately.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/QueueDeferralTest.php",
+    "case": "reads ShouldQueue through inheritance",
+    "status": "not-applicable",
+    "reason": "Go has no class inheritance or PHP ShouldQueue marker. ListenQueued factory registration identifies queued listeners; optional ShouldQueue() bool suppresses a job instead of declaring queue inheritance. Native queued/synchronous classification is tested.",
+    "evidence": "docs/LIFECYCLE-PARITY.md"
+  },
+  {
+    "file": "tests/Unit/MethodTracerDispatchHelpersTest.php",
+    "case": "traces $this->dispatch(), $this->dispatchSync() and dispatch_sync() job dispatches",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeDispatchVerbsResolveEveryJob"
+  },
+  {
+    "file": "tests/Unit/MethodTracerBusDispatchTest.php",
+    "case": "traces jobs dispatched through the Bus facade (dispatch, chain, batch)",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeDispatchVerbsResolveEveryJob"
+  },
+  {
+    "file": "tests/Unit/MethodTracerUnresolvedDispatchTest.php",
+    "case": "reports a method that dispatches a job it cannot resolve statically",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeConfiguredDispatchHelpersPreserveUncertainty"
+  },
+  {
+    "file": "tests/Unit/MethodTracerUnresolvedDispatchTest.php",
+    "case": "flags a single Bus::dispatch of an opaque job",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeConfiguredDispatchHelpersPreserveUncertainty"
+  },
+  {
+    "file": "tests/Unit/MethodTracerUnresolvedDispatchTest.php",
+    "case": "does not flag Livewire-style event dispatches or no-arg calls",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeConfiguredDispatchHelpersPreserveUncertainty"
+  },
+  {
+    "file": "tests/Unit/MethodTracerUnresolvedDispatchTest.php",
+    "case": "never emits the unresolved marker as a real edge",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeConfiguredDispatchHelpersPreserveUncertainty"
+  },
+  {
+    "file": "tests/Unit/MethodTracerUnresolvedDispatchTest.php",
+    "case": "does not flag a fully-resolved dispatcher as unresolved",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeConfiguredDispatchHelpersPreserveUncertainty"
+  },
+  {
+    "file": "tests/Unit/MethodTracerUnresolvedDispatchTest.php",
+    "case": "accumulates unresolved dispatchers across traceMethod calls",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeConfiguredDispatchHelpersPreserveUncertainty"
+  },
+  {
+    "file": "tests/Unit/MethodTracerUnresolvedDispatchTest.php",
+    "case": "resolves and flags a configured custom dispatch helper",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeConfiguredDispatchHelpersPreserveUncertainty"
+  },
+  {
+    "file": "tests/Unit/MethodTracerUnresolvedDispatchTest.php",
+    "case": "ignores a custom dispatch helper that is not configured",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_registrars_test.go",
+    "test": "scanner.TestNativeConfiguredDispatchHelpersPreserveUncertainty"
+  },
+  {
+    "file": "tests/Unit/MethodTracerUnresolvedDispatchTest.php",
+    "case": "resolves the literal job of a partial chain and still flags the opaque entry",
+    "status": "covered",
+    "reason": "Native Go API behavior and exact emitted graph facts are asserted by the referenced test.",
+    "evidence": "scanner/native_schedule_test.go",
+    "test": "scanner.TestNativeJobGroupOrderingAndPartialResolution"
+  },
+  {
+    "file": "tests/Unit/MethodTracerResolutionTest.php",
+    "case": "resolves a same-namespace job passed to dispatch()",
+    "status": "covered",
+    "test": "scanner.TestNativeSamePackageJobDispatchResolvesAcrossFiles",
+    "evidence": "scanner/native_registrars_test.go",
+    "reason": "The native test declares the job and dispatcher in separate files in one Go package, then asserts the exact qualified dispatch target and absence of unresolved-dispatch marking."
+  },
+  {
+    "file": "tests/Unit/ModelAnalyzerTest.php",
+    "case": "detects dispatchesEvents on Order model",
+    "status": "not-applicable",
+    "evidence": "docs/LIFECYCLE-PARITY.md",
+    "reason": "Laravel Go v0.2.0 has no PHP $dispatchesEvents lifecycle-to-arbitrary-class property. Its single-model writes emit fixed typed model.Created/Updated/Deleted[M] events, separately asserted by TestNativeModelObserversAndHooks and the compiled fixture observer test. Explicit custom event.Dispatch calls are traced normally."
+  }
+]

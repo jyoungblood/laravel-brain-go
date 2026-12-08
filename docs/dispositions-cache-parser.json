@@ -1,0 +1,98 @@
+[
+  {
+    "file": "tests/Unit/PhpFileParserSharedCacheTest.php",
+    "case": "parses a settled file once across parser instances",
+    "status": "covered",
+    "test": "scanner.TestCachedSyntaxReusesUnchangedFilesAndMatchesCold",
+    "reason": "An explicit Cache serves fresh analyzer instances and retains identical AST pointers with zero reparses for unchanged content; replaces PHP process-global cache state.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/PhpFileParserSharedCacheTest.php",
+    "case": "re-parses a settled file after it is edited",
+    "status": "covered",
+    "test": "scanner.TestCachedSyntaxReusesUnchangedFilesAndMatchesCold",
+    "reason": "Changed file reparses exactly once while unchanged syntax pointers are reused; graph equals cold analysis.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/PhpFileParserSharedCacheTest.php",
+    "case": "does not cache a file edited within the current second",
+    "status": "covered",
+    "test": "scanner.TestCacheContentIdentityConfigurationAndDeletion",
+    "reason": "Same-length edit with pinned identical mtime reparses by content hash and updates call graph; PHP timestamp instability guard is unnecessary.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/PhpFileParserResolutionTest.php",
+    "case": "resolves a same-namespace sibling against the current namespace",
+    "status": "covered",
+    "test": "scanner.TestSamePackageSiblingResolutionDoesNotRewriteSyntax",
+    "reason": "Call to sibling function in another source file resolves to current module/package-qualified symbol.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/PhpFileParserResolutionTest.php",
+    "case": "is additive \u2014 the original node is untouched, toString() unchanged",
+    "status": "covered",
+    "test": "scanner.TestCachedASTResolutionIsAdditiveAndRootIsolated",
+    "reason": "Repeated resolution retains AST pointer and identical go/format text while graph remains equal.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/ProjectFileIndexTest.php",
+    "case": "honours the caller's directory precedence",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "PHP basename class-file search is replaced by Go import-qualified package identity. Caller ordering cannot change which distinct package a declared import names.",
+    "evidence": "docs/CACHE.md"
+  },
+  {
+    "file": "tests/Unit/ProjectFileIndexTest.php",
+    "case": "finds files in nested directories and reports misses as null",
+    "status": "covered",
+    "test": "scanner.TestCachedSourceIndexNestedMissesAndNewFiles",
+    "reason": "Nested source file is indexed with its precise path; missing symbol is nil and missing selected directory yields no nodes.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/ProjectFileIndexTest.php",
+    "case": "sees files added after a previous build once cleared",
+    "status": "covered",
+    "test": "scanner.TestCachedSourceIndexNestedMissesAndNewFiles",
+    "reason": "Published graph stays unchanged after adding a file; resetting cache and rebuilding discovers the new source.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/SourceDirectoriesTest.php",
+    "case": "keeps the controller prefix while app is a source path",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "PHP app/Http/Controllers basename fallback has no Go counterpart; imports identify packages and handlers are ordinary functions.",
+    "evidence": "docs/CACHE.md"
+  },
+  {
+    "file": "tests/Unit/SourceDirectoriesTest.php",
+    "case": "builds prefixes from the configured directories",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "PHP class-file prefix generation is absent. Native SourceDirectories selects package source roots, not class basename lookup prefixes.",
+    "evidence": "docs/CACHE.md"
+  },
+  {
+    "file": "tests/Unit/SourceDirectoriesTest.php",
+    "case": "reuses a resolved glob rather than scanning the tree again",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "Go performs one project source walk and matches directory patterns; it has no per-class filesystem glob lookup or static glob memo to reuse.",
+    "evidence": "docs/CACHE.md"
+  },
+  {
+    "file": "tests/Unit/SourceDirectoriesTest.php",
+    "case": "keeps separate answers for different roots and different patterns",
+    "status": "covered",
+    "test": "scanner.TestCachedASTResolutionIsAdditiveAndRootIsolated",
+    "reason": "The same Cache switches between roots and source patterns without leaking earlier syntax or node selections.",
+    "evidence": "scanner/cache_test.go"
+  }
+]

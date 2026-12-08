@@ -1,0 +1,1650 @@
+[
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "classifies a class under Actions/ as its own kind rather than a service",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "leaves the controller-action kind alone",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "only ever takes nodes that would otherwise be plain services",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "finds action classes in nested subdirectories",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "leaves a class outside the action roots as a service",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "turns the kind off entirely when the configured paths are empty",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "recognises action classes when it is on, with the roots left alone",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "recognises none when it is off, with the roots left alone",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "is on by default",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "gives back exactly the graph a scan without the kind produces",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "surfaces the single entry method the class is invoked through",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "claims no entry method when the class declares more than one",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "labels the edge that invokes an action class",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "does not count a non-public method as a way in",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "answers nothing for a file outside the action roots",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "reads the action roots from laravel-brain.actions.paths",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "reads the flag from laravel-brain.actions.enabled",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "treats the flag as on when the published config predates it",
+    "status": "covered",
+    "test": "scanner.TestActionClassificationConfigurationAndEntryMethods",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native Options action roots/defaults/disable preserve node identities, handler actions, public entry-method ambiguity and invocation labels. Go exported methods replace PHP visibility."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "expands a glob pattern so packages can hold action classes",
+    "status": "covered",
+    "test": "scanner.TestActionRootsCanUsePackageGlobs",
+    "evidence": "scanner/config_test.go",
+    "reason": "Project-relative glob roots classify both local packages and do not match an unrelated root by substring."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "anchors containment at the project root instead of matching a substring",
+    "status": "covered",
+    "test": "scanner.TestActionRootsCanUsePackageGlobs",
+    "evidence": "scanner/config_test.go",
+    "reason": "Project-relative glob roots classify both local packages and do not match an unrelated root by substring."
+  },
+  {
+    "file": "tests/Unit/SourceDirectoriesTest.php",
+    "case": "keeps a path that names an existing directory",
+    "status": "covered",
+    "test": "scanner.TestSourceDirectoriesAreAnchoredDeduplicatedAndFresh",
+    "evidence": "scanner/config_test.go",
+    "reason": "Selected source directories/globs are project anchored, nonexistent roots omitted, overlapping matches deduplicated, and a new scan observes new directories."
+  },
+  {
+    "file": "tests/Unit/SourceDirectoriesTest.php",
+    "case": "expands a glob pattern into every directory it matches",
+    "status": "covered",
+    "test": "scanner.TestSourceDirectoriesAreAnchoredDeduplicatedAndFresh",
+    "evidence": "scanner/config_test.go",
+    "reason": "Selected source directories/globs are project anchored, nonexistent roots omitted, overlapping matches deduplicated, and a new scan observes new directories."
+  },
+  {
+    "file": "tests/Unit/SourceDirectoriesTest.php",
+    "case": "drops a path that does not exist",
+    "status": "covered",
+    "test": "scanner.TestSourceDirectoriesAreAnchoredDeduplicatedAndFresh",
+    "evidence": "scanner/config_test.go",
+    "reason": "Selected source directories/globs are project anchored, nonexistent roots omitted, overlapping matches deduplicated, and a new scan observes new directories."
+  },
+  {
+    "file": "tests/Unit/SourceDirectoriesTest.php",
+    "case": "yields each directory once when patterns overlap",
+    "status": "covered",
+    "test": "scanner.TestSourceDirectoriesAreAnchoredDeduplicatedAndFresh",
+    "evidence": "scanner/config_test.go",
+    "reason": "Selected source directories/globs are project anchored, nonexistent roots omitted, overlapping matches deduplicated, and a new scan observes new directories."
+  },
+  {
+    "file": "tests/Unit/SourceDirectoriesTest.php",
+    "case": "answers whether a path sits inside one of the directories",
+    "status": "covered",
+    "test": "scanner.TestSourceDirectoriesAreAnchoredDeduplicatedAndFresh",
+    "evidence": "scanner/config_test.go",
+    "reason": "Selected source directories/globs are project anchored, nonexistent roots omitted, overlapping matches deduplicated, and a new scan observes new directories."
+  },
+  {
+    "file": "tests/Unit/SourceDirectoriesTest.php",
+    "case": "anchors containment at the project root rather than matching a substring",
+    "status": "covered",
+    "test": "scanner.TestSourceDirectoriesAreAnchoredDeduplicatedAndFresh",
+    "evidence": "scanner/config_test.go",
+    "reason": "Selected source directories/globs are project anchored, nonexistent roots omitted, overlapping matches deduplicated, and a new scan observes new directories."
+  },
+  {
+    "file": "tests/Unit/SourceDirectoriesTest.php",
+    "case": "sees a directory that appeared once the memo is cleared",
+    "status": "covered",
+    "test": "scanner.TestSourceDirectoriesAreAnchoredDeduplicatedAndFresh",
+    "evidence": "scanner/config_test.go",
+    "reason": "Selected source directories/globs are project anchored, nonexistent roots omitted, overlapping matches deduplicated, and a new scan observes new directories."
+  },
+  {
+    "file": "tests/Unit/GlobDirectoriesTest.php",
+    "case": "expands a wildcard into the directories that exist",
+    "status": "covered",
+    "test": "scanner.TestSourceDirectoriesAreAnchoredDeduplicatedAndFresh",
+    "evidence": "scanner/config_test.go",
+    "reason": "Go directory-scope patterns are matched against actual source ancestor directories; missing roots produce no nodes, not fabricated paths."
+  },
+  {
+    "file": "tests/Unit/GlobDirectoriesTest.php",
+    "case": "returns directories only, never files",
+    "status": "covered",
+    "test": "scanner.TestSourceDirectoriesAreAnchoredDeduplicatedAndFresh",
+    "evidence": "scanner/config_test.go",
+    "reason": "Go directory-scope patterns are matched against actual source ancestor directories; missing roots produce no nodes, not fabricated paths."
+  },
+  {
+    "file": "tests/Unit/GlobDirectoriesTest.php",
+    "case": "returns an empty array when nothing matches",
+    "status": "covered",
+    "test": "scanner.TestSourceDirectoriesAreAnchoredDeduplicatedAndFresh",
+    "evidence": "scanner/config_test.go",
+    "reason": "Go directory-scope patterns are matched against actual source ancestor directories; missing roots produce no nodes, not fabricated paths."
+  },
+  {
+    "file": "tests/Unit/ComposerPsr4MapTest.php",
+    "case": "maps a local package installed from a path repository",
+    "status": "covered",
+    "test": "scanner.TestInProjectLocalModulesAreFollowedWithoutExecutingCode",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native go.mod replace directives load in-project local modules by module identity with no Composer installed metadata and no target code execution."
+  },
+  {
+    "file": "tests/Unit/ComposerPsr4MapTest.php",
+    "case": "reads a path repository package that installed.json does not list",
+    "status": "covered",
+    "test": "scanner.TestInProjectLocalModulesAreFollowedWithoutExecutingCode",
+    "evidence": "scanner/config_test.go",
+    "reason": "Native go.mod replace directives load in-project local modules by module identity with no Composer installed metadata and no target code execution."
+  },
+  {
+    "file": "tests/Unit/ComposerPsr4MapTest.php",
+    "case": "leaves regular vendor dependencies out of the map",
+    "status": "covered",
+    "test": "scanner.TestSourceSelection",
+    "evidence": "scanner/scanner_test.go",
+    "reason": "Vendored dependency files are excluded from application source analysis."
+  },
+  {
+    "file": "tests/Unit/ControllerAnalyzerTest.php",
+    "case": "resolves controller files from routes",
+    "status": "covered",
+    "test": "scanner.TestFixtureRoutesMatchIndependentRuntimeCatalogue",
+    "evidence": "scanner/fixture_test.go",
+    "reason": "Every declared native handler and route matches a catalogue independently obtained from the compiled Laravel Go application."
+  },
+  {
+    "file": "tests/Unit/ControllerAnalyzerTest.php",
+    "case": "finds methods on controllers",
+    "status": "covered",
+    "test": "scanner.TestFixtureRoutesMatchIndependentRuntimeCatalogue",
+    "evidence": "scanner/fixture_test.go",
+    "reason": "Every declared native handler and route matches a catalogue independently obtained from the compiled Laravel Go application."
+  },
+  {
+    "file": "tests/Unit/ControllerAnalyzerTest.php",
+    "case": "extracts constructor dependencies",
+    "status": "covered",
+    "test": "scanner.TestCrossPackageCallsAndInjectedFields",
+    "evidence": "scanner/scanner_test.go",
+    "reason": "Explicit typed Go service fields and factory results preserve the injected service call chain."
+  },
+  {
+    "file": "tests/Unit/ControllerAnalyzerTest.php",
+    "case": "HasMiddleware::appliesToAction() respects only/except parameters",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP controller classes, HasMiddleware/constructor middleware and inherited abstract actions do not exist in Laravel Go v0.2.0. Native handlers are functions and middleware is explicit routing/Options configuration; typed receiver injection is tested separately."
+  },
+  {
+    "file": "tests/Unit/ControllerAnalyzerTest.php",
+    "case": "extracts HasMiddleware static middleware() declarations",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP controller classes, HasMiddleware/constructor middleware and inherited abstract actions do not exist in Laravel Go v0.2.0. Native handlers are functions and middleware is explicit routing/Options configuration; typed receiver injection is tested separately."
+  },
+  {
+    "file": "tests/Unit/ControllerAnalyzerTest.php",
+    "case": "extracts $this->middleware() calls from constructor",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP controller classes, HasMiddleware/constructor middleware and inherited abstract actions do not exist in Laravel Go v0.2.0. Native handlers are functions and middleware is explicit routing/Options configuration; typed receiver injection is tested separately."
+  },
+  {
+    "file": "tests/Unit/ControllerAnalyzerTest.php",
+    "case": "resolves same-namespace extends to FQCN and merges inherited actions",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP controller classes, HasMiddleware/constructor middleware and inherited abstract actions do not exist in Laravel Go v0.2.0. Native handlers are functions and middleware is explicit routing/Options configuration; typed receiver injection is tested separately."
+  },
+  {
+    "file": "tests/Unit/ControllerAnalyzerTest.php",
+    "case": "resolves $this inside inherited methods against the declaring class",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP controller classes, HasMiddleware/constructor middleware and inherited abstract actions do not exist in Laravel Go v0.2.0. Native handlers are functions and middleware is explicit routing/Options configuration; typed receiver injection is tested separately."
+  },
+  {
+    "file": "tests/Unit/ControllerAnalyzerTest.php",
+    "case": "traces call chains for actions declared only on abstract parents",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP controller classes, HasMiddleware/constructor middleware and inherited abstract actions do not exist in Laravel Go v0.2.0. Native handlers are functions and middleware is explicit routing/Options configuration; typed receiver injection is tested separately."
+  },
+  {
+    "file": "tests/Unit/PhpFileParserResolutionTest.php",
+    "case": "resolves a group-use imported class to its full FQCN",
+    "status": "covered",
+    "test": "scanner.TestCrossPackageCallsAndInjectedFields",
+    "evidence": "scanner/scanner_test.go",
+    "reason": "Go grouped imports and package declarations resolve to canonical module-qualified symbols, independent of the local spelling."
+  },
+  {
+    "file": "tests/Unit/PhpFileParserResolutionTest.php",
+    "case": "resolves an aliased import to the real class",
+    "status": "covered",
+    "test": "scanner.TestCrossPackageCallsAndInjectedFields",
+    "evidence": "scanner/scanner_test.go",
+    "reason": "Go grouped imports and package declarations resolve to canonical module-qualified symbols, independent of the local spelling."
+  },
+  {
+    "file": "tests/Unit/PhpFileParserResolutionTest.php",
+    "case": "does not abort on a semantically-invalid but parseable file (duplicate use alias)",
+    "status": "covered",
+    "test": "scanner.TestCyclicUnresolvedGlobalsDoNotCrashScanner",
+    "evidence": "scanner/scanner_test.go",
+    "reason": "Syntax-valid but semantically invalid Go remains inspectable; bounded unresolved global references cannot recurse forever."
+  },
+  {
+    "file": "tests/Unit/PhpFileParserResolutionTest.php",
+    "case": "resolves a fully-qualified name consistently, without a leading backslash",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP fully-qualified backslash/self/Name-node resolver API has no Go counterpart. Native package-qualified identities and receiver bindings use go/ast; consumers do not pass unattached PHP Name objects."
+  },
+  {
+    "file": "tests/Unit/PhpFileParserResolutionTest.php",
+    "case": "reports the reserved self keyword as unresolved for the caller to handle",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP fully-qualified backslash/self/Name-node resolver API has no Go counterpart. Native package-qualified identities and receiver bindings use go/ast; consumers do not pass unattached PHP Name objects."
+  },
+  {
+    "file": "tests/Unit/PhpFileParserResolutionTest.php",
+    "case": "returns null for a Name whose AST never went through the parser",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP fully-qualified backslash/self/Name-node resolver API has no Go counterpart. Native package-qualified identities and receiver bindings use go/ast; consumers do not pass unattached PHP Name objects."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "extracts basic routes from api.php",
+    "status": "covered",
+    "test": "scanner.TestFixtureRoutesMatchIndependentRuntimeCatalogue",
+    "evidence": "scanner/fixture_test.go",
+    "reason": "Compiled fixture catalogue establishes every native declared GET/POST/PUT route, name, API prefix and handler. Its seven routes replace PHP fixture-specific route names/count."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "finds the POST /login route",
+    "status": "covered",
+    "test": "scanner.TestFixtureRoutesMatchIndependentRuntimeCatalogue",
+    "evidence": "scanner/fixture_test.go",
+    "reason": "Compiled fixture catalogue establishes every native declared GET/POST/PUT route, name, API prefix and handler. Its seven routes replace PHP fixture-specific route names/count."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "finds 13 routes total",
+    "status": "covered",
+    "test": "scanner.TestFixtureRoutesMatchIndependentRuntimeCatalogue",
+    "evidence": "scanner/fixture_test.go",
+    "reason": "Compiled fixture catalogue establishes every native declared GET/POST/PUT route, name, API prefix and handler. Its seven routes replace PHP fixture-specific route names/count."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "extracts middleware from groups",
+    "status": "covered",
+    "test": "scanner.TestRouteAliasesGroupsNamesAndMiddleware",
+    "evidence": "scanner/scanner_test.go",
+    "reason": "Typed native router chains compose nested prefixes, route names, and middleware in group callbacks."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "applies prefix from nested group",
+    "status": "covered",
+    "test": "scanner.TestRouteAliasesGroupsNamesAndMiddleware",
+    "evidence": "scanner/scanner_test.go",
+    "reason": "Typed native router chains compose nested prefixes, route names, and middleware in group callbacks."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "captures middleware chained after the HTTP method call",
+    "status": "covered",
+    "test": "scanner.TestRouteAliasesGroupsNamesAndMiddleware",
+    "evidence": "scanner/scanner_test.go",
+    "reason": "Typed native router chains compose nested prefixes, route names, and middleware in group callbacks."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "applies prefix and middleware from a RouteServiceProvider chain-form group",
+    "status": "covered",
+    "test": "scanner.TestRouteAliasesGroupsNamesAndMiddleware",
+    "evidence": "scanner/scanner_test.go",
+    "reason": "Typed native router chains compose nested prefixes, route names, and middleware in group callbacks."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "applies prefix and middleware from a RouteServiceProvider static-form group",
+    "status": "covered",
+    "test": "scanner.TestRouteAliasesGroupsNamesAndMiddleware",
+    "evidence": "scanner/scanner_test.go",
+    "reason": "Typed native router chains compose nested prefixes, route names, and middleware in group callbacks."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "composes a provider-applied prefix with an inner Route::prefix group",
+    "status": "covered",
+    "test": "scanner.TestRouteAliasesGroupsNamesAndMiddleware",
+    "evidence": "scanner/scanner_test.go",
+    "reason": "Typed native router chains compose nested prefixes, route names, and middleware in group callbacks."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "follows Route::group(base_path(...)) inside another routes file",
+    "status": "covered",
+    "test": "scanner.TestNamedRouteGroupsAndHelpersPreserveInvocationContext",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Go named callbacks/helper functions replace include/require routes: each invocation inherits its prefix, with no duplicate unprefixed helper routes."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "does not double-emit a Route::group(base_path(...)) target file",
+    "status": "covered",
+    "test": "scanner.TestNamedRouteGroupsAndHelpersPreserveInvocationContext",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Go named callbacks/helper functions replace include/require routes: each invocation inherits its prefix, with no duplicate unprefixed helper routes."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "follows require into a route file carrying parent group context, once",
+    "status": "covered",
+    "test": "scanner.TestNamedRouteGroupsAndHelpersPreserveInvocationContext",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Go named callbacks/helper functions replace include/require routes: each invocation inherits its prefix, with no duplicate unprefixed helper routes."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "applies the namespace and middleware of a provider group that requires its routes in a closure",
+    "status": "covered",
+    "test": "scanner.TestNamedRouteGroupsAndHelpersPreserveInvocationContext",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Go named callbacks/helper functions replace include/require routes: each invocation inherits its prefix, with no duplicate unprefixed helper routes."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "expands Route::resource with distinct URIs and tab groups per action",
+    "status": "covered",
+    "test": "scanner.TestResourceAndSingletonUseNativeRegistrationRules",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Native Resource expands declared non-nil handlers with overridden parameters; Singleton omits collection/member IDs; PUT/PATCH split into separate entries."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "expands Route::apiResource without create or edit routes",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "This assertion depends on PHP-only apiResource/controller-string/array-action/namespace syntax or booting PHP live-router discovery. Go v0.2 registers typed routing.Resource/handler functions; Brain scans source without booting the target, and runtime comparison is a separate compiled-fixture oracle."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "ignores a Route::match verb written as a class constant instead of a string",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "This assertion depends on PHP-only apiResource/controller-string/array-action/namespace syntax or booting PHP live-router discovery. Go v0.2 registers typed routing.Resource/handler functions; Brain scans source without booting the target, and runtime comparison is a separate compiled-fixture oracle."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "auto-discover mode pulls routes from the live router",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "This assertion depends on PHP-only apiResource/controller-string/array-action/namespace syntax or booting PHP live-router discovery. Go v0.2 registers typed routing.Resource/handler functions; Brain scans source without booting the target, and runtime comparison is a separate compiled-fixture oracle."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "auto-discover mode excludes routes whose controller lives under vendor/",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "This assertion depends on PHP-only apiResource/controller-string/array-action/namespace syntax or booting PHP live-router discovery. Go v0.2 registers typed routing.Resource/handler functions; Brain scans source without booting the target, and runtime comparison is a separate compiled-fixture oracle."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "resolves bare action strings inside Route::controller() groups",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "This assertion depends on PHP-only apiResource/controller-string/array-action/namespace syntax or booting PHP live-router discovery. Go v0.2 registers typed routing.Resource/handler functions; Brain scans source without booting the target, and runtime comparison is a separate compiled-fixture oracle."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "reads a controller from an array action rather than taking the route name as one",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "This assertion depends on PHP-only apiResource/controller-string/array-action/namespace syntax or booting PHP live-router discovery. Go v0.2 registers typed routing.Resource/handler functions; Brain scans source without booting the target, and runtime comparison is a separate compiled-fixture oracle."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "does not prepend a group namespace to a controller that already carries it",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "This assertion depends on PHP-only apiResource/controller-string/array-action/namespace syntax or booting PHP live-router discovery. Go v0.2 registers typed routing.Resource/handler functions; Brain scans source without booting the target, and runtime comparison is a separate compiled-fixture oracle."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "still qualifies a controller whose name merely begins with the namespace segment",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "This assertion depends on PHP-only apiResource/controller-string/array-action/namespace syntax or booting PHP live-router discovery. Go v0.2 registers typed routing.Resource/handler functions; Brain scans source without booting the target, and runtime comparison is a separate compiled-fixture oracle."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "keys a controller written with a leading backslash without one",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "This assertion depends on PHP-only apiResource/controller-string/array-action/namespace syntax or booting PHP live-router discovery. Go v0.2 registers typed routing.Resource/handler functions; Brain scans source without booting the target, and runtime comparison is a separate compiled-fixture oracle."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerHttpMethodsTest.php",
+    "case": "expands Route::match() into one route per verb",
+    "status": "covered",
+    "test": "scanner.TestRouteMetadataAndUnknowns",
+    "evidence": "scanner/scanner_test.go",
+    "reason": "Native Match resolves net/http constants into distinct GET and POST route nodes; every viewer method is an individual verb."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "expands Route::match into one route per HTTP verb",
+    "status": "covered",
+    "test": "scanner.TestRouteMetadataAndUnknowns",
+    "evidence": "scanner/scanner_test.go",
+    "reason": "Native Match expands source-visible verbs independently; unknown paths and duplicate declarations remain explicit diagnostics."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerHttpMethodsTest.php",
+    "case": "extracts a Route::query() route as QUERY even though the installed Laravel cannot register one",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "These cases assert PHP-only QUERY registration, bare-string Match or live-router introspection. Laravel Go v0.2 Match requires []string and has no Query method; pinned framework Any verbs are read from its source and tested natively."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerHttpMethodsTest.php",
+    "case": "accepts the bare-string form of Route::match()",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "These cases assert PHP-only QUERY registration, bare-string Match or live-router introspection. Laravel Go v0.2 Match requires []string and has no Query method; pinned framework Any verbs are read from its source and tested natively."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerHttpMethodsTest.php",
+    "case": "reads the any() verb list from the router rather than assuming one",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "These cases assert PHP-only QUERY registration, bare-string Match or live-router introspection. Laravel Go v0.2 Match requires []string and has no Query method; pinned framework Any verbs are read from its source and tested natively."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerHttpMethodsTest.php",
+    "case": "carries QUERY and OPTIONS through live-router discovery",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "These cases assert PHP-only QUERY registration, bare-string Match or live-router introspection. Laravel Go v0.2 Match requires []string and has no Query method; pinned framework Any verbs are read from its source and tested natively."
+  },
+  {
+    "file": "tests/Unit/ModelAnalyzerTest.php",
+    "case": "detects relationships on User model",
+    "status": "covered",
+    "test": "scanner.TestModelTagsAndOperations",
+    "evidence": "scanner/scanner_test.go",
+    "reason": "Go model relationship tags resolve same-package models to canonical identities and preserve hasMany/belongsTo directions."
+  },
+  {
+    "file": "tests/Unit/ModelAnalyzerTest.php",
+    "case": "detects belongsTo relationship on Order model",
+    "status": "covered",
+    "test": "scanner.TestModelTagsAndOperations",
+    "evidence": "scanner/scanner_test.go",
+    "reason": "Go model relationship tags resolve same-package models to canonical identities and preserve hasMany/belongsTo directions."
+  },
+  {
+    "file": "tests/Unit/ModelAnalyzerTest.php",
+    "case": "resolves a related model in the same namespace",
+    "status": "covered",
+    "test": "scanner.TestModelTagsAndOperations",
+    "evidence": "scanner/scanner_test.go",
+    "reason": "Go model relationship tags resolve same-package models to canonical identities and preserve hasMany/belongsTo directions."
+  },
+  {
+    "file": "tests/Unit/ModelAnalyzerTest.php",
+    "case": "carries the alias the application registered for the model",
+    "status": "covered",
+    "test": "scanner.TestMorphRegistrationAndAliasesAreNative",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "The persisted polymorphic alias comes from native MorphName() and registered Options.Morphs targets; missing registrations are diagnostic."
+  },
+  {
+    "file": "tests/Unit/ModelAnalyzerTest.php",
+    "case": "leaves the alias unset for a model no map names",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Go v0.2 has no advisory/enforced PHP morph map or abstract Eloquent model. MorphName defaults to snake_case and Options.Morphs lists allowed interface implementations; the native behavior is tested explicitly."
+  },
+  {
+    "file": "tests/Unit/ModelAnalyzerTest.php",
+    "case": "flags a model left out of an enforced morph map",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Go v0.2 has no advisory/enforced PHP morph map or abstract Eloquent model. MorphName defaults to snake_case and Options.Morphs lists allowed interface implementations; the native behavior is tested explicitly."
+  },
+  {
+    "file": "tests/Unit/ModelAnalyzerTest.php",
+    "case": "does not flag an abstract model an enforced map leaves out",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Go v0.2 has no advisory/enforced PHP morph map or abstract Eloquent model. MorphName defaults to snake_case and Options.Morphs lists allowed interface implementations; the native behavior is tested explicitly."
+  },
+  {
+    "file": "tests/Unit/ModelAnalyzerTest.php",
+    "case": "does not flag a model that an enforced map does name",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Go v0.2 has no advisory/enforced PHP morph map or abstract Eloquent model. MorphName defaults to snake_case and Options.Morphs lists allowed interface implementations; the native behavior is tested explicitly."
+  },
+  {
+    "file": "tests/Unit/ClassInventoryTest.php",
+    "case": "records what a declaration extends, implements and uses",
+    "status": "covered",
+    "test": "scanner.TestEnumAndInterfaceInventory",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Native structural interfaces and typed constant enums retain their declaration surface; implements edges use exact method signatures."
+  },
+  {
+    "file": "tests/Unit/ClassInventoryTest.php",
+    "case": "reports the declaration surface rather than a name-based kind for non-classes",
+    "status": "covered",
+    "test": "scanner.TestEnumAndInterfaceInventory",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Native structural interfaces and typed constant enums retain their declaration surface; implements edges use exact method signatures."
+  },
+  {
+    "file": "tests/Unit/ClassInventoryTest.php",
+    "case": "finds a class named as ::class and as a quoted FQCN, but not by its own file",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP class-string/::class reachability hints have no Go callable equivalent. Arbitrary Go strings cannot instantiate named types; interpreting a path/string as a symbol would invent dependencies."
+  },
+  {
+    "file": "tests/Unit/ClassInventoryTest.php",
+    "case": "does not read a path or a regex as a class name",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP class-string/::class reachability hints have no Go callable equivalent. Arbitrary Go strings cannot instantiate named types; interpreting a path/string as a symbol would invent dependencies."
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "shows the work inside a DB::transaction, not just the wrapper",
+    "status": "covered",
+    "test": "scanner.TestFlowKeepsBranchesLoopsAndClosureBodies",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Nested callbacks retain real child flow, ordinary calls stay leaf steps, branch/loop hierarchy is preserved, and closure labels omit implementation bodies."
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "marks a step carrying a body as the type the viewer descends into",
+    "status": "covered",
+    "test": "scanner.TestFlowKeepsBranchesLoopsAndClosureBodies",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Nested callbacks retain real child flow, ordinary calls stay leaf steps, branch/loop hierarchy is preserved, and closure labels omit implementation bodies."
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "leaves a call without a callback exactly as it was",
+    "status": "covered",
+    "test": "scanner.TestFlowKeepsBranchesLoopsAndClosureBodies",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Nested callbacks retain real child flow, ordinary calls stay leaf steps, branch/loop hierarchy is preserved, and closure labels omit implementation bodies."
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "keeps the calls a closure makes visible to the flow, nested one level",
+    "status": "covered",
+    "test": "scanner.TestFlowKeepsBranchesLoopsAndClosureBodies",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Nested callbacks retain real child flow, ordinary calls stay leaf steps, branch/loop hierarchy is preserved, and closure labels omit implementation bodies."
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "labels a closure by its signature rather than its whole body",
+    "status": "covered",
+    "test": "scanner.TestFlowKeepsBranchesLoopsAndClosureBodies",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Nested callbacks retain real child flow, ordinary calls stay leaf steps, branch/loop hierarchy is preserved, and closure labels omit implementation bodies."
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "stops descending into callbacks nested past any depth real code reaches",
+    "status": "covered",
+    "test": "scanner.TestFlowDepthLimitAndReturnedCacheSemantics",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Closure depth truncates with a diagnostic; a returned cache call stays a return step with attached operation metadata."
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "leaves a returned cache read drawn as a return, with the details attached",
+    "status": "covered",
+    "test": "scanner.TestFlowDepthLimitAndReturnedCacheSemantics",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Closure depth truncates with a diagnostic; a returned cache call stays a return step with attached operation metadata."
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "charts a cache call as its own step type, not an anonymous call",
+    "status": "covered",
+    "test": "scanner.TestFlowKeepsBranchesLoopsAndClosureBodies",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Cache calls retain typed flow metadata at precise expression spans, including separate same-line calls; unrelated work has no cache key."
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "charts an assignment from the cache as a cache step",
+    "status": "covered",
+    "test": "scanner.TestFlowKeepsBranchesLoopsAndClosureBodies",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Cache calls retain typed flow metadata at precise expression spans, including separate same-line calls; unrelated work has no cache key."
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "leaves a step that touches no cache without a cache key",
+    "status": "covered",
+    "test": "scanner.TestFlowKeepsBranchesLoopsAndClosureBodies",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Cache calls retain typed flow metadata at precise expression spans, including separate same-line calls; unrelated work has no cache key."
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "detects cache operations without being asked to",
+    "status": "covered",
+    "test": "scanner.TestFlowKeepsBranchesLoopsAndClosureBodies",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Cache calls retain typed flow metadata at precise expression spans, including separate same-line calls; unrelated work has no cache key."
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "descends into an arrow function too",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP arrow functions and implicit lazy Eloquent relationship queries are absent in Go. Go closures have explicit return statements; native relation fields never issue SQL on access. Explicit loop queries are still detected and tested."
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "labels an arrow function by its signature too",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP arrow functions and implicit lazy Eloquent relationship queries are absent in Go. Go closures have explicit return statements; native relation fields never issue SQL on access. Explicit loop queries are still detected and tested."
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "flags a relation read off the value a loop is iterating",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP arrow functions and implicit lazy Eloquent relationship queries are absent in Go. Go closures have explicit return statements; native relation fields never issue SQL on access. Explicit loop queries are still detected and tested."
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "follows the relation chain back to the loop value",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP arrow functions and implicit lazy Eloquent relationship queries are absent in Go. Go closures have explicit return statements; native relation fields never issue SQL on access. Explicit loop queries are still detected and tested."
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "leaves a relation read alone when the application autoloads relations",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP arrow functions and implicit lazy Eloquent relationship queries are absent in Go. Go closures have explicit return statements; native relation fields never issue SQL on access. Explicit loop queries are still detected and tested."
+  },
+  {
+    "file": "tests/Unit/DeferredProviderGraphTest.php",
+    "case": "marks deferred providers and lists what each one provides",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go v0.2 Package.Register runs eagerly at startup; it has no DeferrableProvider/provides/when manifest, lazy service boot edge or legacy PHP defer property. Native explicit package registration remains visible."
+  },
+  {
+    "file": "tests/Unit/DeferredProviderGraphTest.php",
+    "case": "wires resolving a provided service to the provider it would boot",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go v0.2 Package.Register runs eagerly at startup; it has no DeferrableProvider/provides/when manifest, lazy service boot edge or legacy PHP defer property. Native explicit package registration remains visible."
+  },
+  {
+    "file": "tests/Unit/DeferredProviderGraphTest.php",
+    "case": "draws no boot edge to an eagerly registered provider",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go v0.2 Package.Register runs eagerly at startup; it has no DeferrableProvider/provides/when manifest, lazy service boot edge or legacy PHP defer property. Native explicit package registration remains visible."
+  },
+  {
+    "file": "tests/Unit/DeferredProviderGraphTest.php",
+    "case": "draws no boot edge for a service the deferred provider never promised",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go v0.2 Package.Register runs eagerly at startup; it has no DeferrableProvider/provides/when manifest, lazy service boot edge or legacy PHP defer property. Native explicit package registration remains visible."
+  },
+  {
+    "file": "tests/Unit/DeferredProviderGraphTest.php",
+    "case": "flags a deferred provider that provides nothing",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go v0.2 Package.Register runs eagerly at startup; it has no DeferrableProvider/provides/when manifest, lazy service boot edge or legacy PHP defer property. Native explicit package registration remains visible."
+  },
+  {
+    "file": "tests/Unit/DeferredProviderGraphTest.php",
+    "case": "flags a deferred provider whose provides() names something it does not bind",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go v0.2 Package.Register runs eagerly at startup; it has no DeferrableProvider/provides/when manifest, lazy service boot edge or legacy PHP defer property. Native explicit package registration remains visible."
+  },
+  {
+    "file": "tests/Unit/DeferredProviderGraphTest.php",
+    "case": "flags the pre-5.8 $defer property as the eager provider it now is",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go v0.2 Package.Register runs eagerly at startup; it has no DeferrableProvider/provides/when manifest, lazy service boot edge or legacy PHP defer property. Native explicit package registration remains visible."
+  },
+  {
+    "file": "tests/Unit/DeferredProviderGraphTest.php",
+    "case": "leaves sound deferred providers unflagged",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go v0.2 Package.Register runs eagerly at startup; it has no DeferrableProvider/provides/when manifest, lazy service boot edge or legacy PHP defer property. Native explicit package registration remains visible."
+  },
+  {
+    "file": "tests/Unit/DeferredProviderGraphTest.php",
+    "case": "shows the events that register an otherwise unreachable provider",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go v0.2 Package.Register runs eagerly at startup; it has no DeferrableProvider/provides/when manifest, lazy service boot edge or legacy PHP defer property. Native explicit package registration remains visible."
+  },
+  {
+    "file": "tests/Unit/DeferredProviderGraphTest.php",
+    "case": "adds no node for an eager provider that has nothing to report",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go v0.2 Package.Register runs eagerly at startup; it has no DeferrableProvider/provides/when manifest, lazy service boot edge or legacy PHP defer property. Native explicit package registration remains visible."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "marks a provider deferred only when it implements DeferrableProvider",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "does not treat the pre-5.8 $defer property as deferral",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "reads the service keys a provider promises",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "keeps bare container aliases verbatim, because that is what the manifest is keyed by",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "reads the events that register a provider through when()",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "reports a computed provides() as unreadable rather than empty",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "builds the deferred-services map the way ProviderRepository would",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "flags a deferred provider that provides nothing as never booting",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "does not call a deferred provider unbootable when when() can register it",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "leaves the pre-5.8 property alone when the interface is there too",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "does not judge a half-readable provides() against a half-readable set of bindings",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "flags provides() entries the provider does not register",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "stays silent on providers whose promises are all backed",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "counts the single-argument singleton form as a registration",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "reads the $singletons property array as registrations",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "resolves a grouped-import class name in provides()",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "says nothing about promises when no binding of the provider is legible",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "does not read a return inside a closure as the provider answer",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalyzerTest.php",
+    "case": "reads providers that live in packages",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "The asserted PHP DeferrableProvider promises, provides/when methods, binding arrays and consistency diagnostics do not exist in Laravel Go v0.2, whose Package.Register returns error and registers typed services eagerly. No invented deferral facts are emitted."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalysisToggleTest.php",
+    "case": "reads provider deferral by default",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "This switch controls PHP deferred-provider analysis, a feature absent from the eager Laravel Go package contract. Brain Go separately exposes DisableServiceProviders for its own source annotation."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalysisToggleTest.php",
+    "case": "reads provider deferral when the switch is on",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "This switch controls PHP deferred-provider analysis, a feature absent from the eager Laravel Go package contract. Brain Go separately exposes DisableServiceProviders for its own source annotation."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalysisToggleTest.php",
+    "case": "does not walk the provider tree when the switch is off",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "This switch controls PHP deferred-provider analysis, a feature absent from the eager Laravel Go package contract. Brain Go separately exposes DisableServiceProviders for its own source annotation."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalysisToggleTest.php",
+    "case": "leaves container bindings alone when provider deferral is off",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "This switch controls PHP deferred-provider analysis, a feature absent from the eager Laravel Go package contract. Brain Go separately exposes DisableServiceProviders for its own source annotation."
+  },
+  {
+    "file": "tests/Unit/ServiceProviderAnalysisToggleTest.php",
+    "case": "ships the switch on in the published config",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "This switch controls PHP deferred-provider analysis, a feature absent from the eager Laravel Go package contract. Brain Go separately exposes DisableServiceProviders for its own source annotation."
+  },
+  {
+    "file": "tests/Unit/MiddlewareAliasFormTest.php",
+    "case": "extracts array-form $middleware->alias([...]) registrations",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go routing middleware is a typed web.Middleware value, not a PHP string/array/named-argument alias registry. Unknown strings are not resolved as middleware implementations."
+  },
+  {
+    "file": "tests/Unit/MiddlewareAliasFormTest.php",
+    "case": "still extracts the two-argument $middleware->alias(key, class) form",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go routing middleware is a typed web.Middleware value, not a PHP string/array/named-argument alias registry. Unknown strings are not resolved as middleware implementations."
+  },
+  {
+    "file": "tests/Unit/MiddlewareAliasFormTest.php",
+    "case": "registers the named-argument $middleware->alias(aliases: [...]) form",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go routing middleware is a typed web.Middleware value, not a PHP string/array/named-argument alias registry. Unknown strings are not resolved as middleware implementations."
+  },
+  {
+    "file": "tests/Unit/MiddlewareAliasFormTest.php",
+    "case": "does not crash on the first-class callable $middleware->alias(...) form",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go routing middleware is a typed web.Middleware value, not a PHP string/array/named-argument alias registry. Unknown strings are not resolved as middleware implementations."
+  },
+  {
+    "file": "tests/Unit/MiddlewareAliasFormTest.php",
+    "case": "accepts a bare class string, which Laravel wraps for the caller",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go routing middleware is a typed web.Middleware value, not a PHP string/array/named-argument alias registry. Unknown strings are not resolved as middleware implementations."
+  },
+  {
+    "file": "tests/Unit/MiddlewareSourcePreferenceTest.php",
+    "case": "reads bootstrap/app.php when a Kernel is left behind by an upgrade",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go has no legacy Http\\Kernel or bootstrap/app.php upgrade fallback. Its explicitly referenced Options.Middleware callback is the single native registration surface."
+  },
+  {
+    "file": "tests/Unit/MiddlewareSourcePreferenceTest.php",
+    "case": "does not resurrect an alias from a Kernel the framework no longer reads",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go has no legacy Http\\Kernel or bootstrap/app.php upgrade fallback. Its explicitly referenced Options.Middleware callback is the single native registration surface."
+  },
+  {
+    "file": "tests/Unit/MiddlewareSourcePreferenceTest.php",
+    "case": "reads the groups bootstrap/app.php appends when a Kernel is left behind",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go has no legacy Http\\Kernel or bootstrap/app.php upgrade fallback. Its explicitly referenced Options.Middleware callback is the single native registration surface."
+  },
+  {
+    "file": "tests/Unit/MiddlewareSourcePreferenceTest.php",
+    "case": "still reads the Kernel of a Laravel 10 application",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Laravel Go has no legacy Http\\Kernel or bootstrap/app.php upgrade fallback. Its explicitly referenced Options.Middleware callback is the single native registration surface."
+  },
+  {
+    "file": "tests/Unit/ComposerPsr4MapTest.php",
+    "case": "keeps the conventional nwidart module mapping",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Composer/nwidart namespace conventions and absence of composer.json are PHP-specific. The native scanner requires go.mod and follows declared local replacement modules."
+  },
+  {
+    "file": "tests/Unit/ComposerPsr4MapTest.php",
+    "case": "returns an empty map for a directory with no composer.json",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "Composer/nwidart namespace conventions and absence of composer.json are PHP-specific. The native scanner requires go.mod and follows declared local replacement modules."
+  },
+  {
+    "file": "tests/Unit/GlobDirectoriesTest.php",
+    "case": "expands a brace pattern where the platform defines GLOB_BRACE",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP platform-dependent GLOB_BRACE availability and architecture checks forbidding unguarded PHP glob() calls do not apply. Go path.Match patterns have one portable contract."
+  },
+  {
+    "file": "tests/Unit/GlobDirectoriesTest.php",
+    "case": "keeps every directory glob behind the one guarded helper",
+    "status": "not-applicable",
+    "evidence": "docs/FRAMEWORK.md",
+    "reason": "PHP platform-dependent GLOB_BRACE availability and architecture checks forbidding unguarded PHP glob() calls do not apply. Go path.Match patterns have one portable contract."
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "keeps a job that happens to live under Actions/",
+    "status": "covered",
+    "evidence": "scanner/config_test.go",
+    "reason": "Registered queue jobs and Rules-backed requests override action-directory classification; a constants-only action root produces no action classes.",
+    "test": "scanner.TestActionsRespectNativeKindsAndEmptyRoots"
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "keeps a form request that happens to live under Actions/",
+    "status": "covered",
+    "evidence": "scanner/config_test.go",
+    "reason": "Registered queue jobs and Rules-backed requests override action-directory classification; a constants-only action root produces no action classes.",
+    "test": "scanner.TestActionsRespectNativeKindsAndEmptyRoots"
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "produces no action classes when the configured roots hold nothing eligible",
+    "status": "covered",
+    "evidence": "scanner/config_test.go",
+    "reason": "Registered queue jobs and Rules-backed requests override action-directory classification; a constants-only action root produces no action classes.",
+    "test": "scanner.TestActionsRespectNativeKindsAndEmptyRoots"
+  },
+  {
+    "file": "tests/Unit/ActionClassesTest.php",
+    "case": "recognises a file reached through a symlinked package directory",
+    "status": "covered",
+    "evidence": "scanner/config_test.go",
+    "reason": "A local module replace through a vendor symlink resolves the same canonical action once, retaining its Handle entry and caller edge.",
+    "test": "scanner.TestReplacedModuleSymlinkRetainsCanonicalActionClassification"
+  },
+  {
+    "file": "tests/Unit/ClassInventoryTest.php",
+    "case": "finds every class-like declaration under the source paths with its surface and kind",
+    "status": "covered",
+    "evidence": "scanner/inventory_resolution_test.go",
+    "reason": "Asserts native job/interface/alias/error/provider categories and declaration surface, plus middleware/resource types beneath handlers and handler action classification.",
+    "test": "scanner.TestNativeTypeInventoryPriorities"
+  },
+  {
+    "file": "tests/Unit/ClassInventoryTest.php",
+    "case": "names middleware and API resources before the controller heuristic claims them",
+    "status": "covered",
+    "evidence": "scanner/inventory_resolution_test.go",
+    "reason": "Asserts native job/interface/alias/error/provider categories and declaration surface, plus middleware/resource types beneath handlers and handler action classification.",
+    "test": "scanner.TestNativeTypeInventoryPriorities"
+  },
+  {
+    "file": "tests/Unit/MethodTracerResolutionTest.php",
+    "case": "resolves a same-namespace sibling so the call chain is not lost",
+    "status": "covered",
+    "evidence": "scanner/inventory_resolution_test.go",
+    "reason": "Go same-package literals, local bindings, typed struct fields and function parameters resolve to the same method as explicitly aliased imports. Go constructors/commands use explicit typed dependencies rather than magic container injection.",
+    "test": "scanner.TestSamePackageAndImportedDependenciesResolveEqually"
+  },
+  {
+    "file": "tests/Unit/MethodTracerResolutionTest.php",
+    "case": "resolves a same-namespace type stored in a variable (assign then call)",
+    "status": "covered",
+    "evidence": "scanner/inventory_resolution_test.go",
+    "reason": "Go same-package literals, local bindings, typed struct fields and function parameters resolve to the same method as explicitly aliased imports. Go constructors/commands use explicit typed dependencies rather than magic container injection.",
+    "test": "scanner.TestSamePackageAndImportedDependenciesResolveEqually"
+  },
+  {
+    "file": "tests/Unit/MethodTracerResolutionTest.php",
+    "case": "resolves a same-namespace sibling injected as a constructor dependency",
+    "status": "covered",
+    "evidence": "scanner/inventory_resolution_test.go",
+    "reason": "Go same-package literals, local bindings, typed struct fields and function parameters resolve to the same method as explicitly aliased imports. Go constructors/commands use explicit typed dependencies rather than magic container injection.",
+    "test": "scanner.TestSamePackageAndImportedDependenciesResolveEqually"
+  },
+  {
+    "file": "tests/Unit/MethodTracerResolutionTest.php",
+    "case": "traces a same-namespace reference exactly as it traces the same class imported",
+    "status": "covered",
+    "evidence": "scanner/inventory_resolution_test.go",
+    "reason": "Go same-package literals, local bindings, typed struct fields and function parameters resolve to the same method as explicitly aliased imports. Go constructors/commands use explicit typed dependencies rather than magic container injection.",
+    "test": "scanner.TestSamePackageAndImportedDependenciesResolveEqually"
+  },
+  {
+    "file": "tests/Unit/MethodTracerResolutionTest.php",
+    "case": "resolves a method-level dependency injected into an Artisan Command handle()",
+    "status": "covered",
+    "evidence": "scanner/inventory_resolution_test.go",
+    "reason": "Go same-package literals, local bindings, typed struct fields and function parameters resolve to the same method as explicitly aliased imports. Go constructors/commands use explicit typed dependencies rather than magic container injection.",
+    "test": "scanner.TestSamePackageAndImportedDependenciesResolveEqually"
+  },
+  {
+    "file": "tests/Unit/MethodTracerResolutionTest.php",
+    "case": "does not trace a Console Command self-call to its own inherited I/O methods",
+    "status": "not-applicable",
+    "evidence": "docs/SCANNER-BOUNDARIES.md",
+    "reason": "Go commands do not inherit Artisan I/O methods; cobra.Command APIs are explicit external dependency calls. No Go inherited command self-call exists."
+  },
+  {
+    "file": "tests/Unit/FindMethodNodeInChainTest.php",
+    "case": "walks the inheritance chain of a class that opens with declare(strict_types=1)",
+    "status": "covered",
+    "evidence": "scanner/promotion_test.go",
+    "reason": "Native embedding lookup resolves multilevel promoted methods and fields, keeps nearest overrides, refuses ambiguous diamonds, and terminates cycles. PHP strict_types has no Go equivalent.",
+    "test": "scanner.TestEmbeddedSelectorsUseNearestUnambiguousDeclaration"
+  },
+  {
+    "file": "tests/Unit/FindMethodNodeInChainTest.php",
+    "case": "returns the first declaration when one file declares the method twice",
+    "status": "not-applicable",
+    "evidence": "docs/SCANNER-BOUNDARIES.md",
+    "reason": "Go forbids duplicate methods on a named receiver and has no anonymous class method declaration syntax. Promoted declaration precedence and closure isolation are tested separately."
+  },
+  {
+    "file": "tests/Unit/FindMethodNodeInChainTest.php",
+    "case": "does not resolve a method declared inside an anonymous class in a method body",
+    "status": "not-applicable",
+    "evidence": "docs/SCANNER-BOUNDARIES.md",
+    "reason": "Go forbids duplicate methods on a named receiver and has no anonymous class method declaration syntax. Promoted declaration precedence and closure isolation are tested separately."
+  },
+  {
+    "file": "tests/Unit/MethodTracerAnonymousClassTest.php",
+    "case": "traces the real method body, not a same-named method of an anonymous class inside it",
+    "status": "not-applicable",
+    "evidence": "docs/SCANNER-BOUNDARIES.md",
+    "reason": "Go anonymous structs cannot declare methods; callback functions are separate closure nodes and are tested for isolation and invocation."
+  },
+  {
+    "file": "tests/Unit/ServiceMemberInspectorTest.php",
+    "case": "attaches the service class's own member list to its node, private methods included",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Asserts all receiver methods including uncalled/private methods, invocation state, exported visibility, typed parameters and tuple return types.",
+    "test": "scanner.TestServiceMemberMetadataIncludesPrivateAndUncalledMethods"
+  },
+  {
+    "file": "tests/Unit/ServiceMemberInspectorTest.php",
+    "case": "carries each member's visibility, params, and return type",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Asserts all receiver methods including uncalled/private methods, invocation state, exported visibility, typed parameters and tuple return types.",
+    "test": "scanner.TestServiceMemberMetadataIncludesPrivateAndUncalledMethods"
+  },
+  {
+    "file": "tests/Unit/ServiceMemberInspectorTest.php",
+    "case": "marks the traced method invoked and its uncalled sibling not invoked",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Asserts all receiver methods including uncalled/private methods, invocation state, exported visibility, typed parameters and tuple return types.",
+    "test": "scanner.TestServiceMemberMetadataIncludesPrivateAndUncalledMethods"
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "surfaces an N+1 that was hidden inside a callback",
+    "status": "covered",
+    "evidence": "scanner/flow_boundaries_test.go",
+    "reason": "Asserts explicit query-loop evidence through nested callbacks, negative single-query callbacks/collaborators/field reads and post-loop queries, plus cache details retained alongside remember callback bodies. Go relationship fields never lazy-load.",
+    "test": "scanner.TestFlowLeafAssignmentAndQueryLoopBoundaries"
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "does not call a callback that merely contains a query an N+1",
+    "status": "covered",
+    "evidence": "scanner/flow_boundaries_test.go",
+    "reason": "Asserts explicit query-loop evidence through nested callbacks, negative single-query callbacks/collaborators/field reads and post-loop queries, plus cache details retained alongside remember callback bodies. Go relationship fields never lazy-load.",
+    "test": "scanner.TestFlowLeafAssignmentAndQueryLoopBoundaries"
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "does not call an ordinary collaborator call in a loop a query",
+    "status": "covered",
+    "evidence": "scanner/flow_boundaries_test.go",
+    "reason": "Asserts explicit query-loop evidence through nested callbacks, negative single-query callbacks/collaborators/field reads and post-loop queries, plus cache details retained alongside remember callback bodies. Go relationship fields never lazy-load.",
+    "test": "scanner.TestFlowLeafAssignmentAndQueryLoopBoundaries"
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "does not flag reading a property of something the loop does not bind",
+    "status": "covered",
+    "evidence": "scanner/flow_boundaries_test.go",
+    "reason": "Asserts explicit query-loop evidence through nested callbacks, negative single-query callbacks/collaborators/field reads and post-loop queries, plus cache details retained alongside remember callback bodies. Go relationship fields never lazy-load.",
+    "test": "scanner.TestFlowLeafAssignmentAndQueryLoopBoundaries"
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "still flags an explicit query in a loop, whatever it is called on",
+    "status": "covered",
+    "evidence": "scanner/flow_boundaries_test.go",
+    "reason": "Asserts explicit query-loop evidence through nested callbacks, negative single-query callbacks/collaborators/field reads and post-loop queries, plus cache details retained alongside remember callback bodies. Go relationship fields never lazy-load.",
+    "test": "scanner.TestFlowLeafAssignmentAndQueryLoopBoundaries"
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "still flags an explicit query even when relations are autoloaded",
+    "status": "covered",
+    "evidence": "scanner/flow_boundaries_test.go",
+    "reason": "Asserts explicit query-loop evidence through nested callbacks, negative single-query callbacks/collaborators/field reads and post-loop queries, plus cache details retained alongside remember callback bodies. Go relationship fields never lazy-load.",
+    "test": "scanner.TestFlowLeafAssignmentAndQueryLoopBoundaries"
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "forgets a loop variable once the loop has ended",
+    "status": "covered",
+    "evidence": "scanner/flow_boundaries_test.go",
+    "reason": "Asserts explicit query-loop evidence through nested callbacks, negative single-query callbacks/collaborators/field reads and post-loop queries, plus cache details retained alongside remember callback bodies. Go relationship fields never lazy-load.",
+    "test": "scanner.TestFlowLeafAssignmentAndQueryLoopBoundaries"
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "keeps the cache details on a remember() whose body it descends into",
+    "status": "covered",
+    "evidence": "scanner/flow_boundaries_test.go",
+    "reason": "Asserts explicit query-loop evidence through nested callbacks, negative single-query callbacks/collaborators/field reads and post-loop queries, plus cache details retained alongside remember callback bodies. Go relationship fields never lazy-load.",
+    "test": "scanner.TestFlowLeafAssignmentAndQueryLoopBoundaries"
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "does not look for a cache call at all once detection is off",
+    "status": "covered",
+    "evidence": "scanner/flow_boundaries_test.go",
+    "reason": "Compares all enabled/disabled statement labels/positions/structure and proves only cache metadata and cache-specific step type change.",
+    "test": "scanner.TestFlowCacheTogglePreservesAllStatements"
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "charts the same steps with detection off, minus the cache typing",
+    "status": "covered",
+    "evidence": "scanner/flow_boundaries_test.go",
+    "reason": "Compares all enabled/disabled statement labels/positions/structure and proves only cache metadata and cache-specific step type change.",
+    "test": "scanner.TestFlowCacheTogglePreservesAllStatements"
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "keeps a used lock a lock, rather than reading the verb applied to it",
+    "status": "covered",
+    "evidence": "scanner/flow_boundaries_test.go",
+    "reason": "Native cache.Lock.Run/BlockRun retain lock keys/kind, Memo.Get retains read key, and a similarly shaped local Lock.Run has no cache metadata.",
+    "test": "scanner.TestFlowLockAndMemoChainsRetainCacheOrigin"
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "reads a blocking lock the same way",
+    "status": "covered",
+    "evidence": "scanner/flow_boundaries_test.go",
+    "reason": "Native cache.Lock.Run/BlockRun retain lock keys/kind, Memo.Get retains read key, and a similarly shaped local Lock.Run has no cache metadata.",
+    "test": "scanner.TestFlowLockAndMemoChainsRetainCacheOrigin"
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "sees through a memoising repository to the operation on it",
+    "status": "covered",
+    "evidence": "scanner/flow_boundaries_test.go",
+    "reason": "Native cache.Lock.Run/BlockRun retain lock keys/kind, Memo.Get retains read key, and a similarly shaped local Lock.Run has no cache metadata.",
+    "test": "scanner.TestFlowLockAndMemoChainsRetainCacheOrigin"
+  },
+  {
+    "file": "tests/Unit/FlowExtractorTest.php",
+    "case": "still refuses a chain that does not start at the cache",
+    "status": "covered",
+    "evidence": "scanner/flow_boundaries_test.go",
+    "reason": "Native cache.Lock.Run/BlockRun retain lock keys/kind, Memo.Get retains read key, and a similarly shaped local Lock.Run has no cache metadata.",
+    "test": "scanner.TestFlowLockAndMemoChainsRetainCacheOrigin"
+  },
+  {
+    "file": "tests/Unit/ResourceEdgeTest.php",
+    "case": "emits a resource edge for Resource::make()",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Native web.JSON(struct) creates handler-to-resource and nested resource-to-resource edges; recursive pointers add no self-loop or phantom identity. Typed struct construction replaces PHP resource constructors/static helpers.",
+    "test": "scanner.TestJSONResourcesComposeWithoutSelfLoops"
+  },
+  {
+    "file": "tests/Unit/ResourceEdgeTest.php",
+    "case": "emits a resource edge for new Resource()",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Native web.JSON(struct) creates handler-to-resource and nested resource-to-resource edges; recursive pointers add no self-loop or phantom identity. Typed struct construction replaces PHP resource constructors/static helpers.",
+    "test": "scanner.TestJSONResourcesComposeWithoutSelfLoops"
+  },
+  {
+    "file": "tests/Unit/ResourceEdgeTest.php",
+    "case": "descends into a resource to link its nested resource composition",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Native web.JSON(struct) creates handler-to-resource and nested resource-to-resource edges; recursive pointers add no self-loop or phantom identity. Typed struct construction replaces PHP resource constructors/static helpers.",
+    "test": "scanner.TestJSONResourcesComposeWithoutSelfLoops"
+  },
+  {
+    "file": "tests/Unit/ResourceEdgeTest.php",
+    "case": "does not emit a self-loop edge for a recursively composed resource",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Native web.JSON(struct) creates handler-to-resource and nested resource-to-resource edges; recursive pointers add no self-loop or phantom identity. Typed struct construction replaces PHP resource constructors/static helpers.",
+    "test": "scanner.TestJSONResourcesComposeWithoutSelfLoops"
+  },
+  {
+    "file": "tests/Unit/ResourceEdgeTest.php",
+    "case": "does not resolve a new self()/static() to a phantom resource",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Native web.JSON(struct) creates handler-to-resource and nested resource-to-resource edges; recursive pointers add no self-loop or phantom identity. Typed struct construction replaces PHP resource constructors/static helpers.",
+    "test": "scanner.TestJSONResourcesComposeWithoutSelfLoops"
+  },
+  {
+    "file": "tests/Unit/ResourceEdgeTest.php",
+    "case": "wires action \u2192 resource and resource \u2192 resource edges into the graph",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Native web.JSON(struct) creates handler-to-resource and nested resource-to-resource edges; recursive pointers add no self-loop or phantom identity. Typed struct construction replaces PHP resource constructors/static helpers.",
+    "test": "scanner.TestJSONResourcesComposeWithoutSelfLoops"
+  },
+  {
+    "file": "tests/Unit/ResourceEdgeTest.php",
+    "case": "emits a resource edge for Resource::collection()",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Native web.JSON([]Resource) and web.Created(*Resource) reach the canonical resource/model; adjacent model.Query retains its independent uses-model edge.",
+    "test": "scanner.TestResourceBranchesCollectionsQueriesAndOpaquePayloads"
+  },
+  {
+    "file": "tests/Unit/ResourceEdgeTest.php",
+    "case": "still traces the model queried alongside the resource",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Native web.JSON([]Resource) and web.Created(*Resource) reach the canonical resource/model; adjacent model.Query retains its independent uses-model edge.",
+    "test": "scanner.TestResourceBranchesCollectionsQueriesAndOpaquePayloads"
+  },
+  {
+    "file": "tests/Unit/ResourceEdgeTest.php",
+    "case": "does not emit an edge for the framework JsonResource base class",
+    "status": "not-applicable",
+    "evidence": "docs/SCANNER-BOUNDARIES.md",
+    "reason": "Laravel Go has neither JsonResource inheritance nor Filament Resource classes. JSON shape extraction uses explicit Go values and encoding/json semantics."
+  },
+  {
+    "file": "tests/Unit/ResourceEdgeTest.php",
+    "case": "does not treat a Filament resource as an API resource",
+    "status": "not-applicable",
+    "evidence": "docs/SCANNER-BOUNDARIES.md",
+    "reason": "Laravel Go has neither JsonResource inheritance nor Filament Resource classes. JSON shape extraction uses explicit Go values and encoding/json semantics."
+  },
+  {
+    "file": "tests/Unit/ResourcePayloadKeysTest.php",
+    "case": "reads the keys a resource writes, in the order it writes them",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Conditional MarshalJSON branches retain lexical payload key order; two consumers share one canonical payload with no duplicated rows. Payload extraction uses the already-captured AST/source, never additional file reads.",
+    "test": "scanner.TestResourceBranchesCollectionsQueriesAndOpaquePayloads"
+  },
+  {
+    "file": "tests/Unit/ResourcePayloadKeysTest.php",
+    "case": "reads the same file once",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Conditional MarshalJSON branches retain lexical payload key order; two consumers share one canonical payload with no duplicated rows. Payload extraction uses the already-captured AST/source, never additional file reads.",
+    "test": "scanner.TestResourceBranchesCollectionsQueriesAndOpaquePayloads"
+  },
+  {
+    "file": "tests/Unit/ResourcePayloadKeysTest.php",
+    "case": "puts the payload on the resource node the graph builds",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Conditional MarshalJSON branches retain lexical payload key order; two consumers share one canonical payload with no duplicated rows. Payload extraction uses the already-captured AST/source, never additional file reads.",
+    "test": "scanner.TestResourceBranchesCollectionsQueriesAndOpaquePayloads"
+  },
+  {
+    "file": "tests/Unit/ResourcePayloadKeysTest.php",
+    "case": "keeps what fills each key",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Explicit map payloads retain expression text and computed keys; a map built across assignments is explicitly unknown with no invented keys.",
+    "test": "scanner.TestJSONMapPayloadOrderExpressionsAndUnknownBuilders"
+  },
+  {
+    "file": "tests/Unit/ResourcePayloadKeysTest.php",
+    "case": "prints a key that is not a literal as the expression it is",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Explicit map payloads retain expression text and computed keys; a map built across assignments is explicitly unknown with no invented keys.",
+    "test": "scanner.TestJSONMapPayloadOrderExpressionsAndUnknownBuilders"
+  },
+  {
+    "file": "tests/Unit/ResourcePayloadKeysTest.php",
+    "case": "says nothing about a payload built up over several statements",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Explicit map payloads retain expression text and computed keys; a map built across assignments is explicitly unknown with no invented keys.",
+    "test": "scanner.TestJSONMapPayloadOrderExpressionsAndUnknownBuilders"
+  },
+  {
+    "file": "tests/Unit/ResourcePayloadKeysTest.php",
+    "case": "says nothing about a payload the parent builds",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Opaque custom MarshalJSON and an unavailable external response type retain unknown payload metadata and no guessed key rows. Go custom marshaling is the native delegation boundary.",
+    "test": "scanner.TestResourceBranchesCollectionsQueriesAndOpaquePayloads"
+  },
+  {
+    "file": "tests/Unit/ResourcePayloadKeysTest.php",
+    "case": "says nothing about a file that is not there",
+    "status": "covered",
+    "evidence": "scanner/resources_test.go",
+    "reason": "Opaque custom MarshalJSON and an unavailable external response type retain unknown payload metadata and no guessed key rows. Go custom marshaling is the native delegation boundary.",
+    "test": "scanner.TestResourceBranchesCollectionsQueriesAndOpaquePayloads"
+  },
+  {
+    "file": "tests/Unit/ResourcePayloadKeysTest.php",
+    "case": "marks a spread rather than pretending the rows above are the whole payload",
+    "status": "not-applicable",
+    "evidence": "docs/SCANNER-BOUNDARIES.md",
+    "reason": "Go map literals have no PHP array-spread syntax. Dynamic map composition uses assignments/helpers and is tested as unknown rather than a complete payload."
+  },
+  {
+    "file": "tests/Unit/ComposerPsr4MapTest.php",
+    "case": "maps the namespaces declared in the root composer.json",
+    "status": "covered",
+    "evidence": "scanner/config_test.go",
+    "reason": "Root go.mod module and explicit local replacements supply canonical import paths; same native call graph resolves without executing module code or downloading dependencies.",
+    "test": "scanner.TestInProjectLocalModulesAreFollowedWithoutExecutingCode"
+  },
+  {
+    "file": "tests/Unit/MorphMapTest.php",
+    "case": "answers the alias a mapped model persists under",
+    "status": "covered",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Asserts explicit MorphName override and Options.Morphs implementation-to-model relationship; unregistered implementations remain absent with diagnostics.",
+    "test": "scanner.TestMorphRegistrationAndAliasesAreNative"
+  },
+  {
+    "file": "tests/Unit/MorphMapTest.php",
+    "case": "answers nothing for a model the map does not name",
+    "status": "not-applicable",
+    "evidence": "docs/SCANNER-BOUNDARIES.md",
+    "reason": "Native model.MorphName always has a snake-case default (even unregistered), with one method override per Go type; Options.Morphs separately registers interface targets. PHP global alias-map precedence/enforcement/runtime lookup and namespace backslash syntax do not exist. TestMorphDefaultsUnknownNamesAndUnregisteredTypes asserts native defaults and unknown computed overrides."
+  },
+  {
+    "file": "tests/Unit/MorphMapTest.php",
+    "case": "matches a class however the leading backslash falls",
+    "status": "not-applicable",
+    "evidence": "docs/SCANNER-BOUNDARIES.md",
+    "reason": "Native model.MorphName always has a snake-case default (even unregistered), with one method override per Go type; Options.Morphs separately registers interface targets. PHP global alias-map precedence/enforcement/runtime lookup and namespace backslash syntax do not exist. TestMorphDefaultsUnknownNamesAndUnregisteredTypes asserts native defaults and unknown computed overrides."
+  },
+  {
+    "file": "tests/Unit/MorphMapTest.php",
+    "case": "reports the first of two aliases pointing at the same model",
+    "status": "not-applicable",
+    "evidence": "docs/SCANNER-BOUNDARIES.md",
+    "reason": "Native model.MorphName always has a snake-case default (even unregistered), with one method override per Go type; Options.Morphs separately registers interface targets. PHP global alias-map precedence/enforcement/runtime lookup and namespace backslash syntax do not exist. TestMorphDefaultsUnknownNamesAndUnregisteredTypes asserts native defaults and unknown computed overrides."
+  },
+  {
+    "file": "tests/Unit/MorphMapTest.php",
+    "case": "treats a map as advisory unless the application enforces one",
+    "status": "not-applicable",
+    "evidence": "docs/SCANNER-BOUNDARIES.md",
+    "reason": "Native model.MorphName always has a snake-case default (even unregistered), with one method override per Go type; Options.Morphs separately registers interface targets. PHP global alias-map precedence/enforcement/runtime lookup and namespace backslash syntax do not exist. TestMorphDefaultsUnknownNamesAndUnregisteredTypes asserts native defaults and unknown computed overrides."
+  },
+  {
+    "file": "tests/Unit/MorphMapTest.php",
+    "case": "reads the aliases the running application registered",
+    "status": "not-applicable",
+    "evidence": "docs/SCANNER-BOUNDARIES.md",
+    "reason": "Native model.MorphName always has a snake-case default (even unregistered), with one method override per Go type; Options.Morphs separately registers interface targets. PHP global alias-map precedence/enforcement/runtime lookup and namespace backslash syntax do not exist. TestMorphDefaultsUnknownNamesAndUnregisteredTypes asserts native defaults and unknown computed overrides."
+  },
+  {
+    "file": "tests/Unit/MorphMapTest.php",
+    "case": "asks the framework nothing when the switch is off",
+    "status": "not-applicable",
+    "evidence": "docs/SCANNER-BOUNDARIES.md",
+    "reason": "Native model.MorphName always has a snake-case default (even unregistered), with one method override per Go type; Options.Morphs separately registers interface targets. PHP global alias-map precedence/enforcement/runtime lookup and namespace backslash syntax do not exist. TestMorphDefaultsUnknownNamesAndUnregisteredTypes asserts native defaults and unknown computed overrides."
+  },
+  {
+    "file": "tests/Unit/MorphMapTest.php",
+    "case": "leaves the lookup on when nobody sets the switch",
+    "status": "not-applicable",
+    "evidence": "docs/SCANNER-BOUNDARIES.md",
+    "reason": "Native model.MorphName always has a snake-case default (even unregistered), with one method override per Go type; Options.Morphs separately registers interface targets. PHP global alias-map precedence/enforcement/runtime lookup and namespace backslash syntax do not exist. TestMorphDefaultsUnknownNamesAndUnregisteredTypes asserts native defaults and unknown computed overrides."
+  },
+  {
+    "file": "tests/Unit/MorphMapTest.php",
+    "case": "reads whether the running application enforces the map",
+    "status": "not-applicable",
+    "evidence": "docs/SCANNER-BOUNDARIES.md",
+    "reason": "Native model.MorphName always has a snake-case default (even unregistered), with one method override per Go type; Options.Morphs separately registers interface targets. PHP global alias-map precedence/enforcement/runtime lookup and namespace backslash syntax do not exist. TestMorphDefaultsUnknownNamesAndUnregisteredTypes asserts native defaults and unknown computed overrides."
+  },
+  {
+    "file": "tests/Unit/MorphMapTest.php",
+    "case": "states nothing when no application registered a map",
+    "status": "not-applicable",
+    "evidence": "docs/SCANNER-BOUNDARIES.md",
+    "reason": "Native model.MorphName always has a snake-case default (even unregistered), with one method override per Go type; Options.Morphs separately registers interface targets. PHP global alias-map precedence/enforcement/runtime lookup and namespace backslash syntax do not exist. TestMorphDefaultsUnknownNamesAndUnregisteredTypes asserts native defaults and unknown computed overrides."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "auto-discover mode always drops the package's own _laravel-brain routes",
+    "status": "covered",
+    "test": "scanner.TestRoutePrefixRootAndLocalHandlerExcludeBrainEndpoints",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Asserts canonical prefix/root slash joining, same-package handler callback resolution, and exact Brain endpoint prefix exclusion without dropping similar application routes."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "collapses trailing slash when Route::get('/') is inside a prefix group",
+    "status": "covered",
+    "test": "scanner.TestRoutePrefixRootAndLocalHandlerExcludeBrainEndpoints",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Asserts canonical prefix/root slash joining, same-package handler callback resolution, and exact Brain endpoint prefix exclusion without dropping similar application routes."
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerTest.php",
+    "case": "resolves a controller named in a namespaced routes file without an import",
+    "status": "covered",
+    "test": "scanner.TestRoutePrefixRootAndLocalHandlerExcludeBrainEndpoints",
+    "evidence": "scanner/analysis_test.go",
+    "reason": "Asserts canonical prefix/root slash joining, same-package handler callback resolution, and exact Brain endpoint prefix exclusion without dropping similar application routes."
+  }
+]

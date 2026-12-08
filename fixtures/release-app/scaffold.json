@@ -1,0 +1,239 @@
+{
+  "cli": "Laravel CLI 0.5.2",
+  "command": "laravel new release-app --go",
+  "framework": "go.laravel.com v0.2.0",
+  "files": [
+    {
+      "path": "LICENSE.md",
+      "sha256": "281080eccb42daf9a64c233280ce6e42582ce3caec2d0845bd8b3db9c4194fd4",
+      "modified": false
+    },
+    {
+      "path": "go.mod",
+      "sha256": "59d2b355eba042288191fa14e0dbf3be9de08cf7e407186a37a5130577da9ea3",
+      "modified": true
+    },
+    {
+      "path": "go.sum",
+      "sha256": "47e9987d6b04396fd3117df6abf2b4050d82c738ce2a06fcb2528e8bba78d827",
+      "modified": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "5b7ea49d27a8d90396bc8a4e8cd140099710948533244ffd951886c16cec8c99",
+      "modified": false
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "6c0ce8a5511af2a89c77f0e07d97a980d085501818530d2f69d7f19e2abb4646",
+      "modified": false
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "61bf46cd9a18897a8fc17c0f8cc4b5bbbdbdbd331526238514104fba49aa5e05",
+      "modified": false
+    },
+    {
+      "path": "package.json",
+      "sha256": "0062fe4c7c4051ecef1322ba928c34e0cd4d104bbf3af288106a833bbccca230",
+      "modified": false
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "d6bd2757294dac875d5a688112957b5c53916dcfb87550f620c0d245f629d64f",
+      "modified": false
+    },
+    {
+      "path": ".air.toml",
+      "sha256": "1a3d4b757f767532d983bcc181e3205dcfa00a93848adc0abe270a6f50ffa3f1",
+      "modified": false
+    },
+    {
+      "path": "vite.config.ts",
+      "sha256": "2c9285481b8c53eb9de9c425bdee23da358f53f47d52e270b5aabd51cbdd84a2",
+      "modified": false
+    },
+    {
+      "path": "main.go",
+      "sha256": "4e92dd5179869de90ba3a01e18d3f61100f0f21c5ed2adc798503f6beb61076b",
+      "modified": false
+    },
+    {
+      "path": "database/migrations/0001_01_01_000001_create_cache_table.go",
+      "sha256": "f0ae9d62f4baaf83ff109b7fc4fa3d22b8bad818d343a95fcfd2f24c55b3b5e6",
+      "modified": false
+    },
+    {
+      "path": "database/migrations/0001_01_01_000002_create_jobs_table.go",
+      "sha256": "91007a601e60f68198a9dc4b73c90590262023b000a89a7f72661d35a1550883",
+      "modified": false
+    },
+    {
+      "path": "database/migrations/0001_01_01_000000_create_users_table.go",
+      "sha256": "e4f85e4a86fa9dd6c0aa36e2078ee0b48714ae23534366acbda5784e3370b327",
+      "modified": false
+    },
+    {
+      "path": "database/migrations/migrations.go",
+      "sha256": "f8c82525931e2abfb340e40224d5ee1904095146795a3834d9d55da9f35a3964",
+      "modified": true
+    },
+    {
+      "path": "database/schema/schema.go",
+      "sha256": "63e1eb81ccba92423c4394f7ebf213605fe8f789b0a2c78d2c2cbd7e2ed149a6",
+      "modified": false
+    },
+    {
+      "path": "database/seeders/seeders.go",
+      "sha256": "e9e9044ff5268051d582128a310b0e599cdcee4985617c351c18e1be46854ec3",
+      "modified": false
+    },
+    {
+      "path": "database/factories/user.go",
+      "sha256": "36c0e6a8ff62ea823a0446ac4c3a0b71d4dc9c748f974dbe9ba31e4df3490f79",
+      "modified": false
+    },
+    {
+      "path": "bootstrap/app.go",
+      "sha256": "a9f99ba53b911a5c7493031cc4194169020851014b706233a5f5f9679b9b2291",
+      "modified": true
+    },
+    {
+      "path": "resources/resources.go",
+      "sha256": "99b98d3fd50f5aae377d4fd4846c4ab4ec56128707c828bc9c235bb4cbf16324",
+      "modified": false
+    },
+    {
+      "path": "resources/css/app.css",
+      "sha256": "d7b3494f1b5be7619bc6157cc28ce493ee9b669bb3c322f5d2d259a95721b47b",
+      "modified": false
+    },
+    {
+      "path": "resources/images/sky.webp",
+      "sha256": "4c0db84f594f051ef8ac452156e4dae499ad2865f07faa6a7c515e3faf57ad19",
+      "modified": false
+    },
+    {
+      "path": "resources/images/laravel.svg",
+      "sha256": "654f509d4652f2b0c61e8944f3d5b4617aac430bc3a05b33d99119b04e377f8a",
+      "modified": false
+    },
+    {
+      "path": "resources/js/app.tsx",
+      "sha256": "f2eef8799d4838dbbeeb4f531ce718f690b1a4d1a10719524e69cbce853a599b",
+      "modified": false
+    },
+    {
+      "path": "resources/js/welcome/terrain.wgsl",
+      "sha256": "7ed0aaec13b8a53120a482551d9995bd315cea02109341e73ccbec1c86b9d572",
+      "modified": false
+    },
+    {
+      "path": "resources/js/welcome/terrain.ts",
+      "sha256": "6ed1b984ab49801aa536cb18849650a0b6b2bfc557be972e10f7e3c59be30225",
+      "modified": false
+    },
+    {
+      "path": "resources/js/pages/Error.tsx",
+      "sha256": "23d6c4e936338b9756df62dcc243fa7f75b6c2ea00d3ef093f9b78b353475e8f",
+      "modified": false
+    },
+    {
+      "path": "resources/js/pages/Welcome.tsx",
+      "sha256": "7396cde01b16e5e52d28eeafc4b380df4f6a0bf1627266e9b875c9164fef4ab1",
+      "modified": false
+    },
+    {
+      "path": "resources/views/app.html",
+      "sha256": "17efcf4c52e2e51a01fa9b1bcb7127df9abd53e53ca61bce7612cfc56e760787",
+      "modified": false
+    },
+    {
+      "path": "tests/tests.go",
+      "sha256": "91cbfec614c38229bc0ce18f33f0171f706ae55c9db4db9f31e8aa5d41721bde",
+      "modified": true
+    },
+    {
+      "path": "tests/feature/welcome_test.go",
+      "sha256": "e73e5a7a458200ab20328df5a110ca65d7b94b3d383ed5e57455ad78ac021a64",
+      "modified": false
+    },
+    {
+      "path": "tests/feature/api_test.go",
+      "sha256": "9526a9ee53c6221d9a797c038dd65261cca56fb637ba177c4a94213c516dfac0",
+      "modified": false
+    },
+    {
+      "path": "models/user.go",
+      "sha256": "bc598d523b94fb90d577c4495825f281cccdd0f1a9677d5904971f6af8122cc7",
+      "modified": true
+    },
+    {
+      "path": "public/favicon.ico",
+      "sha256": "612b32ed90c476596b365ac6494aa26432e7ec2d37eac4729cf431c43c0af90b",
+      "modified": false
+    },
+    {
+      "path": "commands/inspire.go",
+      "sha256": "8fb1d111e92639dfa50c71688123e02f90a93a4bdc03213f7af7f19e33b63909",
+      "modified": false
+    },
+    {
+      "path": "commands/commands.go",
+      "sha256": "a0027dc261c5db812c2fb0d1276c7374c58bb2b5fc8c77b31dd2a0eeb18a153d",
+      "modified": true
+    },
+    {
+      "path": "commands/schedule.go",
+      "sha256": "84a093ed9a98dc0142bb5c1f0d0ab34fac21d28998882010ce6e4493bc649449",
+      "modified": true
+    },
+    {
+      "path": "jobs/jobs.go",
+      "sha256": "8baea064f86b5a5feee79c595006a2ad8efefde2d45d10dd0b56fca8b43d9300",
+      "modified": true
+    },
+    {
+      "path": "events/example.go",
+      "sha256": "2ba8c9af976b7dab5423fa9e721d082bbfb894118ace911029d5876a851b2681",
+      "modified": false
+    },
+    {
+      "path": "routes/web.go",
+      "sha256": "fb966639400eb01700d9d601822704f9763bb447ec5d6f0111896ea0eb4f649b",
+      "modified": true
+    },
+    {
+      "path": "routes/api.go",
+      "sha256": "8bc49d21c0bd82a4dc71fd344653b62eeeab864ca3c3457ebfb1b89ffb482c03",
+      "modified": true
+    },
+    {
+      "path": "routes/channels.go",
+      "sha256": "e0c50d76e997814d1c18d08635ebf1286f2045694fd2cf59142f9cdff793e254",
+      "modified": false
+    },
+    {
+      "path": "listeners/listeners.go",
+      "sha256": "32d26feadc96a29df014fced56988dff07a9530fb7c17995803f0b1f7e220157",
+      "modified": true
+    },
+    {
+      "path": "listeners/example.go",
+      "sha256": "856164cbe416c7efafc3d588985f3fd161de2e694c55fa78631ccd7aeea79e6a",
+      "modified": false
+    },
+    {
+      "path": "handlers/welcome/welcome.go",
+      "sha256": "32e6d6a8ad2ebb2df9d9f9a14ad1818b520d4f3da6348ea621940e2c9acb6a12",
+      "modified": false
+    },
+    {
+      "path": "services/services.go",
+      "sha256": "9be64a0042abbaa45358a89703aaa8319a205d4993edeb4d90c38158a5eedf81",
+      "modified": false
+    }
+  ],
+  "date": "2026-12-07",
+  "retention": "Generated source/assets retained; compiled app binary, dependencies, .env, generated output, storage, and agent configuration omitted."
+}

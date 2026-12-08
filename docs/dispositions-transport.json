@@ -1,0 +1,682 @@
+[
+  {
+    "file": "tests/Unit/BrainControllerSourcePathTest.php",
+    "case": "accepts a file inside the project root",
+    "status": "covered",
+    "test": "transport.TestSourcePaths",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/BrainControllerSourcePathTest.php",
+    "case": "accepts the file when the root is given without realpath already applied",
+    "status": "covered",
+    "test": "transport.TestSourcePaths",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/BrainControllerSourcePathTest.php",
+    "case": "rejects a file outside the project root, even one that happens to share its prefix",
+    "status": "covered",
+    "test": "transport.TestSourcePaths",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/BrainControllerSourcePathTest.php",
+    "case": "rejects a path when the project root itself does not resolve",
+    "status": "covered",
+    "test": "transport.TestSourcePaths",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/BrainControllerSourcePathTest.php",
+    "case": "rejects the project root path itself, which is not \"a file within\" the root",
+    "status": "covered",
+    "test": "transport.TestSourcePaths",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/BrainControllerStressMethodRuleTest.php",
+    "case": "accepts every verb the analyzer can put in the sidebar",
+    "status": "covered",
+    "test": "transport.TestStressValidationAndVerbs",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/BrainControllerStressMethodRuleTest.php",
+    "case": "accepts OPTIONS and QUERY, which the panel could not fire before",
+    "status": "covered",
+    "test": "transport.TestStressValidationAndVerbs",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/BrainControllerStressMethodRuleTest.php",
+    "case": "still accepts HEAD, which the panel offers but the graph never shows",
+    "status": "covered",
+    "test": "transport.TestStressValidationAndVerbs",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/BrainControllerStressMethodRuleTest.php",
+    "case": "rejects a verb that is not one of them",
+    "status": "covered",
+    "test": "transport.TestStressValidationAndVerbs",
+    "reason": "Native adaptation: Laravel Go Router.Match supports TRACE and custom uppercase method tokens, so these valid native routes remain runnable. This test rejects empty, malformed, lowercase and placeholder ANY/UNKNOWN tokens instead of inheriting the PHP fixed verb allow-list; see docs/AUTHORIZATION.md.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/BuildFingerprintTest.php",
+    "case": "captures content hashes for php files under the roots",
+    "status": "covered",
+    "test": "transport.TestFingerprintContentNotMtimeAndUnchangedReuse",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/BuildFingerprintTest.php",
+    "case": "detects added, modified and deleted files by content (not mtime)",
+    "status": "covered",
+    "test": "transport.TestFingerprintContentNotMtimeAndUnchangedReuse",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/BuildFingerprintTest.php",
+    "case": "reports no changes for an identical tree",
+    "status": "covered",
+    "test": "transport.TestFingerprintContentNotMtimeAndUnchangedReuse",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/EnsureRequestIsSameOriginTest.php",
+    "case": "passes a same-origin request carrying a matching Origin header",
+    "status": "covered",
+    "test": "transport.TestSameOriginAndHost",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/EnsureRequestIsSameOriginTest.php",
+    "case": "passes a same-origin request when only Referer is present",
+    "status": "covered",
+    "test": "transport.TestSameOriginAndHost",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/EnsureRequestIsSameOriginTest.php",
+    "case": "prefers Origin over Referer when both are present",
+    "status": "covered",
+    "test": "transport.TestSameOriginAndHost",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/EnsureRequestIsSameOriginTest.php",
+    "case": "blocks a cross-site Origin \u2014 the forged <form> POST this exists to stop",
+    "status": "covered",
+    "test": "transport.TestSameOriginAndHost",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/EnsureRequestIsSameOriginTest.php",
+    "case": "blocks a request with neither Origin nor Referer",
+    "status": "covered",
+    "test": "transport.TestSameOriginAndHost",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/EnsureRequestIsSameOriginTest.php",
+    "case": "blocks a matching host on a different scheme or port",
+    "status": "covered",
+    "test": "transport.TestSameOriginAndHost",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/EnsureRequestIsSameOriginTest.php",
+    "case": "blocks a garbage Origin header that fails to parse",
+    "status": "covered",
+    "test": "transport.TestSameOriginAndHost",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/FileGraphStoreTest.php",
+    "case": "drops a stored subgraph the scan no longer wrote",
+    "status": "covered",
+    "test": "transport.TestSnapshotReplacesTabsAndPreservesManifest",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/FileGraphStoreTest.php",
+    "case": "keeps every subgraph the scan wrote",
+    "status": "covered",
+    "test": "transport.TestSnapshotReplacesTabsAndPreservesManifest",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/FileGraphStoreTest.php",
+    "case": "never prunes the manifest",
+    "status": "covered",
+    "test": "transport.TestSnapshotReplacesTabsAndPreservesManifest",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/FileGraphStoreTest.php",
+    "case": "is a no-op on a store that holds nothing yet",
+    "status": "covered",
+    "test": "transport.TestSnapshotFreshStoreAndRewrittenTab",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/FileGraphStoreTest.php",
+    "case": "leaves a subgraph whose id was written again under a new scan",
+    "status": "covered",
+    "test": "transport.TestSnapshotFreshStoreAndRewrittenTab",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/FileRiskRankerTest.php",
+    "case": "scores a file by its most complex method, not the sum or average",
+    "status": "covered",
+    "test": "transport.TestRankRiskMaximumStampMissingAndLimit",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/FileRiskRankerTest.php",
+    "case": "stamps churn on every node in a file even when the file is excluded from the ranking",
+    "status": "covered",
+    "test": "transport.TestRankRiskMaximumStampMissingAndLimit",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/FileRiskRankerTest.php",
+    "case": "does not stamp or rank a file with no churn data",
+    "status": "covered",
+    "test": "transport.TestRankRiskMaximumStampMissingAndLimit",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/FileRiskRankerTest.php",
+    "case": "sorts descending by riskScore and truncates to the limit",
+    "status": "covered",
+    "test": "transport.TestRankRiskMaximumStampMissingAndLimit",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GetFileHistoryToolTest.php",
+    "case": "resolves a node id to its file path",
+    "status": "covered",
+    "test": "transport.TestRealScannerHistoryResolvesNodeAcrossHTTPAndMCP",
+    "reason": "A real scanner-produced function node resolves to its own file in a multi-file committed Git project. HTTP and JSON-RPC MCP assert matching commit hash, author, subject, old/new contents, and source contents.",
+    "evidence": "transport/contract_audit_test.go"
+  },
+  {
+    "file": "tests/Unit/GetFileHistoryToolTest.php",
+    "case": "returns null for an unknown node id",
+    "status": "covered",
+    "test": "transport.TestHistoryToolMissingNodesAndRiskLimits",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/mcp_test.go"
+  },
+  {
+    "file": "tests/Unit/GetFileHistoryToolTest.php",
+    "case": "returns null when the node has no file in its data",
+    "status": "covered",
+    "test": "transport.TestHistoryToolMissingNodesAndRiskLimits",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/mcp_test.go"
+  },
+  {
+    "file": "tests/Unit/GetFileHistoryToolTest.php",
+    "case": "returns null when the node has no data at all",
+    "status": "covered",
+    "test": "transport.TestHistoryToolMissingNodesAndRiskLimits",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/mcp_test.go"
+  },
+  {
+    "file": "tests/Unit/GetFileHistoryToolTest.php",
+    "case": "returns null from an empty graph",
+    "status": "covered",
+    "test": "transport.TestHistoryToolMissingNodesAndRiskLimits",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/mcp_test.go"
+  },
+  {
+    "file": "tests/Unit/GetRiskiestFilesToolTest.php",
+    "case": "returns the riskiestFiles entries from the manifest, up to the limit",
+    "status": "covered",
+    "test": "transport.TestHistoryToolMissingNodesAndRiskLimits",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/mcp_test.go"
+  },
+  {
+    "file": "tests/Unit/GetRiskiestFilesToolTest.php",
+    "case": "returns an empty list when the manifest has no riskiestFiles key",
+    "status": "covered",
+    "test": "transport.TestHistoryToolMissingNodesAndRiskLimits",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/mcp_test.go"
+  },
+  {
+    "file": "tests/Unit/GetRiskiestFilesToolTest.php",
+    "case": "returns an empty list when riskiestFiles is not an array",
+    "status": "covered",
+    "test": "transport.TestHistoryToolMissingNodesAndRiskLimits",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/mcp_test.go"
+  },
+  {
+    "file": "tests/Unit/GetRouteSecurityToolTest.php",
+    "case": "returns every route when no filter is given",
+    "status": "covered",
+    "test": "transport.TestRouteSecurityFilters",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/mcp_test.go"
+  },
+  {
+    "file": "tests/Unit/GetRouteSecurityToolTest.php",
+    "case": "filters by exposure",
+    "status": "covered",
+    "test": "transport.TestRouteSecurityFilters",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/mcp_test.go"
+  },
+  {
+    "file": "tests/Unit/GetRouteSecurityToolTest.php",
+    "case": "filters by risk level",
+    "status": "covered",
+    "test": "transport.TestRouteSecurityFilters",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/mcp_test.go"
+  },
+  {
+    "file": "tests/Unit/GetRouteSecurityToolTest.php",
+    "case": "filters by a uri substring",
+    "status": "covered",
+    "test": "transport.TestRouteSecurityFilters",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/mcp_test.go"
+  },
+  {
+    "file": "tests/Unit/GetRouteSecurityToolTest.php",
+    "case": "combines filters with AND semantics",
+    "status": "covered",
+    "test": "transport.TestRouteSecurityFilters",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/mcp_test.go"
+  },
+  {
+    "file": "tests/Unit/GetRouteSecurityToolTest.php",
+    "case": "ignores non-route nodes entirely",
+    "status": "covered",
+    "test": "transport.TestRouteSecurityFilters",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/mcp_test.go"
+  },
+  {
+    "file": "tests/Unit/GetRouteSecurityToolTest.php",
+    "case": "defaults exposure and risk level when a route has no security data",
+    "status": "covered",
+    "test": "transport.TestRouteSecurityFilters",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/mcp_test.go"
+  },
+  {
+    "file": "tests/Unit/GetRouteSecurityToolTest.php",
+    "case": "returns an empty list from an empty graph",
+    "status": "covered",
+    "test": "transport.TestRouteSecurityFilters",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/mcp_test.go"
+  },
+  {
+    "file": "tests/Unit/GitChurnAnalyzerTest.php",
+    "case": "counts commits per file and records the most recent date",
+    "status": "covered",
+    "test": "transport.TestGitChurnCountsAuthorsWindowNestedAndBounds",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitChurnAnalyzerTest.php",
+    "case": "records the author of the most recent commit, not an earlier one",
+    "status": "covered",
+    "test": "transport.TestGitChurnCountsAuthorsWindowNestedAndBounds",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitChurnAnalyzerTest.php",
+    "case": "excludes merge commits from the count",
+    "status": "covered",
+    "test": "transport.TestGitChurnExcludesMerges",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitChurnAnalyzerTest.php",
+    "case": "excludes commits older than the since window",
+    "status": "covered",
+    "test": "transport.TestGitChurnCountsAuthorsWindowNestedAndBounds",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitChurnAnalyzerTest.php",
+    "case": "returns an empty array for an untracked directory with no commits",
+    "status": "covered",
+    "test": "transport.TestGitChurnCountsAuthorsWindowNestedAndBounds",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitChurnAnalyzerTest.php",
+    "case": "returns an empty array when the directory is not a git repository at all",
+    "status": "covered",
+    "test": "transport.TestGitChurnCountsAuthorsWindowNestedAndBounds",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitChurnAnalyzerTest.php",
+    "case": "keys results by the scanned root joined with git relative paths, not the outer repo root",
+    "status": "covered",
+    "test": "transport.TestGitChurnCountsAuthorsWindowNestedAndBounds",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitChurnAnalyzerTest.php",
+    "case": "truncates output beyond the byte cap without crashing",
+    "status": "covered",
+    "test": "transport.TestGitChurnCountsAuthorsWindowNestedAndBounds",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitHistoryInspectorTest.php",
+    "case": "reads the last commit that added a new file",
+    "status": "covered",
+    "test": "transport.TestGitHistoryInitialLaterUntrackedAndPunctuation",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitHistoryInspectorTest.php",
+    "case": "shows only the incremental change on a later commit, not the whole file",
+    "status": "covered",
+    "test": "transport.TestGitHistoryInitialLaterUntrackedAndPunctuation",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitHistoryInspectorTest.php",
+    "case": "returns null for a file that was never committed",
+    "status": "covered",
+    "test": "transport.TestGitHistoryInitialLaterUntrackedAndPunctuation",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitHistoryInspectorTest.php",
+    "case": "returns null when the directory is not a git repository at all",
+    "status": "covered",
+    "test": "transport.TestGitHistoryInitialLaterUntrackedAndPunctuation",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitHistoryInspectorTest.php",
+    "case": "parses a commit subject containing punctuation into exactly the right fields",
+    "status": "covered",
+    "test": "transport.TestGitHistoryInitialLaterUntrackedAndPunctuation",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitHistoryInspectorTest.php",
+    "case": "truncates a diff that exceeds the byte cap",
+    "status": "covered",
+    "test": "transport.TestGitHistoryBoundedAndNested",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitHistoryInspectorTest.php",
+    "case": "degrades gracefully for a merge commit, whose metadata parses even when git shows no patch for it",
+    "status": "covered",
+    "test": "transport.TestGitHistoryMerge",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitHistoryInspectorTest.php",
+    "case": "builds a GitHub commit URL from an https origin",
+    "status": "covered",
+    "test": "transport.TestGitRemoteURLsStripCredentials",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitHistoryInspectorTest.php",
+    "case": "builds the same GitHub commit URL from an scp-like ssh origin",
+    "status": "covered",
+    "test": "transport.TestGitRemoteURLsStripCredentials",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitHistoryInspectorTest.php",
+    "case": "builds a GitLab -/commit/ URL, preserving a nested subgroup, from both origin forms",
+    "status": "covered",
+    "test": "transport.TestGitRemoteURLsStripCredentials",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitHistoryInspectorTest.php",
+    "case": "builds a Bitbucket commits/ URL",
+    "status": "covered",
+    "test": "transport.TestGitRemoteURLsStripCredentials",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitHistoryInspectorTest.php",
+    "case": "never leaks embedded credentials from the origin URL into the commit URL",
+    "status": "covered",
+    "test": "transport.TestGitRemoteURLsStripCredentials",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/GitHistoryInspectorTest.php",
+    "case": "returns a null remoteCommitUrl for an origin with no parseable host",
+    "status": "covered",
+    "test": "transport.TestGitRemoteURLsStripCredentials",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/IncrementalAnalyzerTest.php",
+    "case": "does a full build first, then an incremental body-edit rebuild identical to a full rebuild",
+    "status": "covered",
+    "test": "scanner.TestCachedSyntaxReusesUnchangedFilesAndMatchesCold",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/IncrementalAnalyzerTest.php",
+    "case": "falls back to a full rebuild when the call graph changes, still identical to full",
+    "status": "covered",
+    "test": "scanner.TestCachedStructuralEditsRebuildGlobalResolution",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/IncrementalAnalyzerTest.php",
+    "case": "reports unchanged when nothing changed",
+    "status": "covered",
+    "test": "transport.TestSnapshotFreshStoreAndRewrittenTab",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/IncrementalAnalyzerTest.php",
+    "case": "takes the scoped path for a change inside the configured source paths",
+    "status": "covered",
+    "test": "scanner.TestCacheCustomPackagesAndConfigurationInvalidate",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/IncrementalAnalyzerTest.php",
+    "case": "forces a full rebuild for a change outside the configured source paths",
+    "status": "covered",
+    "test": "scanner.TestCacheCustomPackagesAndConfigurationInvalidate",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/IncrementalMergeTest.php",
+    "case": "reconstructs a full rebuild from cached graph + one changed file \u2014 incl. a cross-file job dispatch (the escaping case)",
+    "status": "covered",
+    "test": "scanner.TestMergeVerifiedEscapingNodesBodyChangesAndOrder",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/IncrementalMergeTest.php",
+    "case": "reconstructs correctly for a method-body edit that changes only the caller node data",
+    "status": "covered",
+    "test": "scanner.TestMergeVerifiedEscapingNodesBodyChangesAndOrder",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/IncrementalMergeTest.php",
+    "case": "keeps the node order a full rebuild would produce, not just the same nodes",
+    "status": "covered",
+    "test": "scanner.TestMergeVerifiedEscapingNodesBodyChangesAndOrder",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/ProjectAnalyzerChurnTest.php",
+    "case": "ranks the controller file and stamps churn on its node, inside a subgraph, not only the full graph",
+    "status": "covered",
+    "test": "transport.TestEngineChurnInGraphTabsAndFingerprint",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/ProjectAnalyzerChurnTest.php",
+    "case": "produces no riskiestFiles when churn is disabled",
+    "status": "covered",
+    "test": "transport.TestEngineChurnInGraphTabsAndFingerprint",
+    "reason": "Native Go equivalent of the original observable contract; executable assertions in the referenced test.",
+    "evidence": "transport/history_test.go"
+  },
+  {
+    "file": "tests/Unit/ScopedRebuildTest.php",
+    "case": "reproduces a full build when the edit left the call graph alone",
+    "status": "covered",
+    "test": "scanner.TestScopedRebuildGuardsAndCanonicalPaths",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/ScopedRebuildTest.php",
+    "case": "refuses an edit that moved a call",
+    "status": "covered",
+    "test": "scanner.TestScopedRebuildGuardsAndCanonicalPaths",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/ScopedRebuildTest.php",
+    "case": "refuses that same edit when the caller normalised the path",
+    "status": "covered",
+    "test": "scanner.TestScopedRebuildGuardsAndCanonicalPaths",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/ScopedRebuildTest.php",
+    "case": "refuses a scope naming a file that is not there",
+    "status": "covered",
+    "test": "scanner.TestScopedRebuildGuardsAndCanonicalPaths",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/ScopedRebuildTest.php",
+    "case": "refuses a scope naming a file outside the project",
+    "status": "covered",
+    "test": "scanner.TestScopedRebuildGuardsAndCanonicalPaths",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/ScopedRebuildTest.php",
+    "case": "refuses an empty scope",
+    "status": "covered",
+    "test": "scanner.TestScopedRebuildGuardsAndCanonicalPaths",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/ScopedRebuildTest.php",
+    "case": "still rebuilds scoped for a file the graph attributes nothing to",
+    "status": "covered",
+    "test": "scanner.TestScopedRebuildGuardsAndCanonicalPaths",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/ScopedRebuildTest.php",
+    "case": "refuses an edit that added a call inside a file declaring no controller",
+    "status": "covered",
+    "test": "scanner.TestScopedRebuildGuardsAndCanonicalPaths",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/ScopedRebuildTest.php",
+    "case": "rebuilds a non-controller file through the chain that reaches it",
+    "status": "covered",
+    "test": "scanner.TestScopedRebuildGuardsAndCanonicalPaths",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  },
+  {
+    "file": "tests/Unit/ScopedRebuildTest.php",
+    "case": "refuses when a file the previous build could not parse comes back",
+    "status": "covered",
+    "test": "scanner.TestCacheFailureRetainsBaselineAndRepairs",
+    "reason": "Native equivalent: content-keyed immutable AST reuse and guarded outgoing-edge validation; fresh semantic resolution intentionally runs globally (analysis.graphRecomputed=true). Tests check fresh-vs-cached node/edge content, ordering, reuse counts or rejected unsafe scope. PHP callback optimization mechanics are replaced by this explicit Go cache contract.",
+    "evidence": "scanner/cache_test.go"
+  }
+]

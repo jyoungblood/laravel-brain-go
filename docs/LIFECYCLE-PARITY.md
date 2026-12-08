@@ -1,0 +1,23 @@
+# Native lifecycle mapping
+
+The lifecycle dispositions map individual tests from the pinned PHP baseline to native Go assertions. A PHP-only entrypoint is excluded only when Laravel Go v0.2.0 has no corresponding API. Its underlying behavior is tested through the native API where one exists.
+
+Go has structs and methods, not abstract classes, promoted constructor properties, PHP attributes, static/self calls, class-name strings or invokable objects. Event payloads are exported fields. Listener registration is explicit `laravel.Listen`, `ListenAtDispatch`, or `ListenQueued`; there is no listener discovery by a directory convention, subscriber map, attribute, or string tuple. Model observation uses model hooks and typed `model.Created[T]` / `Updated[T]` / `Deleted[T]` events, preserving the same model identity in the graph.
+
+Queue chains use `queue.NewChain(jobs...).Dispatch(ctx)` and batches use `NewBatch`. There is no pending head dispatch with an appended chain, static job dispatch, or `withChain`. Jobs return typed `JobOptions() queue.Options`; PHP properties and similarly named methods are not runtime contracts. Configured middleware names are retained without their arguments.
+
+Schedules use explicit `Options.Schedule` callbacks, command strings, job values and function callbacks. There is no PHP Kernel, facade, bootstrap `withSchedule`, or command-class form. This framework release schedules in UTC and has no `Timezone` method.
+
+The Go scanner's public API scans a confined directory. There is no separately exposed source-string validation extractor, and invalid Go files cause an explicit scan error. It never evaluates application source. Computed facts remain unknown. Source bytes determine refresh, so changing a Rules method is detected even when mtime and size stay equal; this deliberately strengthens the old negative-cache behavior. Invalid Go returns an error and preserves the last complete result rather than silently claiming that no Rules method exists.
+
+Manual database transactions are context-bound in Go: a transaction affects only its `tx.Context(ctx)` or direct transaction receiver. A PHP-style lexical begin/commit interval cannot be copied without falsely marking operations that use another context. Callback regions use invocation owners, and graph slicing strips a region when that owner is outside the selected tab. Manual Begin/Commit/Rollback, deferred rollback cleanup, named connections, synchronous versus deferred execution, and explicit compensation are covered by scanner tests; the real fixture separately verifies commit and rollback against SQLite. Concurrent transaction captures emit uncertainty because static source cannot prove their lifetime.
+
+These exclusions apply to exact absent PHP entrypoints, not to entire feature families. Native fixtures compile against the pinned framework and exercise actual SQL, events, jobs, observers, broadcast, schedule, HTTP, cache and validation behavior.
+
+Native extension hooks accept fully qualified Go symbols. `Options.ChannelRegistrars` recognizes wrapper functions/methods with `(name, callback)` arguments; `Options.DispatchHelpers` recognizes `(context, job)` wrappers. Unconfigured domain methods are not treated as framework calls, and configuring wrappers preserves built-in framework detection. Known and unknown job arguments retain separate facts.
+
+Native commands implement `Name`, `Description` and `Run`; explicit `Options.Commands` registration works outside conventional directories. There is no competition between a PHP property and an attribute. Schedule job targets retain their qualified Go type separately from cadence and UTC.
+
+Queue timing differs materially: `event.Listen` waits for commit; `ListenAtDispatch` can opt into immediate observation; an event's `AtDispatch() true` forces synchronous listeners to run immediately. There is no event contract that forces all listeners after commit despite `ListenAtDispatch`. Queued jobs always wait for commit in v0.2.0; there is no `after_commit=false` queue setting. `ListenQueued` is an explicit generic factory, not a PHP `ShouldQueue` inheritance marker. Orphans never claim an early observer.
+
+The PHP model `$dispatchesEvents` property maps a lifecycle name to an arbitrary event class. Laravel Go v0.2.0 has no such configurable property or map: single-model writes emit the built-in typed `model.Created[M]`, `model.Updated[M]`, and `model.Deleted[M]` events. Those events and their registered listeners are covered by `TestNativeModelObserversAndHooks` and by the compiled fixture observer test. Explicit custom `event.Dispatch` calls remain ordinary traced calls; the absent PHP property extractor is not applicable.

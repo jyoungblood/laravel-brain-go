@@ -1,0 +1,190 @@
+[
+  {
+    "file": "tests/Unit/BladeViewAnalyzerTest.php",
+    "case": "maps @include and <x-...> references that resolve to a real Blade file",
+    "status": "covered",
+    "reason": "Go html/template AST composition asserts the native counterpart: explicit template/component names, conditional/loop branches, definitions, missing targets, shared children, and deduplication. Blade syntax is replaced by the documented Laravel Go template API.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewComposition"
+  },
+  {
+    "file": "tests/Unit/BladeViewAnalyzerTest.php",
+    "case": "resolves a <x-...> tag to its folder-index view when that is the real file",
+    "status": "not-applicable",
+    "reason": "Blade component folder-index inference has no Laravel Go equivalent; native components explicitly name a template. See docs/VIEWS.md.",
+    "evidence": "docs/VIEWS.md"
+  },
+  {
+    "file": "tests/Unit/BladeViewAnalyzerTest.php",
+    "case": "does not link a reference with no matching Blade file, nor a namespaced tag",
+    "status": "covered",
+    "reason": "Go html/template AST composition asserts the native counterpart: explicit template/component names, conditional/loop branches, definitions, missing targets, shared children, and deduplication. Blade syntax is replaced by the documented Laravel Go template API.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewComposition"
+  },
+  {
+    "file": "tests/Unit/BladeViewAnalyzerTest.php",
+    "case": "parses referenced view names purely from source, offering both component forms",
+    "status": "covered",
+    "reason": "Go html/template AST composition asserts the native counterpart: explicit template/component names, conditional/loop branches, definitions, missing targets, shared children, and deduplication. Blade syntax is replaced by the documented Laravel Go template API.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewComposition"
+  },
+  {
+    "file": "tests/Unit/BladeViewAnalyzerTest.php",
+    "case": "wires transitive view \u2192 view \"renders\" edges from a rendered view",
+    "status": "covered",
+    "reason": "Go html/template AST composition asserts the native counterpart: explicit template/component names, conditional/loop branches, definitions, missing targets, shared children, and deduplication. Blade syntax is replaced by the documented Laravel Go template API.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewComposition"
+  },
+  {
+    "file": "tests/Unit/BladeViewAnalyzerTest.php",
+    "case": "links @each, @includeWhen and @includeFirst targets",
+    "status": "covered",
+    "reason": "Go html/template AST composition asserts the native counterpart: explicit template/component names, conditional/loop branches, definitions, missing targets, shared children, and deduplication. Blade syntax is replaced by the documented Laravel Go template API.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewComposition"
+  },
+  {
+    "file": "tests/Unit/BladeViewAnalyzerTest.php",
+    "case": "does not duplicate a child referenced by both @include and <x-...>",
+    "status": "covered",
+    "reason": "Go html/template AST composition asserts the native counterpart: explicit template/component names, conditional/loop branches, definitions, missing targets, shared children, and deduplication. Blade syntax is replaced by the documented Laravel Go template API.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewComposition"
+  },
+  {
+    "file": "tests/Unit/BladeViewAnalyzerTest.php",
+    "case": "terminates and links both edges on a view cycle",
+    "status": "covered",
+    "reason": "Go html/template AST composition asserts the native counterpart: explicit template/component names, conditional/loop branches, definitions, missing targets, shared children, and deduplication. Blade syntax is replaced by the documented Laravel Go template API.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewCyclesAndInvalidSyntax"
+  },
+  {
+    "file": "tests/Unit/BladeViewAnalyzerTest.php",
+    "case": "reaches a shared child from more than one seed view without duplicating it",
+    "status": "covered",
+    "reason": "Go html/template AST composition asserts the native counterpart: explicit template/component names, conditional/loop branches, definitions, missing targets, shared children, and deduplication. Blade syntax is replaced by the documented Laravel Go template API.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewComposition"
+  },
+  {
+    "file": "tests/Unit/BladeViewAnalyzerTest.php",
+    "case": "does not create nodes for views that no rendered view reaches",
+    "status": "covered",
+    "reason": "Go html/template AST composition asserts the native counterpart: explicit template/component names, conditional/loop branches, definitions, missing targets, shared children, and deduplication. Blade syntax is replaced by the documented Laravel Go template API.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewComposition"
+  },
+  {
+    "file": "tests/Unit/BladeViewAnalyzerTest.php",
+    "case": "finds nothing in a packaged application while the default resources/views path is used",
+    "status": "covered",
+    "reason": "Go html/template AST composition asserts the native counterpart: explicit template/component names, conditional/loop branches, definitions, missing targets, shared children, and deduplication. Blade syntax is replaced by the documented Laravel Go template API.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewCustomRootsAndAmbiguity"
+  },
+  {
+    "file": "tests/Unit/BladeViewAnalyzerTest.php",
+    "case": "scans every view root a glob pattern matches",
+    "status": "covered",
+    "reason": "Go html/template AST composition asserts the native counterpart: explicit template/component names, conditional/loop branches, definitions, missing targets, shared children, and deduplication. Blade syntax is replaced by the documented Laravel Go template API.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewCustomRootsAndAmbiguity"
+  },
+  {
+    "file": "tests/Unit/BladeViewAnalyzerTest.php",
+    "case": "links an include that resolves under a different view root",
+    "status": "covered",
+    "reason": "Go html/template AST composition asserts the native counterpart: explicit template/component names, conditional/loop branches, definitions, missing targets, shared children, and deduplication. Blade syntax is replaced by the documented Laravel Go template API.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewCustomRootsAndAmbiguity"
+  },
+  {
+    "file": "tests/Unit/BladeViewAnalyzerTest.php",
+    "case": "still refuses an include with no matching Blade file under any root",
+    "status": "covered",
+    "reason": "Go html/template AST composition asserts the native counterpart: explicit template/component names, conditional/loop branches, definitions, missing targets, shared children, and deduplication. Blade syntax is replaced by the documented Laravel Go template API.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewCustomRootsAndAmbiguity"
+  },
+  {
+    "file": "tests/Unit/ResolveBladePathTest.php",
+    "case": "resolves module-style namespaced views under Modules/{studly}/resources/views",
+    "status": "covered",
+    "reason": "Laravel Go resolves an exact registered namespace and embedded directory, including application vendor overrides. Test verifies registration, path identity, override precedence and rejection of prefix guesses.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewNamespaceRegistrationAndOverrides"
+  },
+  {
+    "file": "tests/Unit/ResolveBladePathTest.php",
+    "case": "resolves namespaced views under resources/views/vendor/{hint}",
+    "status": "covered",
+    "reason": "Laravel Go resolves an exact registered namespace and embedded directory, including application vendor overrides. Test verifies registration, path identity, override precedence and rejection of prefix guesses.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewNamespaceRegistrationAndOverrides"
+  },
+  {
+    "file": "tests/Unit/ResolveBladePathTest.php",
+    "case": "falls back to scanning Modules/*/resources/views when studly folder name differs",
+    "status": "not-applicable",
+    "reason": "This PHP namespace/folder guessing fallback has no native Laravel Go API; exact Registrar.Views namespace registration is required. See docs/VIEWS.md.",
+    "evidence": "docs/VIEWS.md"
+  },
+  {
+    "file": "tests/Unit/ResolveBladePathTest.php",
+    "case": "resolves a view that only one configured root holds",
+    "status": "covered",
+    "reason": "Custom template root glob resolution is tested with cross-root includes, unique matches, missing files and ambiguous duplicates.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewCustomRootsAndAmbiguity"
+  },
+  {
+    "file": "tests/Unit/ResolveBladePathTest.php",
+    "case": "refuses to guess when more than one root holds the same view",
+    "status": "covered",
+    "reason": "Custom template root glob resolution is tested with cross-root includes, unique matches, missing files and ambiguous duplicates.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewCustomRootsAndAmbiguity"
+  },
+  {
+    "file": "tests/Unit/ResolveBladePathTest.php",
+    "case": "lets a namespace hint pick the root it names",
+    "status": "covered",
+    "reason": "Laravel Go resolves an exact registered namespace and embedded directory, including application vendor overrides. Test verifies registration, path identity, override precedence and rejection of prefix guesses.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewNamespaceRegistrationAndOverrides"
+  },
+  {
+    "file": "tests/Unit/ResolveBladePathTest.php",
+    "case": "takes the package half of a vendor-prefixed namespace hint",
+    "status": "not-applicable",
+    "reason": "This PHP namespace/folder guessing fallback has no native Laravel Go API; exact Registrar.Views namespace registration is required. See docs/VIEWS.md.",
+    "evidence": "docs/VIEWS.md"
+  },
+  {
+    "file": "tests/Unit/ResolveBladePathTest.php",
+    "case": "does not accept a root whose name merely starts the hint",
+    "status": "covered",
+    "reason": "Laravel Go resolves an exact registered namespace and embedded directory, including application vendor overrides. Test verifies registration, path identity, override precedence and rejection of prefix guesses.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewNamespaceRegistrationAndOverrides"
+  },
+  {
+    "file": "tests/Unit/ResolveBladePathTest.php",
+    "case": "matches a hint against whole path segments, not a substring of the root",
+    "status": "covered",
+    "reason": "Laravel Go resolves an exact registered namespace and embedded directory, including application vendor overrides. Test verifies registration, path identity, override precedence and rejection of prefix guesses.",
+    "evidence": "scanner/views_test.go",
+    "test": "scanner.TestNativeViewNamespaceRegistrationAndOverrides"
+  },
+  {
+    "file": "tests/Unit/ResolveBladePathTest.php",
+    "case": "still resolves a hinted view when only one root holds it at all",
+    "status": "not-applicable",
+    "reason": "This PHP namespace/folder guessing fallback has no native Laravel Go API; exact Registrar.Views namespace registration is required. See docs/VIEWS.md.",
+    "evidence": "docs/VIEWS.md"
+  }
+]

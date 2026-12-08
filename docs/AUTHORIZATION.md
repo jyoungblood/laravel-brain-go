@@ -1,0 +1,11 @@
+# Native authorization and route contracts
+
+Laravel Go v0.2.0 uses explicit typed `auth.Ability[User]` and `auth.GuestAbility[User]` values passed to `auth.Authorize`/`auth.Can`. It has no PHP model-to-policy registry, `#[UsePolicy]` attribute, `AuthServiceProvider::$policies` map, `Gate::policy` registration, or App/Models → App/Policies convention. Multiple explicit abilities may act on one model. Brain traces the call to an explicitly supplied ability factory; it does not invent model-policy ownership from a class filename. See the pinned framework's `auth/policy.go` and its typed examples.
+
+Native middleware configuration has concrete `Global`, `Web`, and `API` stacks in `laravel.Options.Middleware`. They are ordered `web.Stack` values with Append, Prepend, Remove and same-type Replace. Direct stack assignment is also valid. Router groups nest typed middleware scopes. There is no runtime named middleware/group alias registry, parameterized string alias syntax, group-name collision precedence, or recursive named-group expansion. Those PHP-specific registry assertions are explicitly inapplicable; typed nested groups, stack ordering, missing configuration and conditional changes have native tests.
+
+Conditionally removing authentication cannot establish that a route is always authenticated. Such a stack remains uncertain and does not suppress public-route warnings. These warnings describe source evidence, not runtime security guarantees.
+
+Native `Router.Match` uppercases verb tokens. GET handles HEAD implicitly; an explicit HEAD-only route is distinct and stays visible. `Any`, `Match(nil,...)` and `Match([]string{},...)` accept every method token. Brain shows the six common method tabs and annotates them `acceptsAnyMethod: true`, rather than claiming a finite router allow-list. Unknown computed method lists produce a diagnostic instead of invented routes. Local stress requests accept valid uppercase method tokens, including custom Match methods; placeholder ANY/UNKNOWN are rejected.
+
+Sources: [authorization](https://github.com/laravel/go-framework/blob/v0.2.0/auth/policy.go), [middleware configuration](https://github.com/laravel/go-framework/blob/v0.2.0/laravel.go), [typed stack](https://github.com/laravel/go-framework/blob/v0.2.0/web/web.go), [router](https://github.com/laravel/go-framework/blob/v0.2.0/routing/router.go).

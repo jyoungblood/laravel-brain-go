@@ -1,0 +1,298 @@
+[
+  {
+    "file": "tests/Unit/MiddlewareAliasFormTest.php",
+    "case": "reads a group declared with $middleware->group()",
+    "status": "covered",
+    "test": "scanner.TestConformanceMiddlewareStackOrderAndGroupExposure",
+    "reason": "Native Web stack configuration with append-only initial definition, append/prepend and removal preserves exact source order; configured named callback supplies group membership.",
+    "evidence": "scanner/conformance_routes_test.go"
+  },
+  {
+    "file": "tests/Unit/MiddlewareAliasFormTest.php",
+    "case": "appends and prepends to a declared group in the right order",
+    "status": "covered",
+    "test": "scanner.TestConformanceMiddlewareStackOrderAndGroupExposure",
+    "reason": "Native Web stack configuration with append-only initial definition, append/prepend and removal preserves exact source order; configured named callback supplies group membership.",
+    "evidence": "scanner/conformance_routes_test.go"
+  },
+  {
+    "file": "tests/Unit/MiddlewareAliasFormTest.php",
+    "case": "records a group that only ever had members added to it",
+    "status": "covered",
+    "test": "scanner.TestConformanceMiddlewareStackOrderAndGroupExposure",
+    "reason": "Native Web stack configuration with append-only initial definition, append/prepend and removal preserves exact source order; configured named callback supplies group membership.",
+    "evidence": "scanner/conformance_routes_test.go"
+  },
+  {
+    "file": "tests/Unit/MiddlewareGroupExposureTest.php",
+    "case": "classifies a route guarded only by a group member as authed",
+    "status": "covered",
+    "test": "scanner.TestConformanceMiddlewareStackOrderAndGroupExposure",
+    "reason": "Native nested route groups inherit typed auth from configured Web stack; empty Bare group remains public.",
+    "evidence": "scanner/conformance_routes_test.go"
+  },
+  {
+    "file": "tests/Unit/MiddlewareGroupExposureTest.php",
+    "case": "expands a group that lists another group",
+    "status": "covered",
+    "test": "scanner.TestConformanceMiddlewareStackOrderAndGroupExposure",
+    "reason": "Native nested route groups inherit typed auth from configured Web stack; empty Bare group remains public.",
+    "evidence": "scanner/conformance_routes_test.go"
+  },
+  {
+    "file": "tests/Unit/MiddlewareGroupExposureTest.php",
+    "case": "resolves an alias inside a group through the alias map",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires string-named middleware/group alias expansion, parameters, recursive registry entries or group-name patterns. Native Laravel Go groups carry typed middleware scopes without a named alias registry.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/MiddlewareGroupExposureTest.php",
+    "case": "keeps a member parameter when it expands a group",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires string-named middleware/group alias expansion, parameters, recursive registry entries or group-name patterns. Native Laravel Go groups carry typed middleware scopes without a named alias registry.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/MiddlewareGroupExposureTest.php",
+    "case": "does not treat a parameterised name as a group",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires string-named middleware/group alias expansion, parameters, recursive registry entries or group-name patterns. Native Laravel Go groups carry typed middleware scopes without a named alias registry.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/MiddlewareGroupExposureTest.php",
+    "case": "prefers the group when a name is both a group and an alias",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires string-named middleware/group alias expansion, parameters, recursive registry entries or group-name patterns. Native Laravel Go groups carry typed middleware scopes without a named alias registry.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/MiddlewareGroupExposureTest.php",
+    "case": "terminates on a group that lists itself",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires string-named middleware/group alias expansion, parameters, recursive registry entries or group-name patterns. Native Laravel Go groups carry typed middleware scopes without a named alias registry.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/MiddlewareGroupExposureTest.php",
+    "case": "terminates on two groups that list each other",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires string-named middleware/group alias expansion, parameters, recursive registry entries or group-name patterns. Native Laravel Go groups carry typed middleware scopes without a named alias registry.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/MiddlewareGroupExposureTest.php",
+    "case": "still matches a pattern against the group name itself",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires string-named middleware/group alias expansion, parameters, recursive registry entries or group-name patterns. Native Laravel Go groups carry typed middleware scopes without a named alias registry.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/MiddlewareGroupExposureTest.php",
+    "case": "still honours a group named in security.auth_middleware",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires string-named middleware/group alias expansion, parameters, recursive registry entries or group-name patterns. Native Laravel Go groups carry typed middleware scopes without a named alias registry.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/MiddlewareGroupExposureTest.php",
+    "case": "leaves a route behind an empty group public",
+    "status": "covered",
+    "test": "scanner.TestConformanceMiddlewareStackOrderAndGroupExposure",
+    "reason": "Native nested route groups inherit typed auth from configured Web stack; empty Bare group remains public.",
+    "evidence": "scanner/conformance_routes_test.go"
+  },
+  {
+    "file": "tests/Unit/MiddlewareSourcePreferenceTest.php",
+    "case": "returns an empty registry when neither file configures middleware",
+    "status": "covered",
+    "test": "scanner.TestConformanceMiddlewareNoConfigurationStaysEmpty",
+    "reason": "Without Options.Middleware configuration the scanner adds no explicit middleware and public exposure remains; web marker only identifies framework route group.",
+    "evidence": "scanner/conformance_routes_test.go"
+  },
+  {
+    "file": "tests/Unit/MiddlewareSourcePreferenceTest.php",
+    "case": "classifies a route behind the live alias as authed rather than drawing a false PUBLIC_WRITE",
+    "status": "covered",
+    "test": "scanner.TestConformanceMiddlewareStackOrderAndGroupExposure",
+    "reason": "The active native Options.Middleware callback supplies inherited authentication and suppresses false PUBLIC_WRITE; PHP Kernel is absent.",
+    "evidence": "scanner/conformance_routes_test.go"
+  },
+  {
+    "file": "tests/Unit/PolicyAnalyzerTest.php",
+    "case": "resolves a policy by the App\\\\Models \u2192 App\\\\Policies convention",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires PHP model-to-policy registration/convention/precedence. Laravel Go has explicit typed Ability values, no model policy registry or one-policy-per-model invariant; native explicit edges are tested.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/PolicyAnalyzerTest.php",
+    "case": "resolves a policy from a #[UsePolicy] attribute",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires PHP model-to-policy registration/convention/precedence. Laravel Go has explicit typed Ability values, no model policy registry or one-policy-per-model invariant; native explicit edges are tested.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/PolicyAnalyzerTest.php",
+    "case": "resolves a policy from an AuthServiceProvider::$policies map",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires PHP model-to-policy registration/convention/precedence. Laravel Go has explicit typed Ability values, no model policy registry or one-policy-per-model invariant; native explicit edges are tested.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/PolicyAnalyzerTest.php",
+    "case": "lets an explicit Gate::policy() registration override the convention",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires PHP model-to-policy registration/convention/precedence. Laravel Go has explicit typed Ability values, no model policy registry or one-policy-per-model invariant; native explicit edges are tested.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/PolicyAnalyzerTest.php",
+    "case": "does not invent a policy for a model whose conventional policy is absent",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativePoliciesAreExplicitAbilities",
+    "reason": "Explicit aliased native auth.Authorize references the typed ability factory; naming a model/OrderPolicy or calling unrelated Policy does not invent a registration.",
+    "evidence": "scanner/conformance_routes_test.go"
+  },
+  {
+    "file": "tests/Unit/PolicyAnalyzerTest.php",
+    "case": "maps each model to at most one policy",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires PHP model-to-policy registration/convention/precedence. Laravel Go has explicit typed Ability values, no model policy registry or one-policy-per-model invariant; native explicit edges are tested.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/PolicyAnalyzerTest.php",
+    "case": "lets a #[UsePolicy] attribute override an existing conventional policy",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires PHP model-to-policy registration/convention/precedence. Laravel Go has explicit typed Ability values, no model policy registry or one-policy-per-model invariant; native explicit edges are tested.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/PolicyAnalyzerTest.php",
+    "case": "recognises an aliased Gate facade import in a registration",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativePoliciesAreExplicitAbilities",
+    "reason": "Explicit aliased native auth.Authorize references the typed ability factory; naming a model/OrderPolicy or calling unrelated Policy does not invent a registration.",
+    "evidence": "scanner/conformance_routes_test.go"
+  },
+  {
+    "file": "tests/Unit/PolicyAnalyzerTest.php",
+    "case": "does not treat an unrelated ::policy() call as a Gate registration",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativePoliciesAreExplicitAbilities",
+    "reason": "Explicit aliased native auth.Authorize references the typed ability factory; naming a model/OrderPolicy or calling unrelated Policy does not invent a registration.",
+    "evidence": "scanner/conformance_routes_test.go"
+  },
+  {
+    "file": "tests/Unit/PolicyAnalyzerTest.php",
+    "case": "resolves string-literal model and policy references in a $policies map",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires PHP model-to-policy registration/convention/precedence. Laravel Go has explicit typed Ability values, no model policy registry or one-policy-per-model invariant; native explicit edges are tested.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/PolicyAnalyzerTest.php",
+    "case": "resolves a nested-namespace model to a flat App\\\\Policies policy by convention",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires PHP model-to-policy registration/convention/precedence. Laravel Go has explicit typed Ability values, no model policy registry or one-policy-per-model invariant; native explicit edges are tested.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/PolicyAnalyzerTest.php",
+    "case": "wires a model \u2192 policy edge into the graph",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires PHP model-to-policy registration/convention/precedence. Laravel Go has explicit typed Ability values, no model policy registry or one-policy-per-model invariant; native explicit edges are tested.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/PolicyAnalyzerTest.php",
+    "case": "hangs the policy edge off the same model node as the fired-event edge",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "This assertion requires PHP model-to-policy registration/convention/precedence. Laravel Go has explicit typed Ability values, no model policy registry or one-policy-per-model invariant; native explicit edges are tested.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerHttpMethodsTest.php",
+    "case": "extracts a Route::options() route as OPTIONS",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteMethodSets",
+    "reason": "Pins native OPTIONS handler, split methods/group auth, normalized GET with implicit HEAD, explicit HEAD, Any/nil/empty wildcard annotations and omission+diagnostic for computed methods.",
+    "evidence": "scanner/conformance_routes_test.go"
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerHttpMethodsTest.php",
+    "case": "drops HEAD from a Route::match() verb list",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteMethodSets",
+    "reason": "Pins native OPTIONS handler, split methods/group auth, normalized GET with implicit HEAD, explicit HEAD, Any/nil/empty wildcard annotations and omission+diagnostic for computed methods.",
+    "evidence": "scanner/conformance_routes_test.go"
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerHttpMethodsTest.php",
+    "case": "expands Route::any() into the verbs the running router actually answers",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteMethodSets",
+    "reason": "Pins native OPTIONS handler, split methods/group auth, normalized GET with implicit HEAD, explicit HEAD, Any/nil/empty wildcard annotations and omission+diagnostic for computed methods.",
+    "evidence": "scanner/conformance_routes_test.go"
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerHttpMethodsTest.php",
+    "case": "applies group prefix and chained middleware to every verb of a match route",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteMethodSets",
+    "reason": "Pins native OPTIONS handler, split methods/group auth, normalized GET with implicit HEAD, explicit HEAD, Any/nil/empty wildcard annotations and omission+diagnostic for computed methods.",
+    "evidence": "scanner/conformance_routes_test.go"
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerHttpMethodsTest.php",
+    "case": "skips a Route::match() whose verb list is built at runtime",
+    "status": "covered",
+    "test": "scanner.TestConformanceNativeRouteMethodSets",
+    "reason": "Pins native OPTIONS handler, split methods/group auth, normalized GET with implicit HEAD, explicit HEAD, Any/nil/empty wildcard annotations and omission+diagnostic for computed methods.",
+    "evidence": "scanner/conformance_routes_test.go"
+  },
+  {
+    "file": "tests/Unit/RouteAnalyzerHttpMethodsTest.php",
+    "case": "offers the stress runner every verb it puts in the sidebar",
+    "status": "covered",
+    "test": "transport.TestStressValidationAndVerbs",
+    "reason": "Local stress accepts all emitted uppercase method tokens including OPTIONS, QUERY, TRACE and custom methods; placeholder/control tokens rejected.",
+    "evidence": "transport/transport_test.go"
+  },
+  {
+    "file": "tests/Unit/MethodTracerResolutionTest.php",
+    "case": "resolves a same-namespace model named in authorize()",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "PHP authorize(abilityName, Model::class) relies on a model policy registry and looksLikeModel heuristic. Laravel Go auth.Authorize takes a typed Ability value, not a model class target; explicit qualified ability factories are independently tested.",
+    "evidence": "docs/AUTHORIZATION.md"
+  },
+  {
+    "file": "tests/Unit/MethodTracerResolutionTest.php",
+    "case": "treats a same-namespace authorize() target the same as an imported one",
+    "status": "not-applicable",
+    "test": "",
+    "reason": "PHP authorize(abilityName, Model::class) relies on a model policy registry and looksLikeModel heuristic. Laravel Go auth.Authorize takes a typed Ability value, not a model class target; explicit qualified ability factories are independently tested.",
+    "evidence": "docs/AUTHORIZATION.md"
+  }
+]
