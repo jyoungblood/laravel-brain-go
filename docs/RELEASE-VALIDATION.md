@@ -1,9 +1,9 @@
 # Release validation — signed off December 8, 2026
 
-**Status: validation complete; ready for release.** The user approved the manual
+**Status: [v0.1.0 published](https://github.com/jyoungblood/laravel-brain-go/releases/tag/v0.1.0) on December 8, 2026.** The user approved the manual
 walkthrough on December 8, 2026, after checking the viewer and readable tab URLs.
 The user supplied [the GitHub repository](https://github.com/jyoungblood/laravel-brain-go)
-on December 8. Publication has not started.
+on December 8. The release includes the user's final documentation changes.
 
 Run `./scripts/verify-release.sh` for the fresh-app check, or
 `./scripts/verify.sh` for the complete gate (which now includes it).
@@ -69,14 +69,20 @@ releases; launch `./scripts/release-demo.sh` to repeat it:
 The readable tab URL update was also accepted by the user. This sign-off records
 the user's walkthrough, not an agent-driven browser session.
 
-## Publication handoff
+## Publication — complete
 
 - [x] Automated acceptance and fresh-app release validation recorded.
 - [x] Readable URLs, legacy bookmarks and navigation regressions checked.
 - [x] User manual walkthrough approved.
 - [x] User supplied `https://github.com/jyoungblood/laravel-brain-go.git`.
 - [x] Local `origin` is configured and the module path matches: `github.com/jyoungblood/laravel-brain-go`.
-- [ ] Push the source, run release CI, tag and publish in a later step.
+- [x] Source pushed; release commit `c63fcd603054ab9837fae489eee548b8ad833344` passed [Linux and macOS CI](https://github.com/jyoungblood/laravel-brain-go/actions/runs/48132349982).
+- [x] Published `v0.1.0` and the optional module tag `integration/laravel/v0.1.0` from that same commit.
+- [x] Installed the CLI through `proxy.golang.org` with checksum verification using both `@v0.1.0` and the README's exact `@latest` command; both binaries report module version `v0.1.0`.
+- [x] The downloaded CLI passed standalone and fresh-app package checks outside the checkout.
+- [x] A fresh consumer installed the optional integration at `v0.1.0` without local replacements. Ordinary and `braindev` builds passed; ordinary dependencies exclude Brain.
 
-The README documents the public `go install ...@latest` command. Source upload,
-release tagging and package availability remain part of the publishing step.
+The optional integration now requires the published root module version instead
+of the development placeholder `v0.0.0`. Its separate tag follows Go's submodule
+versioning convention. For future releases, update both module versions and
+repeat the public installation checks after publishing their tags.
