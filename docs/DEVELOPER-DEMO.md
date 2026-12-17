@@ -32,7 +32,7 @@ laravel-brain serve --project /absolute/path/to/go-app --watch
 
 The viewer assets are bundled. Scanning reads source; it does not compile or run the target application. Runtime-selected values and unsupported reflection remain uncertain. Graphs use local JSON snapshots; no database is required.
 
-Select a project containing `go.mod`. Laravel Go **v0.2.0** is the tested framework version.
+Select a project containing `go.mod`. Framework compatibility checks cover Laravel Go 0.2.0, 0.3.0 and 0.4.0.
 
 | Next step | Guide |
 | --- | --- |

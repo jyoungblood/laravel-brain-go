@@ -12,7 +12,7 @@ import (
 func (r *runner) providers(call *ast.CallExpr, env *scope) {
 	a := r.a
 	pkg, method, _ := a.callRoot(r.file, call, env)
-	if pkg != "go.laravel.com.Registrar" || method != "Services" {
+	if pkg != "go.laravel.com.Registrar" || (method != "Services" && method != "Packages") {
 		return
 	}
 	caller := a.symbols[strings.TrimPrefix(r.id, "fn::")]
@@ -21,6 +21,20 @@ func (r *runner) providers(call *ast.CallExpr, env *scope) {
 	}
 	provider := a.symbols[caller.owner]
 	if provider == nil {
+		return
+	}
+	if method == "Packages" {
+		if a.opts.DisableServiceProviders {
+			return
+		}
+		for _, arg := range call.Args {
+			child := a.symbols[a.exprType(r.file, arg, env)]
+			if child == nil || a.nodes[child.id] == nil || a.nodes[child.id].Type != "service_provider" {
+				a.diag("unresolved-package-registration", r.file.rel, a.line(call), "Package registration cannot be resolved from source")
+				continue
+			}
+			a.edge(provider.id, child.id, "registers package", "registers-provider")
+		}
 		return
 	}
 	n := a.nodes[provider.id]

@@ -8,6 +8,7 @@ import (
 	"path/filepath"
 	"reflect"
 	"runtime"
+	"runtime/debug"
 	"strings"
 	"testing"
 
@@ -95,7 +96,22 @@ func TestNativeDatabaseAPIInventory(t *testing.T) {
 		}
 	}
 	t.Logf("Inventoried %d public APIs, including %d iterator APIs", count, lazyCount)
-	if count != 478 || lazyCount != 16 {
-		t.Fatalf("native inventory unexpectedly small: %d APIs/%d iterator APIs", count, lazyCount)
+	info, ok := debug.ReadBuildInfo()
+	if !ok {
+		t.Fatal("missing build information for framework inventory")
+	}
+	version := ""
+	for _, dep := range info.Deps {
+		if dep.Path == "go.laravel.com" {
+			version = dep.Version
+			break
+		}
+	}
+	expected, known := map[string]int{"v0.2.0": 478, "v0.3.0": 480, "v0.4.0": 498}[version]
+	if !known {
+		t.Fatalf("review the native database inventory for go.laravel.com %q", version)
+	}
+	if count != expected || lazyCount != 16 {
+		t.Fatalf("go.laravel.com %s: got %d APIs/%d iterator APIs, want %d/16", version, count, lazyCount, expected)
 	}
 }

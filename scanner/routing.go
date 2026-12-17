@@ -299,6 +299,19 @@ func (a *analyzer) middlewareName(f *sourceFile, e ast.Expr, env *scope) string 
 		return name
 	}
 	if c, ok := e.(*ast.CallExpr); ok {
+		pkg, _, chain := a.callRoot(f, c, env)
+		if pkg == "go.laravel.com/auth" && len(chain) > 1 && chain[0].name == "Via" {
+			for _, modifier := range chain[1:] {
+				switch modifier.name {
+				case "Optional":
+					return pkg + ".Via.Optional"
+				case "Or", "OrSession":
+				default:
+					return exprText(e)
+				}
+			}
+			return pkg + ".Via"
+		}
 		if name := a.resolve(f, c.Fun, env); name != "" {
 			return name
 		}
@@ -399,6 +412,10 @@ func (r *runner) route(call *ast.CallExpr, env *scope) bool {
 		case "Fallback":
 			uriIndex = -1
 			handlerIndex = 0
+			if strings.HasPrefix(a.laravelVersion, "v0.3.") || strings.HasPrefix(a.laravelVersion, "v0.4.") {
+				methods = []string{"GET", "HEAD"}
+				break
+			}
 			anyMethod = true
 			methods = []string{"GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"}
 		case "View", "Inertia":

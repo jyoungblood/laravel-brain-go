@@ -9,8 +9,7 @@ import (
 	"strings"
 )
 
-func (a *analyzer) projectDependencies() []any {
-	result := []any{}
+func (a *analyzer) goRequirements(yield func(name, version string, indirect bool)) {
 	inRequire := false
 	for _, line := range strings.Split(a.sources["go.mod"], "\n") {
 		text, comment, _ := strings.Cut(line, "//")
@@ -39,9 +38,16 @@ func (a *analyzer) projectDependencies() []any {
 			if strings.HasPrefix(version, "\"") {
 				version, _ = strconv.Unquote(version)
 			}
-			result = append(result, mapData("name", name, "version", version, "ecosystem", "go", "dev", false, "indirect", strings.TrimSpace(comment) == "indirect"))
+			yield(name, version, strings.TrimSpace(comment) == "indirect")
 		}
 	}
+}
+
+func (a *analyzer) projectDependencies() []any {
+	result := []any{}
+	a.goRequirements(func(name, version string, indirect bool) {
+		result = append(result, mapData("name", name, "version", version, "ecosystem", "go", "dev", false, "indirect", indirect))
+	})
 	full := filepath.Join(a.root, "package.json")
 	if info, err := os.Lstat(full); err == nil && info.Mode().IsRegular() {
 		if info.Size() > a.opts.MaxFileBytes {

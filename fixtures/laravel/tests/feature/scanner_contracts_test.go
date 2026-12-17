@@ -8,6 +8,7 @@ import (
 	"path/filepath"
 	"reflect"
 	"runtime"
+	"runtime/debug"
 	"sort"
 	"strings"
 	"testing"
@@ -71,6 +72,24 @@ func TestScannerNativeRouteCatalogue(t *testing.T) {
 	if err = json.Unmarshal(raw, &expected); err != nil {
 		t.Fatal(err)
 	}
+	// The application declarations are unchanged. Starting in v0.3 the
+	// runtime also lists mounted disks and the generated API fallback.
+	if info, ok := debug.ReadBuildInfo(); ok {
+		for _, dep := range info.Deps {
+			if dep.Path == "go.laravel.com" && (strings.HasPrefix(dep.Version, "v0.3.") || strings.HasPrefix(dep.Version, "v0.4.")) {
+				expected = append(expected,
+					adapterRoute{"GET", "/v3/{fallback...}", "", ""},
+					adapterRoute{"GET", "/storage/{path...}", "storage.public", ""},
+					adapterRoute{"PUT", "/storage/{path...}", "storage.public", ""},
+					adapterRoute{"GET", "/storage/private/local/{path...}", "storage.local", ""},
+					adapterRoute{"PUT", "/storage/private/local/{path...}", "storage.local", ""},
+				)
+			}
+		}
+	}
+	sort.Slice(expected, func(i, j int) bool {
+		return expected[i].Method+expected[i].URI+expected[i].Domain < expected[j].Method+expected[j].URI+expected[j].Domain
+	})
 	if !reflect.DeepEqual(rows, expected) {
 		data, _ := json.MarshalIndent(rows, "", "  ")
 		t.Fatalf("runtime route catalogue differs:\n%s", data)

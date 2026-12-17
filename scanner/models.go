@@ -16,7 +16,7 @@ func (a *analyzer) identifyModels() {
 		if s.typ != nil {
 			if st, ok := s.typ.Type.(*ast.StructType); ok {
 				for _, f := range st.Fields.List {
-					if tags(f).Get("model") != "" {
+					if tags(f).Get("model") != "" || (len(f.Names) == 0 && a.typeName(s.file, f.Type) == "go.laravel.com/model.Model") {
 						models[name] = true
 					}
 				}
@@ -40,7 +40,7 @@ func (a *analyzer) identifyModels() {
 			if len(ga) == 0 {
 				if sel, ok := call.Fun.(*ast.SelectorExpr); ok {
 					if pkg, ok := sel.X.(*ast.Ident); ok && pkg.Obj == nil && f.imports[pkg.Name] == "go.laravel.com/model" && modelExecutionMethods[sel.Sel.Name] && len(call.Args) > 1 {
-						name := a.inferredModelArgument(f, call.Args[1], 0)
+						name := a.inferredArgumentType(f, call.Args[1], 0)
 						if target := a.symbols[name]; target != nil && target.typ != nil {
 							models[name] = true
 						}
@@ -351,9 +351,9 @@ func (a *analyzer) decorateJob(s *symbol) {
 	}
 }
 
-// Generic write APIs infer T from their model argument; the source parser's
+// Model writes and validation infer types from arguments. The parser's
 // lexical object links distinguish locals from same-named package declarations.
-func (a *analyzer) inferredModelArgument(f *sourceFile, expr ast.Expr, depth int) string {
+func (a *analyzer) inferredArgumentType(f *sourceFile, expr ast.Expr, depth int) string {
 	if depth > 32 {
 		return ""
 	}
@@ -371,13 +371,13 @@ func (a *analyzer) inferredModelArgument(f *sourceFile, expr ast.Expr, depth int
 		}
 		for i, name := range decl.Names {
 			if name.Obj == id.Obj && i < len(decl.Values) {
-				return a.inferredModelArgument(f, decl.Values[i], depth+1)
+				return a.inferredArgumentType(f, decl.Values[i], depth+1)
 			}
 		}
 	case *ast.AssignStmt:
 		for i, name := range decl.Lhs {
 			if lhs, ok := name.(*ast.Ident); ok && lhs.Obj == id.Obj && i < len(decl.Rhs) {
-				return a.inferredModelArgument(f, decl.Rhs[i], depth+1)
+				return a.inferredArgumentType(f, decl.Rhs[i], depth+1)
 			}
 		}
 	case *ast.Field:

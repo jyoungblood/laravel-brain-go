@@ -5,7 +5,7 @@ The standalone CLI is the simplest development setup. This separate module is on
 Install the integration module from your application's directory:
 
 ```sh
-go get github.com/jyoungblood/laravel-brain-go/integration/laravel@v0.1.0
+go get github.com/jyoungblood/laravel-brain-go/integration/laravel@v0.1.1
 ```
 
 Put its import plus `Options.Packages` entry in an application file marked `//go:build braindev`. Provide an untagged counterpart returning no development packages. The complete pattern is in `testdata/app`. Its local `replace` directives are only for this repository's tests; do not copy them into your application.

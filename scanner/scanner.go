@@ -72,17 +72,18 @@ type symbol struct {
 	results        []string
 }
 type analyzer struct {
-	fs           *os.Root
-	localModules map[string]string
-	ctx          context.Context
-	root, module string
-	opts         Options
-	fset         *token.FileSet
-	files        []*sourceFile
-	sources      map[string]string
-	symbols      map[string]*symbol
-	nodes        map[string]*brain.Node
-	edges        map[string]brain.Edge
+	fs             *os.Root
+	localModules   map[string]string
+	ctx            context.Context
+	root, module   string
+	laravelVersion string
+	opts           Options
+	fset           *token.FileSet
+	files          []*sourceFile
+	sources        map[string]string
+	symbols        map[string]*symbol
+	nodes          map[string]*brain.Node
+	edges          map[string]brain.Edge
 	// Physical callsites preserve repeated executable edges. Structural edges
 	// and re-analysis of the same callsite remain idempotent.
 	edgeOwner        string
@@ -420,6 +421,11 @@ func openAnalyzer(ctx context.Context, root string, opts Options) (*analyzer, er
 		a.fset = opts.cache.fset
 	}
 	a.sources["go.mod"] = string(mod)
+	a.goRequirements(func(name, version string, _ bool) {
+		if name == "go.laravel.com" {
+			a.laravelVersion = version
+		}
+	})
 	a.localModules = a.localModuleRoots()
 	return a, nil
 }

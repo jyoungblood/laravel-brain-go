@@ -3,11 +3,12 @@ package scanner
 import (
 	"go/ast"
 	"go/token"
+	"slices"
 	"strconv"
 	"strings"
 )
 
-// decorateNativeMetadata adapts Laravel Go v0.2's explicit contracts to the
+// decorateNativeMetadata adapts Laravel Go's explicit contracts to the
 // shared viewer schema. It runs after discovery so dispatched types and
 // registered listeners are known, regardless of declaration order.
 func (a *analyzer) decorateNativeMetadata() {
@@ -128,8 +129,7 @@ func pickMetadata(data map[string]any, keys ...string) map[string]any {
 func (a *analyzer) nativeJob(s *symbol) {
 	data := a.nodes[s.id].Data
 	data["nativeJobDeclared"] = a.symbols[s.name+".JobOptions"] != nil || a.symbols[s.name+".Middleware"] != nil || a.symbols[s.name+".DebounceID"] != nil
-	// In Laravel Go these defaults belong to queue.Options; PHP-style methods
-	// such as Tries or UniqueID do not configure the worker.
+	// UniqueID alone does not enable uniqueness. The worker reads queue.Options.
 	data["tries"] = float64(1)
 	data["timeout"] = float64(60)
 	data["backoff"] = float64(0)
@@ -144,18 +144,22 @@ func (a *analyzer) nativeJob(s *symbol) {
 	data["dynamic"] = []string{}
 	data["queue"] = nil
 	data["backoffSchedule"] = []float64{}
-	data["configurationSource"] = "go.laravel.com/queue.Options (v0.2.0)"
+	data["configurationSource"] = "go.laravel.com/queue.Options"
+	if a.laravelVersion != "" {
+		data["configurationSource"] = "go.laravel.com/queue.Options (" + a.laravelVersion + ")"
+	}
 	optionMethod := a.symbols[s.name+".JobOptions"]
 	if optionMethod != nil {
 		literal, ok := a.methodExpr(s.name, "JobOptions").(*ast.CompositeLit)
 		if !ok || a.typeName(optionMethod.file, literal.Type) != "go.laravel.com/queue.Options" {
 			data["dynamic"] = append(data["dynamic"].([]string), "JobOptions")
+			data["unique"] = nil
 			data["tries"] = nil
 			data["timeout"] = nil
 			data["backoff"] = nil
 			a.diag("dynamic-job-options", s.file.rel, a.line(optionMethod.decl), "JobOptions is computed; runtime queue options are unknown")
 		} else {
-			fields := map[string]string{"Tries": "tries", "Timeout": "timeout", "RetryFor": "retryFor", "MaxErrors": "maxErrors", "DebounceFor": "debounceFor", "MaxWait": "maxWait"}
+			fields := map[string]string{"UniqueFor": "uniqueFor", "Tries": "tries", "Timeout": "timeout", "RetryFor": "retryFor", "MaxErrors": "maxErrors", "DebounceFor": "debounceFor", "MaxWait": "maxWait"}
 			for _, element := range literal.Elts {
 				kv, ok := element.(*ast.KeyValueExpr)
 				if !ok {
@@ -183,6 +187,13 @@ func (a *analyzer) nativeJob(s *symbol) {
 					continue
 				}
 				switch key.Name {
+				case "Unique":
+					if value, ok := kv.Value.(*ast.Ident); ok && (value.Name == "true" || value.Name == "false") {
+						data["unique"] = value.Name == "true"
+					} else {
+						data["unique"] = nil
+						data["dynamic"] = append(data["dynamic"].([]string), key.Name)
+					}
 				case "Queue":
 					if value, known := a.stringValue(optionMethod.file, kv.Value, a.functionScope(optionMethod)); known {
 						data["queue"] = value
@@ -221,6 +232,12 @@ func (a *analyzer) nativeJob(s *symbol) {
 				}
 			}
 		}
+	}
+	// A positive duration implies uniqueness regardless of field order.
+	if ttl, ok := data["uniqueFor"].(float64); ok && ttl > 0 {
+		data["unique"] = true
+	} else if data["unique"] != true && slices.Contains(data["dynamic"].([]string), "UniqueFor") {
+		data["unique"] = nil
 	}
 	if m := a.symbols[s.name+".Middleware"]; m != nil {
 		if list, ok := a.methodExpr(s.name, "Middleware").(*ast.CompositeLit); ok {
@@ -387,18 +404,26 @@ func (a *analyzer) nativeValidationCalls() {
 			if !ok {
 				return true
 			}
-			args := genericArgs(call.Fun)
-			if len(args) != 1 {
-				return true
-			}
 			selector, ok := baseType(call.Fun).(*ast.SelectorExpr)
-			if !ok || selector.Sel.Name != "Validate" {
+			if !ok || !strings.HasPrefix(selector.Sel.Name, "Validate") || a.exprType(s.file, selector.X, a.functionScope(s)) != "go.laravel.com/web.Request" {
 				return true
 			}
-			if a.exprType(s.file, selector.X, a.functionScope(s)) != "go.laravel.com/web.Request" {
-				return true
+			var target string
+			switch selector.Sel.Name {
+			case "Validate", "ValidateIn":
+				if args := genericArgs(call.Fun); len(args) == 1 {
+					target = a.typeName(s.file, args[0])
+				}
+			case "ValidateInto", "ValidateInInto", "ValidateIntoBag":
+				index := 0
+				if selector.Sel.Name != "ValidateInto" {
+					index = 1 // v0.4 renamed ValidateInInto, keeping the bag first.
+				}
+				if len(call.Args) > index {
+					target = a.inferredArgumentType(s.file, call.Args[index], 0)
+				}
 			}
-			form := a.symbols[a.typeName(s.file, args[0])]
+			form := a.symbols[target]
 			if form == nil || a.nodes[form.id].Type != "validation_request" {
 				return true
 			}

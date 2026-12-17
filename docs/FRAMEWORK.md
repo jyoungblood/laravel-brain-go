@@ -2,6 +2,18 @@
 
 Brain's native fixture pins `go.laravel.com v0.2.0` (commit `9248f8e9cc217640a7e740114f04ccc51e96a7c3`) and Go 1.27. Version-matched Markdown documentation ships inside the module. The website and the framework's default branch already differ from this release, so collector rules must be checked against the pinned source and compiled fixtures.
 
+## Compatibility checks on December 17, 2026
+
+The scanner, native fixture and optional `braindev` integration passed with
+v0.2.0, v0.3.0 and v0.4.0. The committed modules retain v0.2.0. Temporary
+`-modfile` overrides selected the newer versions. See the
+[upgrade guide](https://github.com/laravel/go-framework/blob/v0.4.0/docs/upgrade.md)
+and [changelog](https://github.com/laravel/go-framework/blob/v0.4.0/CHANGELOG.md).
+
+- For v0.3 and v0.4 requirements in `go.mod`, explicit fallbacks accept GET and HEAD. Unknown versions retain the v0.2 wildcard behavior. The runtime catalogue also lists generated storage routes and an API fallback, which the source scanner omits.
+- The fixture user implements `auth.Authenticatable` for v0.3 and later. The scanner recognizes optional guards, embedded `model.Model`, relationship operations, validation bag names, nested packages and unique job options in v0.4.
+- The database API inventory checks 478, 480 and 498 public declarations respectively, including 16 iterator APIs in each version.
+
 ## Native behavior that changes the port
 
 | PHP concept | Laravel Go v0.2.0 contract |
